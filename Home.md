@@ -4,7 +4,7 @@
 
 If you're beginning check the *Beginners Guide* page. It will provide the step-by-step to build and access to a filesystem. **under work**
 
-Else, jump right into *[Getting Started](http://github.com/elbing/harvey/wiki/Getting-Started)* page. It contains the basics about prerequisites, code review system and accessing files.
+Else, jump right into *[Getting Started](https://github.com/Harvey-OS/harvey/wiki/Getting-Started)* page. It contains the basics about prerequisites, code review system and accessing files.
 
 ## Links
 
