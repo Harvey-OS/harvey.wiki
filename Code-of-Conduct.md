@@ -59,7 +59,7 @@ We expect all community participants (contributors, paid or otherwise; sponsors;
 ### Contact info
 
 Our arbitration team consists of the following people
-* Ronald Minnich <rminnich@harvey.org>
+* Ronald Minnich <rminnich@harvey-os.org>
 
 
 ### License and attribution
