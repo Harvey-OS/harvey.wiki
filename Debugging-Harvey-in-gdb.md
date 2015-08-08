@@ -60,8 +60,8 @@ In Terminal 4, telnet onto harvey and connect the Harvey directory:
 
 `~/src/harvey$` **`util/telnet localhost:5555`**  
 `harvey@cpu%` **`srv tcp!10.0.2.2!5640 k`**  
-`harvey@cpu%` **`mount -a /srv/k /`**  
 `post...`  
+`harvey@cpu%` **`mount -a /srv/k /`**   
 `harvey@cpu%` **`/amd64/bin/ns`**
 
 The gdb window should print a message that the breakpoint has been reached:
