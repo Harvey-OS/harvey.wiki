@@ -10,10 +10,11 @@ You'll need four terminal windows:
 *    Terminal 4 - Telnet window to connect to Harvey while its running.  This one is optional, you could always type directly into the Qemu window if you prefer.
 
 ###Step 1.
-Find out the terminal for Terminal 1 name using the tty command:
+Find out the terminal for Terminal 1 name using the tty command, then sleep the terminal before the debugger starts:
 
 `keef@envy:~/src/harvey$` **`tty`**  
 `/dev/pts/24`
+`keef@envy:~/src/harvey$` **`sleep 4000`** 
 
 keep this name handy, you'll need it for the Harvey start command.
 ###Step 2.
