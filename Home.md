@@ -13,3 +13,5 @@ You can check it for more information and news about the project.
 
 Here's our Mailing list: *[Harvey](http://groups.google.com/forum/#!forum/harvey)*  
 There you can share your doubts, ideas and progress.
+
+And our IRC channel: *[#harvey on freenode](irc://irc.freenode.net/harvey)*
