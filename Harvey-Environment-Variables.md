@@ -6,6 +6,7 @@ This is a list of environment variables currently used in Harvey.  In Harvey, "e
 * **/env/boottime** - date/time of last boot
 * **/env/cflag** 
 * **/env/cputype** - Currently always "amd64"
+* **/env/debugfactotum** - If set, adds a -p flag to factotum during boot
 * **/env/facedom** - default domain for faces server (not currently used)
 * **/env/fileserver** 
 * **'/env/fn#sigexit'**
