@@ -88,10 +88,7 @@ server for harvey. You can get go9p/ufs in the following way
 	mkdir go
 	cd go
 	export GOPATH=$(pwd)
-	go get github.com/rminnich/go9p
 	go get github.com/rminnich/go9p/ufs
-	go get github.com/rminnich/go9p
-	go install github.com/rminnich/go9p/ufs
 	cp bin/ufs ..
 
 After these, you have util/ufs, and you can use
