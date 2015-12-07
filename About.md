@@ -19,7 +19,6 @@ So, why "Harvey"? Mostly because we liked it, but there are at least 3 other goo
 1. Most importantly: in the movie, those who believed in Harvey were thought to be insane, but eventually found not to be.
 
 ## Team
-(Alphabetical order)
 
 - Álvaro Jurado
 - Dan Cross
