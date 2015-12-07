@@ -27,23 +27,18 @@ command will probably look something like this:
 
 	git clone ssh://USERNAME@review.gerrithub.io:29418/Harvey-OS/harvey
 
-you'll need to run a few commands inside the top-level directory to get set
-up for code-review:
+You'll need to bootstrap everything the first time:
 
 	cd harvey
-	curl -Lo .git/hooks/commit-msg http://review.gerrithub.io/tools/hooks/commit-msg
-	chmod u+x .git/hooks/commit-msg
-	git config remote.origin.push HEAD:refs/for/master
+	./bootstrap.sh
+This will set up the git repo for code review and build the build tool. You should now be able to build everything by running
 
-You're now all set, you can build the whole thing just by running
-
-	./BUILD all
-
-which should take maybe a minute.
+	. envsetup
+	build
 
 Once building is complete, you can try booting the kernel with qemu
 
-	(cd sys/src/9/k10 && sh ../../../../util/QRUN)
+	(cd sys/src/9/amd64 && sh ../../../../util/QRUN)
 
 Next you should find a bug somewhere in harvey and fix it. In general, the
 util/build tool "just works" in any subdirectory, so you can also build just
@@ -93,7 +88,7 @@ server for harvey. You can get go9p/ufs in the following way
 
 After these, you have util/ufs, and you can use
 
-	(export HARVEY=$(pwd) && cd sys/src/9/k10 && sh ../../../../util/GO9PRUN)
+	(export HARVEY=$(pwd) && cd sys/src/9/amd64 && sh ../../../../util/GO9PRUN)
 
 to boot with ufs serving the harvey directory for your harvey instance. Once
 harvey is up, you can telnet onto it with
