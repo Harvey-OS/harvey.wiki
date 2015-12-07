@@ -20,7 +20,7 @@ keep this name handy, you'll need it for the Harvey start command.
 ###Step 2.
 in Terminal 3, enter the start command:
 
-`keef@envy:~/src/harvey$` **`(export HARVEY=$(pwd) && cd sys/src/9/k10 && sh ../../../../util/GO9PRUN --monitor /dev/pts/24)`**
+`keef@envy:~/src/harvey$` **`(export HARVEY=$(pwd) && cd sys/src/9/amd64 && sh ../../../../util/GO9PRUN --monitor /dev/pts/24)`**
 
 Terminal 1 should print a message like:
 
@@ -31,7 +31,7 @@ Terminal 1 should print a message like:
 
 Switch to terminal 2 and start gdb:
 
-`keef@envy:~/src/harvey$` **`gdb sys/src/9/k10/9k8cpu`**  
+`keef@envy:~/src/harvey$` **`gdb sys/src/9/amd64/harvey`**  
 `GNU gdb (Ubuntu 7.9-1ubuntu1) 7.9`  
 `Copyright (C) 2015 Free Software Foundation, Inc.`  
 `License GPLv3+: GNU GPL version 3 or later <http://gnu.org/licenses/gpl.html>`  
@@ -74,6 +74,6 @@ You can now debug using gdb as usual.
 ### Extra.
 You can also use a gui debugger if you prefer, for example using kdbg; start the debugger using:
 
-`keef@envy:~/src/harvey$` **`kdbg -r localhost:1234 sys/src/9/k10/9k8cpu`**
+`keef@envy:~/src/harvey$` **`kdbg -r localhost:1234 sys/src/9/amd64/harvey`**
 
 And away you go.
