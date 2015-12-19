@@ -1,4 +1,4 @@
-#Virtual disk with Fossil and venti in Harvey
+#Virtual disk with Fossil and Venti in Harvey
 
 ## Setting up a virtual disk from Linux
 
