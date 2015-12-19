@@ -1,5 +1,3 @@
-#Virtual disk with Fossil and Venti in Harvey
-
 ## Setting up a virtual disk from Linux
 
 First of all, we need to set up a disk from Linux, because Harvey's prep/fdisk utilities inherited from Plan 9 are not ready to prepare a disk with syslinux/extlinux as bootloader yet. Remember: Harvey is a work in progress. So first of all, let's go to create a qcow2 virtual disk for Qemu:
