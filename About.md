@@ -23,9 +23,9 @@ So, why "Harvey"? Mostly because we liked it, but there are at least 3 other goo
 - Álvaro Jurado
 - Dan Cross
 - David du Colombier
-- Giacomo Tesio
 - Hank Donnay
 - John Floren
 - Keith Poole
 - Rafael Fernández 
 - Ron Minnich 
+- Sevki Hasirci
