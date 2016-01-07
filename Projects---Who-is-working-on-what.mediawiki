@@ -1,0 +1,92 @@
+Below you can see some of the projects on which we're working. Everybody can help on any of those or to begin a new one.
+* To give a hand in any of listed below, please contact with person who is working on it or just send an email to our [http://groups.google.com/forum/#!forum/harvey list] .
+* If it's a non-started project, just send an email to our [http://groups.google.com/forum/#!forum/harvey list] in order we could know someone is working on it.
+* If it's a new one, please tell us in our [http://groups.google.com/forum/#!forum/harvey list] too.
+
+Thanks!
+
+{| class="wikitable"
+! PROJECT
+! CATEGORY
+! WHO
+! STATUS
+! Comments
+|-
+| Vesa
+| VGA
+| Ron
+| Testing
+|
+|-
+| Mouse
+| VGA
+| Ron
+| Testing
+| Needs integration with console fs and kernel improvement
+|-
+| Go
+| Lang
+| Ron
+| Testing/debugging
+|-
+| Glibc/GCC
+| Lang  
+| Alvaro
+| Development
+|
+|-
+| Profiling
+| Internals
+| Keith
+| Testing
+|
+|-
+| Build
+| Tools
+| Sevkih
+| Development
+|
+|-
+| FreeBSD IP stack
+| Network
+|
+|
+|
+|-
+| USB support
+| Internals
+| Ron
+| Testing
+|
+|-
+| TLS upgrade
+| Internals
+| Rafael
+| Development
+| Needed libcrypt and others
+|-
+| Clang
+| Lang
+| Ron/Sevkih
+| Development
+| De-anonymizing structs, fmt code
+|-
+| Games
+| Tools
+| Keith
+| Testing
+|
+|-
+| X11
+| VGA
+|
+|
+|
+|-
+| MMAP
+| Internals
+| Ron
+| Development
+| New pager "Pager"
+|-
+|}
