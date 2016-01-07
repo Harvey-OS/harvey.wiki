@@ -43,7 +43,7 @@ Thanks!
 |-
 | Build
 | Tools
-| Sevkih
+| Sevki
 | Development
 |
 |-
@@ -67,7 +67,7 @@ Thanks!
 |-
 | Clang
 | Lang
-| Ron/Sevkih
+| Ron/Sevki
 | Development
 | De-anonymizing structs, fmt code
 |-
