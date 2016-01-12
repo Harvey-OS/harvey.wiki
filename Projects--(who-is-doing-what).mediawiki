@@ -22,7 +22,7 @@ Thanks!
 | VGA
 | Ron
 | Testing
-| Needs integration with console fs and kernel improvement
+| Pending hardware driver.
 |-
 | Go
 | Lang
