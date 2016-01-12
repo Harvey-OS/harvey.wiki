@@ -102,6 +102,9 @@ directory as your root like this (10.0.2.2 is what qemu has as the host)
 	srv tcp!10.0.2.2!5640 k
 	mount -a /srv/k /
 
+Getting rio GUI on Harvey
+=========================
+
 You can use [drawterm](https://github.com/0intro/drawterm) to have rio working. We put appropiate port redirection
 in GO9PRUN:
 
@@ -111,8 +114,9 @@ in GO9PRUN:
 	-redir tcp:17010::17010 \
 	-redir tcp:17013::17013 \
 
-Also you can start a terminal with native rio using vesa driver changin append params to something like this:
+Also you can start a terminal with native rio using vesa driver setting up append params to something like this:
 
 	-append "service=terminal nobootprompt=tcp fs=10.0.2.2 auth=10.0.2.2 nvram=/boot/nvram nvrlen=512 nvroff=0 mouseport=ps2 vgasize=1024x768x8 monitor=vesa" \
 
-Come to our [list](http://groups.google.com/forum/#!forum/harvey) to see and learn more things.
+Come to our [list](http://groups.google.com/forum/#!forum/harvey) to see and learn more things. Don0t forget looking at ["Virtual disk with Fossil and Venti on Harvey"](https://github.com/Harvey-OS/harvey/wiki/Virtual-disk-with-Fossil-and-Venti-on-Harvey) section for how to setup your disk.
+
