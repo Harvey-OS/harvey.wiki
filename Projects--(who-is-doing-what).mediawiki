@@ -29,7 +29,7 @@ Thanks!
 | Ron
 | Testing/debugging
 |-
-| Glibc/GCC
+| APE(C99-C11)/GCC
 | Lang  
 | Alvaro
 | Development
@@ -88,5 +88,11 @@ Thanks!
 | Ron
 | Development
 | New pager "Pager"
+|-
+| Scheduler
+| Internals
+| Ron, Dan
+| Development
+| Fix SMP, abandon AMP.
 |-
 |}
