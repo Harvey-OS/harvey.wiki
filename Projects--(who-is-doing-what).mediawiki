@@ -91,7 +91,7 @@ Thanks!
 |-
 | Scheduler
 | Internals
-| Ron, Dan
+| Ron/Dan
 | Development
 | Fix SMP, abandon AMP.
 |-
