@@ -118,5 +118,5 @@ Also you can start a terminal with native rio using vesa driver setting up appen
 
 	-append "service=terminal nobootprompt=tcp fs=10.0.2.2 auth=10.0.2.2 nvram=/boot/nvram nvrlen=512 nvroff=0 mouseport=ps2 vgasize=1024x768x8 monitor=vesa" \
 
-Come to our [list](http://groups.google.com/forum/#!forum/harvey) to see and learn more things. Don0t forget looking at ["Virtual disk with Fossil and Venti on Harvey"](https://github.com/Harvey-OS/harvey/wiki/Virtual-disk-with-Fossil-and-Venti-on-Harvey) section for how to setup your disk.
+Come to our [list](http://groups.google.com/forum/#!forum/harvey) to see and learn more things. Don't forget looking at ["Virtual disk with Fossil and Venti on Harvey"](https://github.com/Harvey-OS/harvey/wiki/Virtual-disk-with-Fossil-and-Venti-on-Harvey) section for how to setup your disk.
 
