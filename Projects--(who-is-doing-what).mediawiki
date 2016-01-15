@@ -101,4 +101,10 @@ Thanks!
 | Development
 | Essential programs to build toolchain
 |-
+| GDB server
+| Tools
+| Ron
+| Development
+| Essential toolchain and debugging programs.
+|-
 |}
