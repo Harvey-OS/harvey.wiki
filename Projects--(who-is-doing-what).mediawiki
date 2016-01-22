@@ -4,8 +4,7 @@ Below you can see some of the projects on which we're working on. Everybody can 
 * If it's a new one, please tell us in our [http://groups.google.com/forum/#!forum/harvey list] too.
 
 Thanks!
-
-
+<br />
 {| class="wikitable"
 ! PROJECT
 ! CATEGORY
