@@ -92,7 +92,7 @@ Thanks!
 | Scheduler
 | Internals
 | Ron/Dan
-| Development
+| Testing/Debugging
 | Fix SMP, abandon AMP.
 |-
 | Unix ports
@@ -104,13 +104,13 @@ Thanks!
 | GDB server
 | Tools
 | Ron
-| Development
+| Testing
 | Essential toolchain and debugging programs.
 |-
 | Iozone
 | File System
 | Rafael
-| Development/Porting
+| Testing Port
 | http://www.iozone.org/
 |-
 |}
