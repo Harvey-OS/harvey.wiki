@@ -3,7 +3,8 @@ Below you can see some of the projects on which we're working on. Everybody can 
 * If it's a non-started project, just send an email to our [http://groups.google.com/forum/#!forum/harvey list] in order we could know that someone is working on it.
 * If it's a new one, please tell us in our [http://groups.google.com/forum/#!forum/harvey list] too.
 
-Thanks!<br />
+Thanks!
+-------
 
 {| class="wikitable"
 ! PROJECT
