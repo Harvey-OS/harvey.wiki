@@ -47,15 +47,15 @@ We don't expect our students to be experts in their problem domain, but we don't
 ## Projects
 
 Kernel:
-- Finish the C2011 standardization so we can build it with Clang as well as GCC.
-- Improve TCP stack to be more efficient.
-- Finish Harvey's mmap support, which is implemented with an external pager, as opposed to the more common kernel-based pager of Unix and Linux.
-- Explore other file system protocols besides Plan 9's 9P, or work on improving 9P performance.
-- Port perf to Harvey; we have a profiler, but perf would be useful too.
-- Intel HD Audio driver
+- **Finish the C2011 standardization** so we can build it with Clang as well as GCC.
+- **Improve TCP stack** to be more efficient.
+- **Finish Harvey's mmap support**, which is implemented with an external pager, as opposed to the more common kernel-based pager of Unix and Linux.
+- **Explore other file system protocols** besides Plan 9's 9P, or work on improving 9P performance.
+- **Port perf** to Harvey; we have a profiler, but perf would be useful too.
+- **Intel HD Audio driver**
 
 Graphical environment:
-- X11 port.
+- **X11 port.**
 Today, the window system most used in Linux/BSD world is X11. With an X11 port, we could start porting a lot of graphical tools plus window managers and desktops.
 Project page: http://www.x.org/wiki/
 Previous ports for Plan9: https://groups.google.com/forum/#!topic/comp.os.plan9/1eXK5VH0hiQ
@@ -64,7 +64,7 @@ Previous ports for Plan9: https://groups.google.com/forum/#!topic/comp.os.plan9/
 | --------- |--------|
 | Mid       | C      |
 
-- Wayland/Weston port
+- **Wayland/Weston port**
 X11 is pretty useful, but it's also a very old and crufty architecture. In the Linux world, they're working on a replacement: Wayland, which has a reference implementation called Weston. Bringing Wayland to Harvey would give us greater inter-operability with other operating systems.
 Project page: https://wayland.freedesktop.org
 
@@ -72,14 +72,14 @@ Project page: https://wayland.freedesktop.org
 | --------- |--------|
 | Hard      | C      |
 
-- Tiling window manager for native devdraw
-- Port or develop from scratch a GUI toolkit.
+- **Tiling window manager for native devdraw**
+- **Port or develop from scratch a GUI toolkit.**
 Although Plan 9 emphasizes graphical interfaces, it does not provide much assistance for writing GUI applications compared to modern GUI toolkits. By porting or writing a featureful toolkit, you will enable programmers to more easily create graphical applications.
 
 | Level  | Skills |
 |--------|--------|
 | Mid, Hard | C, Go |
-- Update Rio with a new toolkit and a modern look.
+- **Update Rio with a new toolkit and a modern look.**
 Rio is the Plan 9 windowing system. Although Rio has many fans, it would be good to have a "next-generation" Rio as a more friendly default for new users.
 Source code: https://github.com/Harvey-OS/harvey/tree/master/sys/src/cmd/rio
 
@@ -88,7 +88,7 @@ Source code: https://github.com/Harvey-OS/harvey/tree/master/sys/src/cmd/rio
 | Easy, Mid | C        |
 
 Porting tools:
-- Port commonly used tools through new APEX (ANSI POSIX Environment neXt), such as vi, emacs, and other well known and useful CLI programs.
+- **Port commonly used tools** through new APEX (ANSI POSIX Environment neXt), such as vi, emacs, and other well known and useful CLI programs.
 One of the most important goals of Havey is to bring the POSIX world tools to plan9. To do this, we have the APEX library. It would be very important for Harvey OS to have so common tools like vi, emacs, bash, ...
 Source code: https://github.com/Harvey-OS/ape
 
@@ -96,7 +96,7 @@ Source code: https://github.com/Harvey-OS/ape
 | --------- |----------------|
 | Easy, Mid | C, C++         |
 
-- Finish the Go port and get Harvey on the Go dashboard
+- **Finish the Go port and get Harvey on the Go dashboard**
 Go is an open source programming language developed at Google. Go will be a fundamental part of Harvey OS so it would be nice to finish the port.
 Source code: https://github.com/Harvey-OS/go
 Instructions: https://github.com/Harvey-OS/harvey/wiki/Go-on-Harvey
@@ -105,7 +105,7 @@ Instructions: https://github.com/Harvey-OS/harvey/wiki/Go-on-Harvey
 | ------ |----------------|
 | Mid    | Go             |
 
-- Port Ghostscript
+- **Port Ghostscript**
 Ghostscript is the main interpreter for PS and PDF documents. It's a fundamental tool for Harvey OS.
 Source code: https://sourceforge.net/projects/ghostscript/files/
 
@@ -114,8 +114,8 @@ Source code: https://sourceforge.net/projects/ghostscript/files/
 | Mid    | C, Python, ps. |
 
 Other:
-Explore disk-based filesystem options, e.g. a new Venti frontend to replace Fossil or ext4 support.
-Mail system revamp. Update and document how to set up a mail server, how to read/send mail via Gmail if preferred, etc.
+**Explore disk-based filesystem options**, e.g. a new Venti frontend to replace Fossil or ext4 support.
+**Mail system revamp.** Update and document how to set up a mail server, how to read/send mail via Gmail if preferred, etc.
 
 
 ## Your own project ideas
