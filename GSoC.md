@@ -44,7 +44,7 @@ Google Summer of Code is a full (day)time job. This means we expect roughly 40 h
 
 We don't expect our students to be experts in their problem domain, but we don't want you to fail because some basic misunderstanding was in your way of completing the task.
 
-## Projects
+## Ideas
 
 Kernel:
 - **Finish the C2011 standardization**
