@@ -65,12 +65,12 @@ Previous ports for Plan9: https://groups.google.com/forum/#!topic/comp.os.plan9/
 | Mid       | C      |
 
 - Wayland/Weston port
-X window system is exhausted. The development efforts are focused on the new system: Weston/Wayland. It's important to Harvey to have a modern window system to be prepared for the immediate future.
+X11 is pretty useful, but it's also a very old and crufty architecture. In the Linux world, they're working on a replacement: Wayland, which has a reference implementation called Weston. Bringing Wayland to Harvey would give us greater inter-operability with other operating systems.
 Project page: https://wayland.freedesktop.org
 
 | Level     | Skills |
 | --------- |--------|
-| Mid       | C      |
+| Hard      | C      |
 
 - Tiling window manager for native devdraw
 - Port or develop from scratch a GUI toolkit.
