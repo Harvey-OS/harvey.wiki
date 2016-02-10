@@ -74,13 +74,18 @@ Project page: https://wayland.freedesktop.org
 
 - Tiling window manager for native devdraw
 - Port or develop from scratch a GUI toolkit.
-- Improve Rio with a new toolkit and a modern look.
-Rio is Plan 9 windowing system. The problem is it looks very old and nobody touched it during years. Despite this, Rio has its fans and it would be good to have a new look and feel and a modern toolkit to give Rio new user-friendly tools.
+Although Plan 9 emphasizes graphical interfaces, it does not provide much assistance for writing GUI applications compared to modern GUI toolkits. By porting or writing a featureful toolkit, you will enable programmers to more easily create graphical applications.
+
+| Level  | Skills |
+|--------|--------|
+| Mid, Hard | C, Go |
+- Update Rio with a new toolkit and a modern look.
+Rio is the Plan 9 windowing system. Although Rio has many fans, it would be good to have a "next-generation" Rio as a more friendly default for new users.
 Source code: https://github.com/Harvey-OS/harvey/tree/master/sys/src/cmd/rio
 
 | Level     | Skills         |
 | --------- |----------------|
-| Easy, Mid | C, C++         |
+| Easy, Mid | C        |
 
 Porting tools:
 - Port commonly used tools through new APEX (ANSI POSIX Environment neXt), such as vi, emacs, and other well known and useful CLI programs.
