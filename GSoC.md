@@ -167,6 +167,7 @@ Well, perhaps you have something we didn't think and is interesting and great. T
 | Rafael Fernandez| rafael.fernandez@taisis.com |
 | Ron Minnich     | rminnich@gmail.com          |
 | Sevki Hasirci   | s@sevki.org                 |
+| Alvaro Jurado   | elbingmiss@gmail.com        |
 
 
 ## Harvey OS Summer of Code Application
