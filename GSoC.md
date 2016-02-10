@@ -16,9 +16,9 @@ We intend to make better performance measuring and debugging tools, improvements
 
 ## Harvey contact
 
-If you are interested in becoming a GSoC student, please contact the Harvey-OS mailing list.
+If you are interested in becoming a GSoC student, please contact the [Harvey OS mailing list](https://groups.google.com/forum/#!forum/harvey).
 
-If you need to contact someone directly, Ron Minnich is the GSoC admin for Harvey.
+If you need to contact someone directly, [Ron Minnich](mailto:rminnich@gmail.com) is the GSoC admin for Harvey.
 
 ## Why to work on Harvey for GSoC 2016?
 
