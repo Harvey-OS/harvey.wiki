@@ -47,12 +47,47 @@ We don't expect our students to be experts in their problem domain, but we don't
 ## Projects
 
 Kernel:
-- **Finish the C2011 standardization** so we can build it with Clang as well as GCC.
-- **Improve TCP stack** to be more efficient.
-- **Finish Harvey's mmap support**, which is implemented with an external pager, as opposed to the more common kernel-based pager of Unix and Linux.
-- **Explore other file system protocols** besides Plan 9's 9P, or work on improving 9P performance.
-- **Port perf** to Harvey; we have a profiler, but perf would be useful too.
+- **Finish the C2011 standardization**
+By converting Harvey code to C2011 compliance, we can build it with Clang as well as GCC.
+
+| Level     | Skills |
+| --------- |--------|
+| Easy, Mid       | C      |
+
+- **Improve network stack**
+The existing TCP/IP stack is very easy to understand, but performance is not great. This project would involve finding and implementing optimizations for Harvey's TCP/IP system.
+
+| Level     | Skills |
+| --------- |--------|
+| Mid       | C, Networking      |
+
+- **Finish Harvey's mmap support**
+Harvey has a partial implementation of mmap which is implemented with an external pager, as opposed to the more common kernel-based pager of Unix and Linux.
+
+| Level     | Skills |
+| --------- |--------|
+| Mid       | C      |
+
+- **Explore other file system protocols**
+Harvey uses 9P for all file operations. 9P is very flexible and easy to work with, but the performance is not great. Work is already under way to improve 9P performance, but adding good support for other fast networked file systems would add some much-needed flexibility to Harvey.
+
+| Level     | Skills |
+| --------- |--------|
+| Mid       | C, networking, possibly other languages      |
+
+- **Port perf** to Harvey
+We have a profiler already, but perf is an especially powerful profiler that would be useful for Harvey.
+
+| Level     | Skills |
+| --------- |--------|
+| Mid       | C      |
+
 - **Intel HD Audio driver**
+Intel's HD Audio devices are the most commonly used audio hardware in modern systems. A driver for Harvey would give us audio capabilities on a wide range of hardware.
+
+| Level     | Skills |
+| --------- |--------|
+| Mid, Hard       | C      |
 
 Graphical environment:
 - **X11 port.**
@@ -62,7 +97,7 @@ Previous ports for Plan9: https://groups.google.com/forum/#!topic/comp.os.plan9/
 
 | Level     | Skills |
 | --------- |--------|
-| Mid       | C      |
+| Mid, Hard       | C      |
 
 - **Wayland/Weston port**
 X11 is pretty useful, but it's also a very old and crufty architecture. In the Linux world, they're working on a replacement: Wayland, which has a reference implementation called Weston. Bringing Wayland to Harvey would give us greater inter-operability with other operating systems.
