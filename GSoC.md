@@ -46,7 +46,7 @@ We don't expect our students to be experts in their problem domain, but we don't
 
 ## Ideas
 
-Kernel:
+#### Kernel:
 - **Finish the C2011 standardization**
 By converting Harvey code to C2011 compliance, we can build it with Clang as well as GCC.
 
@@ -89,7 +89,7 @@ Intel's HD Audio devices are the most commonly used audio hardware in modern sys
 | --------- |--------|
 | Mid, Hard       | C      |
 
-Graphical environment:
+#### Graphical environment:
 - **X11 port.**
 Today, the window system most used in Linux/BSD world is X11. With an X11 port, we could start porting a lot of graphical tools plus window managers and desktops.
 Project page: http://www.x.org/wiki/
@@ -122,7 +122,7 @@ Source code: https://github.com/Harvey-OS/harvey/tree/master/sys/src/cmd/rio
 | --------- |----------------|
 | Easy, Mid | C        |
 
-Porting tools:
+#### Porting tools:
 - **Port commonly used tools** through new APEX (ANSI POSIX Environment neXt), such as vi, emacs, and other well known and useful CLI programs.
 One of the most important goals of Havey is to bring the POSIX world tools to plan9. To do this, we have the APEX library. It would be very important for Harvey OS to have so common tools like vi, emacs, bash, ...
 Source code: https://github.com/Harvey-OS/ape
@@ -148,7 +148,7 @@ Source code: https://sourceforge.net/projects/ghostscript/files/
 | ------ |----------------|
 | Mid    | C, Python, ps. |
 
-Other:
+#### Other:
 **Explore disk-based filesystem options**, e.g. a new Venti frontend to replace Fossil or ext4 support.
 **Mail system revamp.** Update and document how to set up a mail server, how to read/send mail via Gmail if preferred, etc.
 
