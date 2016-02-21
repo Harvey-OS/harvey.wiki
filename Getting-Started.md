@@ -40,23 +40,22 @@ You'll need to bootstrap everything the first time:
 This will set up the git repo for code review and build the `build` tool.
 You should now be able to build everything by running
 
-	. envsetup
 	build
 
 Once building is complete, you can try booting the kernel with qemu
 
 	(cd sys/src/9/amd64 && sh ../../../../util/QRUN)
 
-### Getting go9p to serve your files
+### Getting ninep to serve your files
 
-The currently recommended way of doing this is to run go9p/ufs as the file
-server for harvey. You can get go9p/ufs in the following way
+The currently recommended way of doing this is to run ninep/server/example/ufs as the file
+server for harvey. Usually bootstrap.sh script will do this for you, but if you love some craft you can get ninep in the following way
 
 	cd util
 	mkdir go
 	cd go
 	export GOPATH=$(pwd)
-	go get github.com/rminnich/go9p/ufs
+	go get github.com/rminnich/ninep/
 	cp bin/ufs ..
 
 After these, you have util/ufs, and you can use
