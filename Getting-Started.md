@@ -7,13 +7,7 @@ This file is a quick list of instructions to get you started quickly.
 
 Prerequisites
 =============
-
-To build harvey and play with it, you need to have git, golang, qemu, gcc,
-binutils and bison installed. On a Debian, Ubuntu or other .deb system,
-you should be able to get going with
-
-	sudo apt-get install git golang build-essential bison qemu-system curl
-
+[How to get prerequisites](https://github.com/Harvey-OS/harvey/wiki/How-to-get-Prerequisites)
 
 Getting go9p to serve your files
 ================================
