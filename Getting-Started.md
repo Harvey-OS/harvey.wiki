@@ -15,64 +15,6 @@ you should be able to get going with
 	sudo apt-get install git golang build-essential bison qemu-system curl
 
 
-GERRIT
-======
-
-We use gerrithub.io for code-review. If you want to submit changes, go to
-
-	https://review.gerrithub.io/#/admin/projects/Harvey-OS/harvey
-
-and check out the repository from gerrithub rather than github. The clone
-command will probably look something like this:
-
-	git clone ssh://USERNAME@review.gerrithub.io:29418/Harvey-OS/harvey
-
-You'll need to bootstrap everything the first time:
-
-	cd harvey
-	./bootstrap.sh
-This will set up the git repo for code review and build the build tool. You should now be able to build everything by running
-
-	. envsetup
-	build
-
-Once building is complete, you can try booting the kernel with qemu
-
-	(cd sys/src/9/amd64 && sh ../../../../util/QRUN)
-
-Next you should find a bug somewhere in harvey and fix it. In general, the
-util/build tool "just works" in any subdirectory, so you can also build just
-the stuff you are looking at, too, eg.
-
-	cd sys/src/cmd/aux
-	build aux.json
-
-Let's say you found a bug and the files you needed to change were
-sys/src/9/ip/tcp.c and sys/src/9/ip/ipaux.c. To submit this for review, you do
-
-	git add sys/src/9/ip/tcp.c
-	git add sys/src/9/ip/ipaux.c
-	git diff --staged # to check that the patch still makes sense
-	git commit -m 'your description of the patch'
-	git push
-
-Note the lack of qualifiers in the last push command. It is important,
-because it needs to be pushed to "origin HEAD:refs/for/master" for review
-(and not to master). This will generate a code-review change request, others
-will review it, and if it looks good we will merge it to the mainline repo
-using gerrithub.io.
-
-If your patch needs further work (you notice something wrong with it yourself,
-or someone suggests changes), you can just edit the affected files and then
-amend the change list as follows
-
-	git add sys/src/9/ip/tcp.c
-	git commit --amend
-	git push
-
-More information on using Gerrit can be found on the gerrithub.io website.
-
-
 Getting go9p to serve your files
 ================================
 
@@ -119,3 +61,8 @@ Also you can start a terminal with native rio using vesa driver setting up appen
 	-append "service=terminal nobootprompt=tcp fs=10.0.2.2 auth=10.0.2.2 nvram=/boot/nvram nvrlen=512 nvroff=0 mouseport=ps2 vgasize=1024x768x8 monitor=vesa" \
 
 Come to our [list](http://groups.google.com/forum/#!forum/harvey) to see and learn more things. Don't forget looking at ["Virtual disk with Fossil and Venti on Harvey"](https://github.com/Harvey-OS/harvey/wiki/Virtual-disk-with-Fossil-and-Venti-on-Harvey) section for how to setup your disk.
+
+
+Sending a patch
+======
+Please see the [contributing guide](https://github.com/Harvey-OS/harvey/blob/master/.github/CONTIRIBUTING.md) for sending a patch. 
