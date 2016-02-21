@@ -5,12 +5,28 @@ This is Plan 9 for amd64 built with gcc (and soon, I hope, clang).
 This file is a quick list of instructions to get you started quickly.
 
 
-Before you start
-=============
-- [How to get prerequisites](https://github.com/Harvey-OS/harvey/wiki/How-to-get-Prerequisites)
+### Before you start
 
-Getting go9p to serve your files
-================================
+- [How to get prerequisites](https://github.com/Harvey-OS/harvey/wiki/How-to-get-Prerequisites)
+- [Sending a patch](https://github.com/Harvey-OS/harvey/blob/master/.github/CONTIRIBUTING.md)
+
+### BUILD
+
+You'll need to bootstrap everything the first time:
+
+	./bootstrap.sh
+
+This will set up the git repo for code review and build the `build` tool.
+You should now be able to build everything by running
+
+	. envsetup
+	build
+
+Once building is complete, you can try booting the kernel with qemu
+
+	(cd sys/src/9/amd64 && sh ../../../../util/QRUN)
+
+### Getting go9p to serve your files
 
 The currently recommended way of doing this is to run go9p/ufs as the file
 server for harvey. You can get go9p/ufs in the following way
@@ -56,7 +72,3 @@ Also you can start a terminal with native rio using vesa driver setting up appen
 
 Come to our [list](http://groups.google.com/forum/#!forum/harvey) to see and learn more things. Don't forget looking at ["Virtual disk with Fossil and Venti on Harvey"](https://github.com/Harvey-OS/harvey/wiki/Virtual-disk-with-Fossil-and-Venti-on-Harvey) section for how to setup your disk.
 
-
-Sending a patch
-======
-Please see the [contribution guide](https://github.com/Harvey-OS/harvey/blob/master/.github/CONTIRIBUTING.md) for sending patches. 
