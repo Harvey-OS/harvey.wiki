@@ -5,18 +5,18 @@ First off, these rules are useful: [Pike Style](http://www.lysator.liu.se/c/pike
 - Plan 9 style is to minimize use of the C preprocessor. I really like this a lot, though it took getting used to. I really wish we had followed these rules in coreboot, but memory constraints of small flash parts made it impossible at the time (2001).
 
 So, instead of stuff like this:
- 
-    #define X 0
-    #if defined(X) && x
-        y(z);
-    #endif
-
+ ```c
+#define X 0
+#if defined(X) && x
+	y(z);
+#endif
+```
 
 In Plan 9 you'll see:
-
-    if (X)
-    y(z);
-
+```c
+if (X)
+	y(z);
+```
 This makes sure that:
     - y will always compile (it's awful to enable debugging and have things stop compiling; it's also common in much code)
     - the call to y is easy to turn on
@@ -24,27 +24,27 @@ This makes sure that:
 
 A few more notes: 
 Ken C removed uncalled code at link time. There is no cost in ken c to
-
-    if (0) { something}
-    
+```c
+if (0) { something}
+```    
 or 
-
-    if (0) y(z);
-
+```c
+if (0) y(z);
+```
 gcc is getting there but not yet. Nevertheless, avoid cpp tricks commonly used in other projects. cpp defines constants and does includes, not much more.
 
 - Avoid compiling debug code in or out if you can. Russ pointed this out to us in the early going on 9p for linux. It's painful to have to recompile to enable debugging. 
 
 So, **NOT**
-
-    #define X 0
-    if (X) whatever();
-
+```c
+#define X 0
+if (X) whatever();
+```
 **DO THIS**:
-
-    int X; // iniitalized to 0
-    if (X) whatever();
-
+```c
+int X; // iniitalized to 0
+if (X) whatever();
+```
 Then, while debugging, you can turn things on.
 
 - **Avoid inline assembly.** Plan 9 has a few hundred lines of assembly, and you know where to find it. Processors and toolchains (esp. clang) are smart about inlining things where needed; let the toolchain work that stuff out. 
