@@ -121,4 +121,10 @@ Thanks!
 | Testing/experimental
 | Looking for better performance over I/O
 |-
+| RISC-V arch port
+| System/Kernel
+| Ron, John
+| Development/experimental
+| Bringing up Harvey to RISC-V arch
+|-
 |}
