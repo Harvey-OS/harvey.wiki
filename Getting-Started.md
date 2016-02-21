@@ -7,7 +7,7 @@ This file is a quick list of instructions to get you started quickly.
 
 Before you start
 =============
-[How to get prerequisites](https://github.com/Harvey-OS/harvey/wiki/How-to-get-Prerequisites)
+- [How to get prerequisites](https://github.com/Harvey-OS/harvey/wiki/How-to-get-Prerequisites)
 
 Getting go9p to serve your files
 ================================
