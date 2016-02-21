@@ -5,7 +5,7 @@ This is Plan 9 for amd64 built with gcc (and soon, I hope, clang).
 This file is a quick list of instructions to get you started quickly.
 
 
-Prerequisites
+Before you start
 =============
 [How to get prerequisites](https://github.com/Harvey-OS/harvey/wiki/How-to-get-Prerequisites)
 
