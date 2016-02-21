@@ -65,4 +65,4 @@ Come to our [list](http://groups.google.com/forum/#!forum/harvey) to see and lea
 
 Sending a patch
 ======
-Please see the [contributing guide](https://github.com/Harvey-OS/harvey/blob/master/.github/CONTIRIBUTING.md) for sending a patch. 
+Please see the [contribution guide](https://github.com/Harvey-OS/harvey/blob/master/.github/CONTIRIBUTING.md) for sending patches. 
