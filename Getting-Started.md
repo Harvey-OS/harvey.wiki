@@ -51,14 +51,11 @@ Once building is complete, you can try booting the kernel with qemu
 The currently recommended way of doing this is to run ninep/server/example/ufs as the file
 server for harvey. Usually bootstrap.sh script will do this for you, but if you love some craft you can get ninep in the following way
 
-	cd util
-	mkdir go
-	cd go
-	export GOPATH=$(pwd)
-	go get github.com/rminnich/ninep/
-	cp bin/ufs ..
+	export GOPATH=$(pwd)/util
+	export GOBIN=$(pwd)/util
+	go install github.com/rminnich/ninep/srv/examples/ufs
 
-After these, you have util/ufs, and you can use
+After these, you have util/ufs and you must add a "harvey" user to your linux system, then you can use
 
 	(export HARVEY=$(pwd) && cd sys/src/9/amd64 && sh ../../../../util/GO9PRUN)
 
@@ -91,4 +88,3 @@ Also you can start a terminal with native rio using vesa driver setting up appen
 	-append "service=terminal nobootprompt=tcp fs=10.0.2.2 auth=10.0.2.2 nvram=/boot/nvram nvrlen=512 nvroff=0 mouseport=ps2 vgasize=1024x768x8 monitor=vesa" \
 
 Come to our [list](http://groups.google.com/forum/#!forum/harvey) to see and learn more things. Don't forget looking at ["Virtual disk with Fossil and Venti on Harvey"](https://github.com/Harvey-OS/harvey/wiki/Virtual-disk-with-Fossil-and-Venti-on-Harvey) section for how to setup your disk.
-
