@@ -49,7 +49,7 @@ Once building is complete, you can try booting the kernel with qemu
 ### Getting ninep to serve your files
 
 The currently recommended way of doing this is to run `ninep/server/example/ufs` as the file
-server for harvey. Usually `bootstrap.sh` script will do this for you, but if you love some craft you can get ninep in the following way
+server for Harvey. Usually `bootstrap.sh` script will do this for you, but if you love some craft you can get ninep in the following way
 
 	git submodule init
 	git submodule update
