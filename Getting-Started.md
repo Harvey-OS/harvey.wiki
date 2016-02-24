@@ -7,7 +7,7 @@ This file is a quick list of instructions to get you started quickly.
 
 ### Before you start
 
-- [Sending a patch](https://github.com/Harvey-OS/harvey/blob/master/.github/CONTIRIBUTING.md)
+- [Sending a patch](https://github.com/Harvey-OS/harvey/blob/master/CONTRIBUTING.md)
 
 ### How to get Prerequisites
 
