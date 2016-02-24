@@ -1,1 +1,1 @@
-See the [contribution guide](https://github.com/Harvey-OS/harvey/blob/master/.github/CONTIRIBUTING.md).
+See the [contribution guide](https://github.com/Harvey-OS/harvey/blob/master/CONTRIBUTING.md).
