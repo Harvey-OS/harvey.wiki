@@ -56,10 +56,12 @@ Once in Harvey, with our disk loaded but running from Go9P, let's go to complete
 Doesn't matter if this numbers are not equal to yours.
 Now let's go to set up venti.
 
-    # venti/fmtarenas arenas0 /dev/sdE0/arenas
-    fmtarenas /dev/sdE0/arenas: 13 arenas, 6,524,051,456 bytes storage, 524,288 bytes for index map
-    # venti/fmtisect isect0 /dev/sdE0/isect
-    fmtisect /dev/sdE0/isect: 39,727 buckets of 215 entries, 524,288 bytes for index map
+<pre>
+# venti/fmtarenas arenas0 /dev/sdE0/arenas
+fmtarenas /dev/sdE0/arenas: 13 arenas, 6,524,051,456 bytes storage, 524,288 bytes for index map
+# venti/fmtisect isect0 /dev/sdE0/isect
+fmtisect /dev/sdE0/isect: 39,727 buckets of 215 entries, 524,288 bytes for index map
+</pre>
 
 Config file for venti:
 
@@ -88,7 +90,9 @@ sync...announce tcp!127.0.0.1!venti...serving.
 
 **Very important!**
 
-    # venti=127.0.0.1
+<pre>
+<b># venti=127.0.0.1</b>
+</pre>
 
 Without it you will get dragons... continuing.
 
