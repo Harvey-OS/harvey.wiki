@@ -10,22 +10,22 @@ ___________________________
 |-------------------|---------------|---------------|--------------------------|--------------------------------------------|
 | Vesa              | VGA           | Ron           | Testing                  |                                            |
 | Mouse             | VGA           | Ron           | Testing                  | Hardware driver                            |
-| Go                | LANG          | Ron           | Testing/Debugging        |                                            |
-| APE(C99-C11)/GCC  | LANG          | Alvaro        | Testing                  |                                            |
-| Profiling         | INTERNALS     | Keith         | Testing                  |                                            |
-| Build             | TOOLS         | Sevki         | Testing/Debugging        |                                            |
-| FreeBSD IP stack  | NETWORKING    |               |                          |                                            |
-| USB support       | INTERNALS     | Ron           | Testing                  |                                            |
-| TLS upgrade       | INTERNALS     | Rafael        | Development              | Needed libcrypt                            |
-| Clang             | LANG          | Ron/Sevki     | Development              | De-anonymizing structs, fmt code           |
-| Missing programs  | TOOLS         | Keith         | Testing                  | Trying to make Harvey more habitable       |
+| Go                | Lang          | Ron           | Testing/Debugging        |                                            |
+| APE(C99-C11)/GCC  | Lang          | Alvaro        | Testing                  |                                            |
+| Profiling         | Internals     | Keith         | Testing                  |                                            |
+| Build             | Tools         | Sevki         | Testing/Debugging        |                                            |
+| FreeBSD IP stack  | Networking    |               |                          |                                            |
+| USB support       | Internals     | Ron           | Testing                  |                                            |
+| TLS upgrade       | Internals     | Rafael        | Development              | Needed libcrypt                            |
+| Clang             | Lang          | Ron/Sevki     | Development              | De-anonymizing structs, fmt code           |
+| Missing programs  | Tools         | Keith         | Testing                  | Trying to make Harvey more habitable       |
 | X11               | VGA           |               |                          |                                            |
-| MMAP              | INTERNALS     | Ron           | Development              | New pager "Pager"                          |
-| Scheduler         | INTERNALS     | Ron/Dan       | Testing/Debugging        | Fix SMP, abandon AMP                       |
-| Unix ports        | TOOLS         | Alvaro/Rafael | Development              | Essential programs to build toolchain      |
-| GDB server        | TOOLS         | Ron           | Testing                  | Essential toolchain and debugging programs |
-| Iozone            | TOOLS         | Rafael        | Testing (port)           | http://www.iozone.org/                     |
-| devmntn #N device | INTERNALS     | Keith         | Testing/experimental     | Needed libcrypt                            |
+| MMAP              | Internals     | Ron           | Development              | New pager "Pager"                          |
+| Scheduler         | Internals     | Ron/Dan       | Testing/Debugging        | Fix SMP, abandon AMP                       |
+| Unix ports        | Tools         | Alvaro/Rafael | Development              | Essential programs to build toolchain      |
+| GDB server        | Tools         | Ron           | Testing                  | Essential toolchain and debugging programs |
+| Iozone            | Tools         | Rafael        | Testing (port)           | http://www.iozone.org/                     |
+| devmntn #N device | Internals     | Keith         | Testing/experimental     | Needed libcrypt                            |
 | RISC-V arch port  | System/Kernel | Ron/John      | Development/experimental | Bringing up Harvey to RISC-V architecture  |
 | ZFS               | System        | Rafael        | Development/experimental | Bringing up ZFS file system                |
 | ZFS-fuse          | System        | Keith         | Development/experimental | Bringing up ZFS-fuse file server           |
