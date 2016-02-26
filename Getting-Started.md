@@ -79,6 +79,8 @@ Getting rio GUI on Harvey
 You can use [drawterm](https://github.com/0intro/drawterm) to have rio working.
 Also you can start a terminal with native rio using vesa driver and setting up append params in GO9PRUN to something like this:
 
-	-append "service=**terminal** nobootprompt=tcp fs=10.0.2.2 auth=127.0.0.1 nvram=/boot/nvram nvrlen=512 nvroff=0 **user=harvey mouseport=ps2 vgasize=1024x768x8 monitor=vesa**" \
+<pre>
+-append "service=<b>terminal</b> nobootprompt=tcp fs=10.0.2.2 auth=127.0.0.1 nvram=/boot/nvram nvrlen=512 nvroff=0 <b>user=harvey mouseport=ps2 vgasize=1024x768x8 monitor=vesa</b>" \
+</pre>
 
 Come to our [list](http://groups.google.com/forum/#!forum/harvey) to see and learn more things. Don't forget looking at ["Virtual disk with Fossil and Venti on Harvey"](https://github.com/Harvey-OS/harvey/wiki/Virtual-disk-with-Fossil-and-Venti-on-Harvey) section for how to setup your disk.
