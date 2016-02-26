@@ -33,7 +33,9 @@ Then all is ready to boot into Harvey with our new blank disk.
 
 To boot Harvey with an ahci driver and our new virtual disk:
 
-    kvm -s -cpu Opteron_G5 -smp 8 -m 2048 -monitor stdio -serial /dev/pts/2 --machine pc -net nic,model=rtl8139 -net user,hostfwd=tcp::1522-:1522 -redir tcp:17010::17010 -redir tcp:17013::17013 -device ahci,id=ahci -drive id=disk,file=/home/elbing/source/plan9/harvey.qcow2,index=0,cache=writeback,if=none -device ide-drive,drive=disk,bus=ahci.0 -append "nobootprompt=tcp fs=10.0.2.2 auth=10.0.2.2 nvram=/boot/nvram nvrlen=512 nvroff=0" -kernel $PATHTOYOURKERNEL/harvey.32bit
+<pre>
+kvm -s -cpu Opteron_G5 -smp 8 -m 2048 -monitor stdio -serial /dev/pts/2 --machine pc -net nic,model=rtl8139 -net user,hostfwd=tcp::1522-:1522 -redir tcp:17010::17010 -redir tcp:17013::17013 -device ahci,id=ahci -drive id=disk,file=/home/elbing/source/plan9/harvey.qcow2,index=0,cache=writeback,if=none -device ide-drive,drive=disk,bus=ahci.0 -append "nobootprompt=tcp fs=10.0.2.2 auth=10.0.2.2 nvram=/boot/nvram nvrlen=512 nvroff=0" -kernel $PATHTOYOURKERNEL/harvey.32bit
+</pre>
 
 Once in Harvey, with our disk loaded but running from Go9P, let's go to complete the set up of the disk **from Harvey**:
 
@@ -74,13 +76,15 @@ Config file for venti:
 
 Continuing with venti installation:
 
-    # venti/fmtindex /usr/harvey/venti.conf
-    fmtindex: 13 arenas, 39,727 index buckets, 6,523,838,464 bytes storage
-    # venti/conf -w /dev/sdE0/arenas < /usr/harvey/venti.conf
-    "WE ARE ASSUMING YOUR CONFIG IS LESS THAN 8k. IF NOT, THINGS WILL GO BADLY"
-    # venti/venti -c /dev/sdE0/arenas
-    2015/1120 23:46:17 venti: conf...venti/venti: mem 2,236,962 bcmem 4,473,924 icmem 6,710,886...init...icache  6,710,886 bytes = 66,728 entries; 4 scache
-    sync...announce tcp!127.0.0.1!venti...serving.
+<pre>
+# venti/fmtindex /usr/harvey/venti.conf
+fmtindex: 13 arenas, 39,727 index buckets, 6,523,838,464 bytes storage
+# venti/conf -w /dev/sdE0/arenas &#60; /usr/harvey/venti.conf
+"WE ARE ASSUMING YOUR CONFIG IS LESS THAN 8k. IF NOT, THINGS WILL GO BADLY"
+# venti/venti -c /dev/sdE0/arenas
+2015/1120 23:46:17 venti: conf...venti/venti: mem 2,236,962 bcmem 4,473,924 icmem 6,710,886...init...icache  6,710,886 bytes = 66,728 entries; 4 scache
+sync...announce tcp!127.0.0.1!venti...serving.
+</pre>
 
 **Very important!**
 
@@ -205,20 +209,22 @@ And let's go to do it:
 
 Conclusion: the partitions you see are **in the driver** not on the disk, as you are acustomed.
 
-    # venti=127.0.0.1
-    # venti/venti -c /dev/sdE0/arenas
-    2015/1120 23:37:58 venti: conf...venti/venti: mem 2,236,962 bcmem 4,473,924 icmem 6,710,886...init...icache 6,710,886 bytes = 66,728 entries; 4 scache
-    sync...2015/1120 23:37:59 arenas00: indexing 20416 clumps...
-    announce tcp!127.0.0.1!venti...serving.
-    # fossil/fossil -f /dev/sdE0/fossil
-    fsys: dialing venti at net!127.0.0.1!venti
-    # mount /srv/fossil /n/fossil
-    # ls /n/fossil
-    /n/fossil/adm
-    /n/fossil/amd64
-    # du -a /n/fossil | wc
-        437     874   14755
-    # echo it is all there.
+<pre>
+# venti=127.0.0.1
+# venti/venti -c /dev/sdE0/arenas
+2015/1120 23:37:58 venti: conf...venti/venti: mem 2,236,962 bcmem 4,473,924 icmem 6,710,886...init...icache 6,710,886 bytes = 66,728 entries; 4 scache
+sync...2015/1120 23:37:59 arenas00: indexing 20416 clumps...
+announce tcp!127.0.0.1!venti...serving.
+# fossil/fossil -f /dev/sdE0/fossil
+fsys: dialing venti at net!127.0.0.1!venti
+# mount /srv/fossil /n/fossil
+# ls /n/fossil
+/n/fossil/adm
+/n/fossil/amd64
+# du -a /n/fossil | wc
+    437     874   14755
+# echo it is all there.
+</pre>
 
 Hey, they are all there.
 
