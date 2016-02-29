@@ -75,7 +75,7 @@ Where 5555 is forwarded to the Harvey instance. This gives you a prompt
 
 ###Getting rio GUI on Harvey
 
-You can use [drawterm](https://github.com/0intro/drawterm) to have rio working.
+You can use [drawterm](https://github.com/0intro/drawterm) to have rio working.  To make this work with qemu, you **must** add the user 'none' to your host system or the listen command which serves the connection will fail to start.
 Also you can start a terminal with native rio using vesa driver and setting up append params in GO9PRUN to something like this:
 
 <pre>
