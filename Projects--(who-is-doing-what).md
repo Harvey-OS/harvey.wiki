@@ -10,10 +10,10 @@ ___________________________
 |-------------------|---------------|---------------|--------------------------|--------------------------------------------|
 | Vesa              | VGA           | Ron           | Testing                  |                                            |
 | Mouse             | VGA           | Ron           | Testing                  | Hardware driver                            |
-| Go                | Lang          | Ron           | Testing/Debugging        |                                            |
+| Go                | Lang          | Ron           | Testing        |                                            |
 | APEX(C99-C11)/GCC  | Lang          | Alvaro        | Testing                  |                                            |
 | Profiling         | Internals     | Keith         | Testing                  |                                            |
-| Build             | Tools         | Sevki         | Testing/Debugging        |                                            |
+| Build             | Tools         | Sevki         | Testing        |                                            |
 | FreeBSD IP stack  | Networking    |               |                          |                                            |
 | USB support       | Internals     | Ron           | Testing                  |                                            |
 | TLS upgrade       | Internals     | Rafael        | Development              | Needed libcrypt                            |
@@ -21,11 +21,11 @@ ___________________________
 | Missing programs  | Tools         | Keith         | Testing                  | Trying to make Harvey more habitable       |
 | X11               | VGA           |               |                          |                                            |
 | MMAP              | Internals     | Ron           | Development              | New pager "Pager"                          |
-| Scheduler         | Internals     | Ron/Dan       | Testing/Debugging        | Fix SMP, abandon AMP                       |
+| Scheduler         | Internals     | Ron/Dan       | Testing      | Fix SMP, abandon AMP                       |
 | Unix ports        | Tools         | Alvaro/Rafael | Development              | Essential programs to build toolchain      |
 | GDB server        | Tools         | Ron           | Testing                  | Essential toolchain and debugging programs |
 | Iozone            | Tools         | Rafael        | Testing (port)           | http://www.iozone.org/                     |
-| devmntn #N device | Internals     | Keith         | Testing/experimental     | Needed libcrypt                            |
-| RISC-V arch port  | System/Kernel | Ron/John      | Development/experimental | Bringing up Harvey to RISC-V architecture  |
-| ZFS               | System        | Rafael        | Development/experimental | Bringing up ZFS file system                |
-| ZFS-fuse          | System        | Keith         | Development/experimental | Bringing up ZFS-fuse file server           |
+| devmntn #N device | Internals     | Keith         | Development| Needed libcrypt                            |
+| RISC-V arch port  | System/Kernel | Ron/John      | Development| Bringing up Harvey to RISC-V architecture  |
+| ZFS               | System        | Rafael        | Development| Bringing up ZFS file system                |
+| ZFS-fuse          | System        | Keith         | Development| Bringing up ZFS-fuse file server           |
