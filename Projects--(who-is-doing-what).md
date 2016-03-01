@@ -11,7 +11,7 @@ ___________________________
 | Vesa              | VGA           | Ron           | Testing                  |                                            |
 | Mouse             | VGA           | Ron           | Testing                  | Hardware driver                            |
 | Go                | Lang          | Ron           | Testing/Debugging        |                                            |
-| APE(C99-C11)/GCC  | Lang          | Alvaro        | Testing                  |                                            |
+| APEX(C99-C11)/GCC  | Lang          | Alvaro        | Testing                  |                                            |
 | Profiling         | Internals     | Keith         | Testing                  |                                            |
 | Build             | Tools         | Sevki         | Testing/Debugging        |                                            |
 | FreeBSD IP stack  | Networking    |               |                          |                                            |
