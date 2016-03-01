@@ -1,1 +1,1 @@
-[_The Harvey OS team - 2016_](http://harvey-os.org)
+[**The Harvey OS team - 2016**](http://harvey-os.org)
