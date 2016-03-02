@@ -8,6 +8,8 @@ One, if you have Plan 9 Port installed, you can simply use listen1:
 
 The second option is to add it to /etc/inetd.conf:
 
-	567	stream	tcp	nowait	root	/usr/sbin/chroot	chroot /path/to/harvey/util/auth /bin/authsrv9
+<pre>
+567	stream	tcp	nowait	root	/usr/sbin/chroot	chroot /path/to/harvey/util/auth /bin/authsrv9
+</pre>
 
 Once you've saved the file, do "pkill -HUP inetd" to restart it.
