@@ -5,7 +5,7 @@ This code of conduct outlines our rules and expectations for everybody participa
 
 ### Mailing list and chat etiquette
 
-We have a friendly and productive atmosphere on our mailing lists, development / code review tools and IRC chat rooms. Our principles evolve around the following:
+We have a friendly and productive atmosphere on our mailing lists, development / code review tools and Slack channels. Our principles evolve around the following:
 
 * It's not the user's fault if something goes wrong.
 * Attempt collaboration before conflict.
