@@ -1,6 +1,7 @@
 # Welcome to the Harvey's wiki!
 
-Harvey is a 64 bit Operating System based on [Plan 9 from Bell Labs](https://en.wikipedia.org/wiki/Plan_9_from_Bell_Labs) and [NIX](http://lsub.org/ls/projects.html), **[under GPL](http://www.gnu.org/licenses/old-licenses/gpl-2.0.en.html)**. We're improving the kernel and userland, trying to bring up a full usable operating system, modern and, at the same time, keeping ideas and concepts from Plan 9 what we consider very interesting. Harvey is a general purpose operating system, so every idea you can think could be welcome here. Come and see, and do it by yourself.
+Harvey is a 64 bit Operating System based on [Plan 9 from Bell Labs](https://en.wikipedia.org/wiki/Plan_9_from_Bell_Labs), in addition to researching code from [NIX](http://lsub.org/ls/projects.html) and [NxM](https://github.com/rminnich/NxM), **[under GPL](http://www.gnu.org/licenses/old-licenses/gpl-2.0.en.html)**. For now it runs in x86_64 machines, but we're working at RISCV support. We're improving now the kernel and userland, trying to bring up a full usable operating system, modern and, at the same time, keeping ideas and concepts from Plan 9 what we consider very interesting.  
+Harvey is a general purpose operating system, so every idea you can think could be welcome here. Come and see, and do it by yourself.
 
 ### Getting Started
 
