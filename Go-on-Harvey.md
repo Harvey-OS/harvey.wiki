@@ -10,6 +10,7 @@ For Go 1.5 and later you need a go install to bootstrap the go compiler written 
     cd go1.4
     git clone git@github.com:golang/go.git go
     cd go/src
+    git checkout release-branch.go1.4
     bash make.bash
 
 ## Building Go for Harvey
