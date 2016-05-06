@@ -8,24 +8,24 @@ ___________________________
 
 | PROJECT           | CATEGORY      | WHO           | STATUS                   | COMMENTS                                   |
 |-------------------|---------------|---------------|--------------------------|--------------------------------------------|
-| Vesa              | VGA           | Ron           | Testing                  |                                            |
+| Vesa              | VGA           | Ron           | Stable                  |                                            |
 | Mouse             | VGA           | Ron           | Testing                  | Hardware driver                            |
 | Go                | Lang          | Ron           | Testing        |                                            |
-| APEX(C99-C11)/GCC  | Lang          | Alvaro        | Testing                  |                                            |
+| APEX(C99-C11)/GCC  | Lang          | Alvaro        | Testing                  | New MUSL libc stdio                                       |
 | Profiling         | Internals     | Keith         | Testing                  |                                            |
 | Build             | Tools         | Sevki         | Testing        |                                            |
 | FreeBSD IP stack  | Networking    |               |                          |                                            |
 | USB support       | Internals     | Ron           | Testing                  |                                            |
 | TLS upgrade       | Internals     | Rafael        | Development              | Needed libcrypt                            |
-| Clang             | Lang          | Ron/Sevki     | Development              | De-anonymizing structs, fmt code           |
+| Clang             | Lang          | Ron/Sevki     | Testing                  | De-anonymizing structs           |
 | Missing programs  | Tools         | Keith         | Testing                  | Trying to make Harvey more habitable       |
 | X11               | VGA           |               |                          |                                            |
 | MMAP              | Internals     | Ron           | Development              | New pager "Pager"                          |
-| Scheduler         | Internals     | Ron/Dan       | Testing      | Fix SMP, abandon AMP                       |
+| Scheduler         | Internals     | Ron/Dan       | Stable      | Maintained                       |
 | Unix ports        | Tools         | Alvaro/Rafael | Development              | Essential programs to build toolchain      |
 | GDB server        | Tools         | Ron           | Testing                  | Essential toolchain and debugging programs |
 | Iozone            | Tools         | Rafael        | Testing (port)           | http://www.iozone.org/                     |
 | devmntn #N device | Internals     | Keith         | Development| Needed libcrypt                            |
 | RISC-V arch port  | System/Kernel | Ron/John      | Development| Bringing up Harvey to RISC-V architecture  |
 | ZFS               | System        | Rafael        | Development| Bringing up ZFS file system                |
-| ZFS-fuse          | System        | Keith         | Development| Bringing up ZFS-fuse file server           |
+| ZFS-fuse          | System        | Rafael        | Development| Bringing up ZFS-fuse file server           |
