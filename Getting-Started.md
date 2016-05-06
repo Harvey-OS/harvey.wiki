@@ -11,7 +11,7 @@ This file is a quick list of instructions to get you started quickly.
 
 ### How to get Prerequisites
 
-To build Harvey and play with it, you need to have `git`, `golang`, `qemu`, `gcc`,
+To build Harvey and play with it, you need to have `git`, `golang`, `qemu`, `gcc`, `clang`,
 `binutils` and `bison` installed. On a Debian, Ubuntu or other .deb system,
 you should be able to get going with
 
