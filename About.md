@@ -5,6 +5,7 @@
 - AMD 64 bit
 - Modern, simplified syscall system
 - GCC toolchain means you can use gdb(!)
+- Clang compatible (highly recommended!)
 - Compile in Linux or OSX using Harvey's headers and libs, no need to change anything else
 - Fast compilation of the whole system
 - All Plan9 userland apps available
