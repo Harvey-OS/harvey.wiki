@@ -40,7 +40,11 @@ You'll need to bootstrap everything the first time:
 This will set up the git repo for code review and build the `build` tool.
 You should now be able to build everything by running
 
-	export ARCH=amd64; build
+	ARCH=amd64 util/build
+
+In case you want to build it with clang:
+
+	CC=clang ARCH=amd64 util/build
 
 Once building is complete, you can try booting the kernel with qemu
 
