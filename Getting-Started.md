@@ -1,6 +1,6 @@
 #  Getting started
 
-This is Plan 9 for amd64 built with clang and gcc.
+This is Plan 9 for amd64 built with clang or gcc.
 
 This file is a quick list of instructions to get you started quickly.
 
