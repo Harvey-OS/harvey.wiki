@@ -48,7 +48,7 @@ In case you want to build it with clang:
 
 Once building is complete, you can try booting the kernel with qemu
 
-	(cd sys/src/9/amd64 && sh ../../../../util/GO9PRUN)
+	(HARVEY=$(pwd) && cd sys/src/9/amd64 && sh ../../../../util/GO9PRUN)
 
 ### Getting ninep to serve your files
 
@@ -69,7 +69,7 @@ Well, after this parenthesis, you can run ninep manually in another shell sessio
 
 	util/ufs -root=/$HARVEY-REPO_PATH -user=harvey
 
-Once ninep is running, just boot Harvey with this:
+Once ninep is running, move to Harvey's repo directory and just boot Harvey with this:
 
 	(export HARVEY=$(pwd) && cd sys/src/9/amd64 && sh ../../../../util/GO9PRUN)
 
