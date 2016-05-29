@@ -1,6 +1,6 @@
 #  Getting started
 
-This is Plan 9 for amd64 built with clang or gcc.
+This is Plan 9 for amd64 built with clang, gcc or icc ([Intel Compiler](https://software.intel.com/en-us/node/522349)).
 
 This file is a quick list of instructions to get you started quickly.
 
@@ -11,7 +11,7 @@ This file is a quick list of instructions to get you started quickly.
 
 ### How to get Prerequisites
 
-To build Harvey and play with it, you need to have `git`, `golang`, `qemu`, `gcc`, `clang`,
+To build Harvey and play with it, you need to have `git`, `golang`, `qemu`, `gcc`, `clang`, `icc`,
 `binutils` and `bison` installed. On a Debian, Ubuntu or other .deb system,
 you should be able to get going with
 
@@ -87,7 +87,17 @@ You can use [drawterm](https://github.com/0intro/drawterm) to have rio working. 
 Also you can start a terminal with native rio using vesa driver and setting up append params in GO9PRUN to something like this:
 
 <pre>
--append "service=<b>terminal</b> nobootprompt=tcp fs=10.0.2.2 auth=127.0.0.1 nvram=/boot/nvram nvrlen=512 nvroff=0 <b>user=harvey mouseport=ps2 vgasize=1024x768x8 monitor=vesa</b>" \
+-append "service=<b>terminal</b> nobootprompt=tcp fs=10.0.2.2 auth=127.0.0.1 nvram=/boot/nvram nvrlen=512 nvroff=0 <b>user=harvey mouseport=ps2 vgasize=1024x768x8 monitor=vesa</b>"
 </pre>
+
+Those params will be get my `/rc/bin/termrc` to start your rio environment with harvey's profile (`/usr/harvey/rc/lib/profile`).
+You can run rio in a cpu server too, in fact the kernel is the same, with this series of commands:
+
+```
+cpu% aux/mouse ps2intellimouse
+cpu% ms&
+cpu% aux/realemu
+cpu% aux/vga -m vesa -l 1024x768x24
+```
 
 Come to our [list](http://groups.google.com/forum/#!forum/harvey) to see and learn more things. Don't forget looking at ["Virtual disk with Fossil and Venti on Harvey"](https://github.com/Harvey-OS/harvey/wiki/Virtual-disk-with-Fossil-and-Venti-on-Harvey) section for how to setup your disk.
