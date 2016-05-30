@@ -19,9 +19,9 @@ Now let's go to make a DOS files system into nbd0p1:
 
     mkdosfs /dev/nbd0p1 -s 64 -F 32 -I
 
-And now install extlinux and copy your Harvey's kernel inside (mounting dir is optional, name it as you like).
+And now install syslinux and copy your Harvey's kernel inside (mounting dir is optional, name it as you like).
 
-    sudo extlinux -i /dev/nbd0p1
+    sudo cat /usr/lib/syslinux/bios/mbr.bin >/dev/nbd0
     sudo mount /dev/nbd0p1 disk/
     sudo cp ../sys/src/9/amd64/harvey.32bit disk/harvey
 
