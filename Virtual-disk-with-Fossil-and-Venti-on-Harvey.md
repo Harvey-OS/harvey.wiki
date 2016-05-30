@@ -21,7 +21,7 @@ Now let's go to make a DOS files system into nbd0p1:
 
 And now install syslinux and copy your Harvey's kernel inside (mounting dir is optional, name it as you like).
 
-    sudo cat /usr/lib/syslinux/bios/mbr.bin >/dev/nbd0
+    sudo cat /usr/lib/syslinux/modules/bios/mbr.bin >/dev/nbd0
     sudo mount /dev/nbd0p1 disk/
     sudo cp ../sys/src/9/amd64/harvey.32bit disk/harvey
 
