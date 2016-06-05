@@ -19,4 +19,4 @@ There you can share your doubts, ideas and progress.
 
 Here's our blog: *[Harvey blog](http://blog.harvey-os.org/)*
 
-Here's our Slack channels: *[#general channel on Slack](https://harvey-slack.herokuapp.com/)* 
+Here's our Slack channels: *[Sign-up for Harvey Slack](https://harvey-slack.herokuapp.com/)* 
