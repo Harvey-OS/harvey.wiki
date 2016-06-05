@@ -11,12 +11,9 @@ Else, jump right into *[Getting Started](https://github.com/Harvey-OS/harvey/wik
 
 ## Links
 
-Here's our website: *[Harvey OS](http://harvey-os.org/)*  
+- *[Web Page](http://harvey-os.org/)*  
 You can check it for more information and news about the project.
-
-Here's our Mailing list: *[Harvey](http://groups.google.com/forum/#!forum/harvey)*  
+- *[Mailing List](http://groups.google.com/forum/#!forum/harvey)*  
 There you can share your doubts, ideas and progress.
-
-Here's our blog: *[Harvey blog](http://blog.harvey-os.org/)*
-
-Here's our Slack channels: *[Sign-up for Harvey Slack](https://harvey-slack.herokuapp.com/)* 
+- *[Blog](http://blog.harvey-os.org/)*
+- *[Harvey Slack](https://harvey-slack.herokuapp.com/)* 
