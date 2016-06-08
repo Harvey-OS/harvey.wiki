@@ -12,10 +12,15 @@ This file is a quick list of instructions to get you started quickly.
 ### How to get Prerequisites
 
 To build Harvey and play with it, you need to have `git`, `golang`, `qemu`, `gcc`, `clang`, `icc`,
-`binutils` and `bison` installed. On a Debian, Ubuntu or other .deb system,
-you should be able to get going with
+`binutils` and `bison` installed.
+
+#### Linux
+
+On a Debian, Ubuntu or other .deb system, you should be able to get going with:
 
 	sudo aptitude install git golang build-essential bison qemu-system
+
+#### MacOSX
 
 If you are on a Mac, you should install macports (https://www.macports.org/) and do
 
@@ -30,6 +35,8 @@ or if you use homebrew (https://http://brew.sh/)
 	brew install sevki/gcc_cross_compilers/x86_64-elf-gcc
 	brew install qemu go
 	export TOOLPREFIX=x86_64-elf-
+
+#### FreeBSD
 
 If you are in a FreeBSD (tested on 10.3-RELEASE-p5), you should do:
 
