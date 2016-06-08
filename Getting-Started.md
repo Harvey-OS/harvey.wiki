@@ -31,6 +31,11 @@ or if you use homebrew (https://http://brew.sh/)
 	brew install qemu go
 	export TOOLPREFIX=x86_64-elf-
 
+If you are in a FreeBSD (tested on 10.3-RELEASE-p5), you should do:
+ 	pkg install git go bash gcc bison
+ 	ln -s /usr/local/bin/bash /bin/bash
+ 	export PATH=/usr/local/bin:$PATH
+
 ### BUILD
 
 You'll need to bootstrap everything the first time:
