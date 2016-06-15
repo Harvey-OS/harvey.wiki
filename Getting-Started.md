@@ -44,6 +44,12 @@ If you are in a FreeBSD (tested on 10.3-RELEASE-p5), you should do:
  	ln -s /usr/local/bin/bash /bin/bash
  	export PATH=/usr/local/bin:$PATH
 
+#### OpenBSD
+
+In case you were in an OpenBSD box, you should do:
+
+ 	pkg_add install git go bash gcc bison
+
 ### BUILD
 
 You'll need to bootstrap everything the first time:
@@ -58,6 +64,10 @@ You should now be able to build everything by running
 In case you want to build it with clang:
 
 	CC=clang ARCH=amd64 util/build
+
+For OpenBSD users who want to use gcc:
+
+	CC=egcc ARCH=amd64 util/build
 
 Once building is complete, you can try booting the kernel with qemu
 
