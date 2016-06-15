@@ -40,15 +40,14 @@ or if you use homebrew (https://http://brew.sh/)
 
 If you are in a FreeBSD (tested on 10.3-RELEASE-p5), you should do:
 
- 	pkg install git go bash gcc bison
- 	ln -s /usr/local/bin/bash /bin/bash
+ 	pkg install git go gcc bison
  	export PATH=/usr/local/bin:$PATH
 
 #### OpenBSD
 
 In case you were in an OpenBSD box (tested on 5.9 GENERIC#1761), you should do:
 
- 	pkg_add install git go bash gcc bison
+ 	pkg_add install git go gcc bison
 
 ### BUILD
 
