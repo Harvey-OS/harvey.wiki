@@ -46,7 +46,7 @@ If you are in a FreeBSD (tested on 10.3-RELEASE-p5), you should do:
 
 #### OpenBSD
 
-In case you were in an OpenBSD box, you should do:
+In case you were in an OpenBSD box (tested on 5.9 GENERIC#1761), you should do:
 
  	pkg_add install git go bash gcc bison
 
