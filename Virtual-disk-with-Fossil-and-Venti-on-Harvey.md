@@ -71,7 +71,7 @@ Config file for venti:
     index main
     isect /dev/sdE0/isect
     arenas /dev/sdE0/arenas
-    addr 127.0.0.1
+    addr tcp!127.0.0.1!venti
     .
     w
     72
@@ -108,7 +108,7 @@ You can do this file from linux and putting it into your Go9P root or you can us
     fsys main open -AWP
     fsys main
 
-    # fossil/conf -w /dev/sdE0/fossil < /usr/harvey/flproto
+    # fossil/conf -w /dev/sdE0/fossil < /tmp/flproto
     # fossil/fossil -f /dev/sdE0/fossil
     fsys: dialing venti at net!127.0.0.1!venti
 
