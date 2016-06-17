@@ -67,6 +67,7 @@ fmtisect /dev/sdE0/isect: 39,727 buckets of 215 entries, 524,288 bytes for index
 Config file for venti:
 
     # ed /tmp/venti.conf
+    a
     /tmp/venti.conf
     index main
     isect /dev/sdE0/isect
@@ -74,7 +75,7 @@ Config file for venti:
     addr tcp!127.0.0.1!venti
     .
     w
-    72
+    (ed will print 72)
     q
 
 Continuing with venti installation:
