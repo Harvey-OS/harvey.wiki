@@ -5,7 +5,7 @@ to catch errors called through the error() function.
 
 Use
 This example shows how these functions are used:
-
+```c
     // Get the Proc structure (must be called 'up')
     Proc *up = externup();		
     
@@ -20,4 +20,5 @@ This example shows how these functions are used:
     ... code that might call error() ...
     
     // Remove the local handler
-    poperror();			
+    poperror();	
+```		
