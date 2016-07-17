@@ -81,9 +81,9 @@ Config file for venti:
 Continuing with venti installation:
 
 <pre>
-# venti/fmtindex /usr/harvey/venti.conf
+# venti/fmtindex /tmp/venti.conf
 fmtindex: 13 arenas, 39,727 index buckets, 6,523,838,464 bytes storage
-# venti/conf -w /dev/sdE0/arenas &#60; /usr/harvey/venti.conf
+# venti/conf -w /dev/sdE0/arenas &#60; /tmp/venti.conf
 "WE ARE ASSUMING YOUR CONFIG IS LESS THAN 8k. IF NOT, THINGS WILL GO BADLY"
 # venti/venti -c /dev/sdE0/arenas
 2015/1120 23:46:17 venti: conf...venti/venti: mem 2,236,962 bcmem 4,473,924 icmem 6,710,886...init...icache  6,710,886 bytes = 66,728 entries; 4 scache
