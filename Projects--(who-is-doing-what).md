@@ -8,20 +8,17 @@ ___________________________
 
 | PROJECT           | CATEGORY      | WHO           | STATUS                   | COMMENTS                                   |
 |-------------------|---------------|---------------|--------------------------|--------------------------------------------|
-| Vesa              | VGA           | Ron           | Stable                  |                                            |
 | Mouse             | VGA           | Ron           | Testing                  | Hardware driver                            |
 | Go                | Lang          | Ron           | Testing        |                                            |
-| APEX(C99-C11)/GCC  | Lang          | Alvaro        | Testing                  | New MUSL libc stdio and native compilers                                      |
+| APEX(C99-C11)/GCC  | Lang          | Alvaro        | Testing                  | Native toolchain over real hardware                                      |
 | Profiling         | Internals     | Keith         | Testing                  |                                            |
-| Build             | Tools         | Sevki         | Testing        |                                            |
+| mkx (build tool)             | Tools         | Sevki         | Testing        |                                            |
 | FreeBSD IP stack  | Networking    |               |                          |                                            |
-| USB support       | Internals     | Ron           | Testing                  |                                            |
 | TLS upgrade       | Internals     | Rafael        | Development              | Needed libcrypt                            |
 | Clang             | Lang          | Ron/Sevki     | Testing                  | De-anonymizing structs           |
 | Missing programs  | Tools         | Keith         | Testing                  | Trying to make Harvey more habitable       |
 | X11               | VGA           |               |                          |                                            |
 | MMAP              | Internals     | Ron           | Development              | New pager "Pager"                          |
-| Scheduler         | Internals     | Ron/Dan       | Stable      | Maintained                       |
 | Unix ports        | Tools         | Alvaro/Rafael | Development              | Essential programs to build different  toolchains      |
 | GDB server        | Tools         | Ron           | Testing                  | Essential toolchain and debugging programs |
 | Iozone            | Tools         | Rafael        | Testing (port)           | http://www.iozone.org/                     |
@@ -30,5 +27,6 @@ ___________________________
 | ZFS               | System        | Rafael        | Development| Bringing up ZFS file system                |
 | ZFS-fuse          | System        | Rafael        | Development| Bringing up ZFS-fuse file server           |
 | aarch64 arch port | System/kernel | Dan           | Development| Bringing up Harvey to ARM 64 architecture  |
-| ninep             | FS            | Ron/Nathan    | Development| New ninep file server improved             |
+| ninep             | FS            | Ron/Nathan    | Testing| New ninep file server improved             |
 | Media, webs, blog, social | Other         | Sevki/Paul    | Maintaining| Showing Harvey to the world  |
+| ACPI             | Kernel            | Ron    | Development| Researching ways for ACPI             |
