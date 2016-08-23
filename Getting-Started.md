@@ -1,6 +1,6 @@
 #  Getting started
 
-This is Plan 9 for amd64 built with clang, gcc or icc ([Intel Compiler](https://software.intel.com/en-us/node/522349)).
+This is a distributed operating system, based on Plan 9. It can be built with clang, gcc or icc ([Intel Compiler](https://software.intel.com/en-us/node/522349)). And we are working to port it to more architectures. Our main line is amd64.
 
 This file is a quick list of instructions to get you started quickly.
 
