@@ -1,6 +1,8 @@
 ## Setting up a virtual disk from Linux
 
-First of all, we need to set up a disk from Linux, because Harvey's prep/fdisk utilities inherited from Plan 9 are not ready to prepare a disk with syslinux/extlinux as bootloader yet. Remember: Harvey is a work in progress. So first of all, let's go to create a qcow2 virtual disk for Qemu:
+This howto will do you can set up a Fossil/Venti disk, which means we'll have to manage some Plan 9 concepts around here. When we have another kind of file server, concepts will be different too.
+
+First of all, we need to set up a disk from Linux, because Harvey's prep/fdisk utilities are not ready to prepare a disk with syslinux/extlinux as bootloader yet. Remember: Harvey is a work in progress. So first of all, let's go to create a qcow2 virtual disk for Qemu:
 
     qemu-img create -f qcow2 harvey.qcow2 20G
 
@@ -10,7 +12,7 @@ Now we need to be able to mount the disk in linux in order to make partitions on
     sudo qemu-nbd -c /dev/nbd0 harvey.qcow2
     sudo fdisk /dev/nbd0
 
-Once you are into fdisk, just follows the instructions to make a DOS partition: "o" for DOS partition table, "n" to create new, give it around 40MB (you won't need too much for kernel and extlinux), toggle bootable with "a" and after all of that, make a new partition of Plan 9 type and nothing more. You should have something like this:
+Once you are into fdisk, just follows the instructions to make a DOS partition: "o" for DOS partition table, "n" to create new, give it around 40MB (you won't need too much for kernel and extlinux), toggle bootable with "a" and after all of that, make a new partition of Plan 9 type (we're setting up a fossil disk and it uses Plan 9 partition type) and nothing more. You should have something like this:
 
     /dev/nbd0p1 *            63    80324    80262  39,2M  c W95 FAT32 (LBA)
     /dev/nbd0p2           80325 41929649 41849325    20G 39 Plan 9
@@ -35,7 +37,7 @@ Then it's all ready now to boot into Harvey with our new blank disk.
 To boot Harvey with an ahci driver and our new virtual disk:
 
 <pre>
-kvm -s -cpu Opteron_G5 -smp 8 -m 2048 -monitor stdio -serial /dev/pts/2 --machine pc -net nic,model=rtl8139 -net user,hostfwd=tcp::1522-:1522 -redir tcp:17010::17010 -redir tcp:17013::17013 -device ahci,id=ahci -drive id=disk,file=/home/elbing/source/plan9/harvey.qcow2,index=0,cache=writeback,if=none -device ide-drive,drive=disk,bus=ahci.0 -append "nobootprompt=tcp fs=10.0.2.2 auth=10.0.2.2 nvram=/boot/nvram nvrlen=512 nvroff=0" -kernel $PATHTOYOURKERNEL/harvey.32bit
+kvm -s -cpu Opteron_G5 -smp 8 -m 2048 -monitor stdio -serial /dev/pts/2 --machine pc -net nic,model=rtl8139 -net user,hostfwd=tcp::1522-:1522 -redir tcp:17010::17010 -redir tcp:17013::17013 -device ahci,id=ahci -drive id=disk,file=/home/elbing/source/harvey/harvey.qcow2,index=0,cache=writeback,if=none -device ide-drive,drive=disk,bus=ahci.0 -append "nobootprompt=tcp fs=10.0.2.2 auth=10.0.2.2 nvram=/boot/nvram nvrlen=512 nvroff=0" -kernel $PATHTOYOURKERNEL/harvey.32bit
 </pre>
 
 Once in Harvey, with our disk loaded but running from Go9P, let's go to complete the set up of the disk **from Harvey**:
