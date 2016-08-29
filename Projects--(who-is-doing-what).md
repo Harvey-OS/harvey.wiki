@@ -30,3 +30,4 @@ ___________________________
 | ninep             | FS            | Ron/Nathan    | Testing| New ninep file server improved             |
 | Media, webs, blog, social | Other         | Sevki/Paul    | Maintaining| Showing Harvey to the world  |
 | ACPI             | Kernel            | Ron    | Development| Researching ways for ACPI             |
+| Virtio | Kernel            | Dmitry | Development| Bringing Virtio drivers to Harvey             |
