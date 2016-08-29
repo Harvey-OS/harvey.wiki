@@ -81,7 +81,13 @@ server for Harvey. Usually `bootstrap.sh` script will do this for you, but if yo
 	git submodule update
 	export GOPATH=$(pwd)/util
 	export GOBIN=$(pwd)/util
-	go install github.com/rminnich/ninep/srv/examples/ufs
+	go install github.com/Harvey-OS/ninep/cmd/ufs
+
+In case last would give you some problem, try installing libs first:
+
+	go install github.com/Harvey-OS/ninep/protocol
+	go install github.com/Harvey-OS/ninep/filesystem
+
 
 After these, you have util/ufs and **you must add "harvey" and "none" users to your Linux/Mac/BSD system**. "harvey" because you will need that hostowner could be the appropriate owner of your file server. And "none" if you boot a cpu server and want to have all the available services running. Harvey inherited this from Plan 9, so it would be better if you would understand well this. Please read [this doc](http://9p.io/wiki/plan9/9p_services_using_srv,_listen,_exportfs,_import/index.html) and learn why "none" user is important and very useful, and any other things about 9P services.
 
@@ -89,7 +95,7 @@ After these, you have util/ufs and **you must add "harvey" and "none" users to y
 
 Well, after this parenthesis, you can run ninep manually in another shell session just executing this:
 
-	util/ufs -root=/$HARVEY-REPO_PATH -user=harvey
+	util/ufs -root=/$HARVEY-REPO_PATH -debug=3
 
 Once ninep is running, move to Harvey's repo directory and just boot Harvey with this:
 
@@ -109,7 +115,7 @@ You can use [drawterm](https://github.com/0intro/drawterm) to have rio working. 
 Also you can start a terminal with native rio using vesa driver and setting up append params in GO9PRUN to something like this:
 
 <pre>
--append "service=<b>terminal</b> nobootprompt=tcp fs=10.0.2.2 auth=127.0.0.1 nvram=/boot/nvram nvrlen=512 nvroff=0 <b>user=harvey mouseport=ps2 vgasize=1024x768x8 monitor=vesa</b>"
+-append "service=<b>terminal</b> nobootprompt=tcp fs=10.0.2.2 auth=127.0.0.1 nvram=/boot/nvram nvrlen=512 nvroff=0 <b>user=harvey mouseport=ps2intellimouse vgasize=1024x768x8 monitor=vesa</b>"
 </pre>
 
 Those params will be get my `/rc/bin/termrc` to start your rio environment with harvey's profile (`/usr/harvey/rc/lib/profile`).
