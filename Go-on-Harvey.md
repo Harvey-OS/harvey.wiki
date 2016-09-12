@@ -17,20 +17,20 @@ For Go 1.5 and later you need a go install to bootstrap the go compiler written 
 
 Now make a dir for Go 1.5 for Harvey:
 
-    mkdir go1.5
+    mkdir go1.7
     export GOROOT_BOOTSTRAP=~/go1.4/go
-    cd go1.5
+    cd go1.7
     git clone git@github.com:Harvey-OS/go
     cd go/src
-    git checkout harveysquash
-    GOOS=harvey bash make.bash
+    git checkout plan9port
+    GOOS=plan9 bash make.bash
 
 And you have Go ready to build programs for Harvey (on Harvey is in progress).
-To make a test, try something like this:
+Just move to the place where your Go program is:
 
-    ../bin/go test -o runtime.test -x -c runtime
+    GOOS=plan9 /where-go-is/bin/go build -ldflags "-H linux -R 0x200000" 
 
-And you can run it on harvey.
+or whatever.go if you just want to do one file. And you can run it on harvey.
 
 We usually drawterm in to Harvey due to have all files there, and usually doing:
 
