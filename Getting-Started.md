@@ -18,7 +18,7 @@ To build Harvey and play with it, you need to have `git`, `golang`, `qemu`, `gcc
 
 On a Debian, Ubuntu or other .deb system, you should be able to get going with:
 
-	sudo aptitude install git golang build-essential bison qemu-system curl
+	sudo apt-get install git golang build-essential bison qemu-system curl
 
 #### MacOSX
 
