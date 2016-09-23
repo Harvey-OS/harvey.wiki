@@ -68,10 +68,6 @@ For OpenBSD users who want to use gcc:
 
 	CC=egcc ARCH=amd64 util/build
 
-Once building is complete, you can try booting the kernel with qemu
-
-	(HARVEY=$(pwd) && cd sys/src/9/amd64 && sh ../../../../util/GO9PRUN)
-
 ### Getting ninep to serve your files
 
 The currently recommended way of doing this is to run `ninep/server/example/ufs` as the file
