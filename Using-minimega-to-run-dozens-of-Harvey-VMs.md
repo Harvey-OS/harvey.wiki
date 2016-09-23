@@ -108,4 +108,4 @@ Or if you wanted 5 CPU servers, each with static IPs:
 
     web
 
-See the minimega.org website for more information.
+See the [minimega.org](http://minimega.org) website for more information.
