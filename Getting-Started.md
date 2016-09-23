@@ -70,8 +70,7 @@ For OpenBSD users who want to use gcc:
 
 ### Getting ninep to serve your files
 
-The currently recommended way of doing this is to run `ninep/server/example/ufs` as the file
-server for Harvey. Usually `bootstrap.sh` script will do this for you, but if you love some craft you can get ninep in the following way
+Usually `bootstrap.sh` script will do this for you, but if you love some craft you can get ninep in the following way
 
 	git submodule init
 	git submodule update
