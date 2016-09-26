@@ -117,7 +117,7 @@ Those params will be get my `/rc/bin/termrc` to start your rio environment with 
 You can run rio in a cpu server too, in fact the kernel is the same, with this series of commands:
 
 ```
-cpu% aux/mouse ps2intellimouse
+cpu% aux/mouse ps2
 cpu% ms&
 cpu% aux/realemu
 cpu% aux/vga -m vesa -l 1024x768x24
