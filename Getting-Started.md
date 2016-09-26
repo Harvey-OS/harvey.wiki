@@ -110,7 +110,7 @@ You can use [drawterm](https://github.com/0intro/drawterm) to have rio working. 
 Also you can start a terminal with native rio using vesa driver and setting up append params in GO9PRUN to something like this:
 
 <pre>
--append "service=<b>terminal</b> nobootprompt=tcp fs=10.0.2.2 auth=127.0.0.1 nvram=/boot/nvram nvrlen=512 nvroff=0 <b>user=harvey mouseport=ps2intellimouse vgasize=1024x768x8 monitor=vesa</b>"
+-append "service=<b>terminal</b> nobootprompt=tcp fs=10.0.2.2 auth=127.0.0.1 nvram=/boot/nvram nvrlen=512 nvroff=0 <b>user=harvey mouseport=ps2 vgasize=1024x768x24 monitor=vesa</b>"
 </pre>
 
 Those params will be get my `/rc/bin/termrc` to start your rio environment with harvey's profile (`/usr/harvey/rc/lib/profile`).
