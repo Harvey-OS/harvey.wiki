@@ -114,9 +114,9 @@ You can use [drawterm](https://github.com/0intro/drawterm) to have rio working. 
 Also you can start a terminal with native rio using vesa driver with this:
 
         export HARVEY=$(pwd)
-        util/GO9PCPU
+        util/GO9PTERM
 
-Look inside the params that will be catched to run `/rc/bin/termrc` starting your rio environment with harvey's profile (`/usr/harvey/rc/lib/profile`).
+Look inside `GO9PTERM` script the params that will be catched to run `/rc/bin/termrc` starting your rio environment with harvey's profile (`/usr/harvey/rc/lib/profile`).
 You can run rio in a cpu server too, in fact the kernel is the same, with this series of commands:
 
 ```
