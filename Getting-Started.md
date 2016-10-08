@@ -116,7 +116,7 @@ Also you can start a terminal with native rio using vesa driver with this:
         export HARVEY=$(pwd)
         util/GO9PTERM
 
-Look inside `GO9PTERM` script the params that will be catched to run `/rc/bin/termrc` starting your rio environment with harvey's profile (`/usr/harvey/rc/lib/profile`).
+Look inside `GO9PTERM` script the params that will be catched by `/rc/bin/termrc` starting your rio environment with harvey's profile (`/usr/harvey/rc/lib/profile`).
 You can run rio in a cpu server too, in fact the kernel is the same, with this series of commands:
 
 ```
