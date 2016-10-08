@@ -92,10 +92,10 @@ Well, after this parenthesis, you can run ninep manually in another shell sessio
 
 	util/ufs -root=/$HARVEY-REPO_PATH -debug=3
 
-Once ninep is running, move to Harvey's repo directory and just boot Harvey with this:
+Once ninep is running, move to Harvey's repo directory and just boot Harvey as cpu server with this:
 
 	export HARVEY=$(pwd)
-        util/GO9PTERM
+        util/GO9PCPU
 
 
 Once Harvey is up, you can telnet onto it with
@@ -105,17 +105,18 @@ Once Harvey is up, you can telnet onto it with
 Where 5555 is forwarded to the Harvey instance. This gives you a prompt 
 **without any security**, so be careful if you want to open that to internet.
 
+Now let's go to see how to have some GUI working.
+
 ###Getting rio GUI on Harvey
 
 You can use [drawterm](https://github.com/0intro/drawterm) to have rio working.  To make this work with qemu, you **must** add the user 'none' to your host system or the listen command which serves the connection will fail to start.
 
-Also you can start a terminal with native rio using vesa driver and setting up append params in GO9PRUN to something like this:
+Also you can start a terminal with native rio using vesa driver with this:
 
-<pre>
--append "service=<b>terminal</b> nobootprompt=tcp fs=10.0.2.2 auth=127.0.0.1 nvram=/boot/nvram nvrlen=512 nvroff=0 <b>user=harvey mouseport=ps2 vgasize=1024x768x24 monitor=vesa</b>"
-</pre>
+        export HARVEY=$(pwd)
+        util/GO9PCPU
 
-Those params will be get my `/rc/bin/termrc` to start your rio environment with harvey's profile (`/usr/harvey/rc/lib/profile`).
+Look inside the params that will be catched to run `/rc/bin/termrc` starting your rio environment with harvey's profile (`/usr/harvey/rc/lib/profile`).
 You can run rio in a cpu server too, in fact the kernel is the same, with this series of commands:
 
 ```
