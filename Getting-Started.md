@@ -94,7 +94,9 @@ Well, after this parenthesis, you can run ninep manually in another shell sessio
 
 Once ninep is running, move to Harvey's repo directory and just boot Harvey with this:
 
-	(export HARVEY=$(pwd) && cd sys/src/9/amd64 && sh ../../../../util/GO9PRUN)
+	export HARVEY=$(pwd)
+        util/GO9PTERM
+
 
 Once Harvey is up, you can telnet onto it with
 
