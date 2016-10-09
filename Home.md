@@ -21,5 +21,5 @@ You can check it for more information and news about the project.
 - *[Mailing List](http://groups.google.com/forum/#!forum/harvey)*  
 There you can share your doubts, ideas and progress.
 - *[Blog](http://blog.harvey-os.org/)*
-- *[Harvey Slack](https://harvey-slack.herokuapp.com/)*
+- *[Harvey Slack](https://harvey-slack.herokuapp.com/)*  
 Live chat with Harvey community members.
