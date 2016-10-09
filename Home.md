@@ -12,6 +12,8 @@ If you're beginning check the *Beginners Guide* page. It will provide the step-b
 
 Else, jump right into *[Getting Started](https://github.com/Harvey-OS/harvey/wiki/Getting-Started)* page. It contains the basics about prerequisites, code review system and accessing files.
 
+If you find something wrong, outdated or any instruction that couldn't work in this wiki, just comment us about it through the media listed below. Thanks for your collaboration!
+
 ## Links
 
 - *[Web Page](http://harvey-os.org/)*  
