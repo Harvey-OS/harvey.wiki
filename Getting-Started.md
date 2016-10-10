@@ -20,7 +20,8 @@ On a Debian, Ubuntu or other .deb system, you should be able to get going with:
 
 	sudo apt-get install git golang build-essential bison qemu-system curl
 
-#### MacOSX
+#### OSX 
+##### Last supported OS X "El Capitan", macOS "Sierra" not supported
 
 If you are on a Mac, you should install macports (https://www.macports.org/) and do
 
