@@ -109,15 +109,20 @@ Now let's go to see how to have some GUI working.
 
 ###Getting rio GUI on Harvey
 
-You can use [drawterm](https://github.com/0intro/drawterm) to have rio working.  To make this work with qemu, you **must** add the user 'none' to your host system or the listen command which serves the connection will fail to start.
+As many other things across the system, Harvey inherited a GUI program from its ancestors. This is `rio`, an small program that allows you to move inside Harvey through menus and windows. But the story doesn't ends here, please read carefully [how to use rio](http://9p.io/wiki/plan9/Using_rio/index.html) and some [history](http://9p.io/sys/doc/8%C2%BD/8%C2%BD.html) about it. Draw is something in what you could be interested.
+ 
 
-Also you can start a terminal with native rio using vesa driver with this:
+After booting Harvey as a cpu server (previous paragraph), you can use [drawterm](https://github.com/0intro/drawterm) to have `rio` working. You could find useful a [drawterm info page](http://9p.io/wiki/plan9/drawterm/index.html) about how to use it and what is it.
+To make this work with qemu, you **must** add the user 'none' to your host system or the listen command which serves the connection will fail to start.
+
+Also you can start Harvey as a terminal, instead of a cpu server, using vesa driver and running `rio` with this:
 
         export HARVEY=$(pwd)
         util/GO9PTERM
 
-Look inside `GO9PTERM` script the params that will be catched by `/rc/bin/termrc` starting your rio environment with harvey's profile (`/usr/harvey/rc/lib/profile`).
-You can run rio in a cpu server too, in fact the kernel is the same, with this series of commands:
+Look inside `GO9PTERM` script how we pass the needed params that will be catched by `/rc/bin/termrc` booting script, for starting your `rio` environment through profile set up of user harvey (`/usr/harvey/rc/lib/profile`).
+
+You can run `rio` in a cpu server too (Harvey's kernel is the same) with this series of commands:
 
 ```
 cpu% aux/mouse ps2
@@ -125,5 +130,7 @@ cpu% ms&
 cpu% aux/realemu
 cpu% aux/vga -m vesa -l 1024x768x24
 ```
+
+It's just in cpu server mode we disabled GUI by default.
 
 Come to our [list](http://groups.google.com/forum/#!forum/harvey) to see and learn more things. Don't forget looking at ["Virtual disk with Fossil and Venti on Harvey"](https://github.com/Harvey-OS/harvey/wiki/Virtual-disk-with-Fossil-and-Venti-on-Harvey) section for how to setup your disk.
