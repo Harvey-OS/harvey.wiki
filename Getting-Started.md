@@ -39,7 +39,7 @@ or if you use homebrew (https://http://brew.sh/)
 
 #### FreeBSD
 
-If you are in a FreeBSD (tested on 10.3-RELEASE-p5), you should do:
+If you are in a FreeBSD (tested on 10.3-RELEASE-p5 and 11.0-RELEASE-p1), you should do:
 
  	pkg install git go gcc bison
  	export PATH=/usr/local/bin:$PATH
