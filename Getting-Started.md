@@ -14,14 +14,31 @@ This file is a quick list of instructions to get you started quickly.
 To build Harvey and play with it, you need to have `git`, `golang`, `qemu`, `gcc`, `clang`, `icc`,
 `binutils` and `bison` installed.
 
+### Official support 
+_we test with Linux on every commit_
 #### Linux
 
 On a Debian, Ubuntu or other .deb system, you should be able to get going with:
 
 	sudo apt-get install git golang build-essential bison qemu-system curl
 
+### Experimental 
+_these aren't tested development platforms_
+#### FreeBSD
+
+If you are in a FreeBSD (tested on 10.3-RELEASE-p5 and 11.0-RELEASE-p1), you should do:
+
+ 	pkg install git go gcc bison
+ 	export PATH=/usr/local/bin:$PATH
+
+#### OpenBSD
+
+In case you were in an OpenBSD box (tested on 5.9 GENERIC#1761), you should do:
+
+ 	pkg_add git go gcc bison
+
 #### OSX 
-##### Last supported OS X "El Capitan", macOS "Sierra" not supported
+##### Last tested on OS X "El Capitan". macOS "Sierra" not supported
 
 If you are on a Mac, you should install macports (https://www.macports.org/) and do
 
@@ -36,19 +53,6 @@ or if you use homebrew (https://http://brew.sh/)
 	brew install sevki/gcc_cross_compilers/x86_64-elf-gcc
 	brew install qemu go
 	export TOOLPREFIX=x86_64-elf-
-
-#### FreeBSD
-
-If you are in a FreeBSD (tested on 10.3-RELEASE-p5 and 11.0-RELEASE-p1), you should do:
-
- 	pkg install git go gcc bison
- 	export PATH=/usr/local/bin:$PATH
-
-#### OpenBSD
-
-In case you were in an OpenBSD box (tested on 5.9 GENERIC#1761), you should do:
-
- 	pkg_add git go gcc bison
 
 ### BUILD
 
