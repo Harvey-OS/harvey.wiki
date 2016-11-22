@@ -25,29 +25,34 @@ On a Debian, Ubuntu or other .deb system, you should be able to get going with:
 ### Experimental 
 _these aren't tested development platforms_
 #### FreeBSD
+##### (tested on 10.3-RELEASE-p5 and 11.0-RELEASE-p1)
 
-If you are in a FreeBSD (tested on 10.3-RELEASE-p5 and 11.0-RELEASE-p1), you should do:
+If you are in a FreeBSD, you should do:
 
  	pkg install git go gcc bison
  	export PATH=/usr/local/bin:$PATH
 
 #### OpenBSD
+##### (tested on 5.9 GENERIC#1761)
 
-In case you were in an OpenBSD box (tested on 5.9 GENERIC#1761), you should do:
+In case you were in an OpenBSD box, you should do:
 
  	pkg_add git go gcc bison
 
-#### OSX 
-##### Last tested on OS X "El Capitan". macOS "Sierra" not supported
+But you will need to build your own recent binutils package, because actual one shipped with OBSD won't
+be compatible.
 
-If you are on a Mac, you should install macports (https://www.macports.org/) and do
+#### OSX 
+##### (Tested on OS X "El Capitan" and macOS "Sierra", see [homebrew-gcc_cross_compilers](https://github.com/sevki/homebrew-gcc_cross_compilers))
+
+If you are on a Mac, you should install [macports](https://www.macports.org/) and do
 
 	port install x86_64-elf-gcc
 	port install x86_64-elf-binutils
 	port install qemu
 	export TOOLPREFIX=x86_64-elf-
 
-or if you use homebrew (https://http://brew.sh/)
+or if you use [homebrew](https://http://brew.sh/)
 
  	brew tap sevki/gcc_cross_compilers
 	brew install sevki/gcc_cross_compilers/x86_64-elf-gcc
