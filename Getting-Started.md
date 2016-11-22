@@ -43,7 +43,7 @@ But you will need to build your own recent binutils package, because actual one 
 be compatible.
 
 #### OSX 
-##### (Tested on OS X "El Capitan" and macOS "Sierra", see [homebrew-gcc_cross_compilers](https://github.com/sevki/homebrew-gcc_cross_compilers))
+##### (tested on OS X "El Capitan" and macOS "Sierra", see [homebrew-gcc_cross_compilers](https://github.com/sevki/homebrew-gcc_cross_compilers))
 
 If you are on a Mac, you should install [macports](https://www.macports.org/) and do
 
