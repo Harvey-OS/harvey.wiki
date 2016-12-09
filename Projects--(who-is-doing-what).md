@@ -15,7 +15,7 @@ ___________________________
 | bldy (build tool)             | Tools         | Sevki         | Testing        | Integrating Harvey with bldy |
 | FreeBSD IP stack  | Networking    |               |                          |                                            |
 | TLS upgrade       | Internals     | Rafael        | Development              | Needed libcrypt                            |
-| Clang             | Lang          | Ron/Sevki     | Stable                  |           |
+| Clang             | Lang          | Ron/Sevki     | Stable                  | Harvey can be (cross) built with clang  |
 | Missing programs  | Tools         | Keith         | Testing                  | Trying to make Harvey more habitable       |
 | X11               | VGA           |               |                          |                                            |
 | MMAP              | Internals     | Ron           | Development              | New pager "Pager"                          |
@@ -29,5 +29,5 @@ ___________________________
 | aarch64 arch port | System/kernel | Dan           | Development| Bringing up Harvey to ARM 64 architecture  |
 | ninep             | FS            | Ron/Nathan    | Stable | New ninep file server improved             |
 | Media, webs, blog, social | Other         | Sevki/Paul    | Maintaining| Showing Harvey to the world  |
-| ACPI             | Kernel            | Ron    | Testig | Researching ways for ACPI             |
+| ACPI             | Kernel            | Ron    | Testing | Researching ways for ACPI             |
 | Virtio | Kernel            | Dmitry | Development| Bringing Virtio drivers to Harvey             |
