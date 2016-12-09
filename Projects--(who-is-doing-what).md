@@ -9,13 +9,13 @@ ___________________________
 | PROJECT           | CATEGORY      | WHO           | STATUS                   | COMMENTS                                   |
 |-------------------|---------------|---------------|--------------------------|--------------------------------------------|
 | Mouse             | VGA           | Ron           | Testing                  | Hardware driver                            |
-| Go                | Lang          | Ron           | Testing        |                                            |
+| Go                | Lang          | Ron           | Stable        |  Now harvey can build and run Go programs natively |
 | APEX(C99-C11)/GCC  | Lang          | Alvaro        | Testing                  | Native toolchain over real hardware                                      |
 | Profiling         | Internals     | Keith         | Testing                  |                                            |
-| mkx (build tool)             | Tools         | Sevki         | Testing        |                                            |
+| bldy (build tool)             | Tools         | Sevki         | Testing        | Integrating Harvey with bldy |
 | FreeBSD IP stack  | Networking    |               |                          |                                            |
 | TLS upgrade       | Internals     | Rafael        | Development              | Needed libcrypt                            |
-| Clang             | Lang          | Ron/Sevki     | Testing                  | De-anonymizing structs           |
+| Clang             | Lang          | Ron/Sevki     | Stable                  |           |
 | Missing programs  | Tools         | Keith         | Testing                  | Trying to make Harvey more habitable       |
 | X11               | VGA           |               |                          |                                            |
 | MMAP              | Internals     | Ron           | Development              | New pager "Pager"                          |
@@ -27,7 +27,7 @@ ___________________________
 | ZFS               | System        | Rafael        | Development| Bringing up ZFS file system                |
 | ZFS-fuse          | System        | Rafael        | Development| Bringing up ZFS-fuse file server           |
 | aarch64 arch port | System/kernel | Dan           | Development| Bringing up Harvey to ARM 64 architecture  |
-| ninep             | FS            | Ron/Nathan    | Testing| New ninep file server improved             |
+| ninep             | FS            | Ron/Nathan    | Stable | New ninep file server improved             |
 | Media, webs, blog, social | Other         | Sevki/Paul    | Maintaining| Showing Harvey to the world  |
-| ACPI             | Kernel            | Ron    | Development| Researching ways for ACPI             |
+| ACPI             | Kernel            | Ron    | Testig | Researching ways for ACPI             |
 | Virtio | Kernel            | Dmitry | Development| Bringing Virtio drivers to Harvey             |
