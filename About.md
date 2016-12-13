@@ -5,11 +5,12 @@
 - AMD 64 bit
 - Modern, simplified syscall system
 - GCC toolchain means you can use gdb(!)
-- Clang compatible (highly recommended!)
+- [Clang](http://clang.llvm.org/) compatible (highly recommended!)
 - Compile in Linux or OSX using Harvey's headers and libs, no need to change anything else
 - Fast compilation of the whole system
 - A large set of userland apps available
-- Plans to add Wayland and X11, tty emulation over Harvey's console, a new fileserver, native toolchain and more
+- Plans to add a new GUI, a new fileserver, native toolchains and more
+- Go programming language port [available](https://github.com/Harvey-OS/harvey/wiki/Go-on-Harvey).
 
 ### About the Name
 
