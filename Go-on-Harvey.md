@@ -2,7 +2,7 @@
 
 ## Bootstrapping Go
 
-For now, ou must use another operating system to have Go working on Harvey, as we do with normal C programs compiling in Linux and running in Harvey. So let's go to install Go first in Linux, if you use any other OS supported by Go, get attemption to instruction for your platform
+For now, we must use another operating system to have Go working on Harvey, as we do with normal C programs compiling in Linux and running in Harvey. So let's go to install Go first in Linux, if you use any other OS supported by Go, pay attention to instructions for your platform.
 
 For Go 1.5 and later you need a go install to bootstrap the go compiler written in go.
 
@@ -25,14 +25,14 @@ Now make a dir for Go 1.5 for Harvey:
     git checkout plan9port
     GOOS=plan9 bash make.bash
 
-And you have Go ready to build programs for Harvey (on Harvey is in progress).
+And you have Go ready for building programs for Harvey or for building Go itself in Harvey.
 Just move to the place where your Go program is:
 
     GOOS=plan9 /where-go-is/bin/go build -ldflags "-H linux -R 0x200000" 
 
 or whatever.go if you just want to do one file. And you can run it on harvey.
 
-We usually drawterm in to Harvey due to have all files there, and usually doing:
+We usually [drawterm](https://github.com/0intro/drawterm) in to Harvey for having all files there, and usually doing:
 
     bind /mnt/term/home /home
 
