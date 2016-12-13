@@ -40,7 +40,7 @@ To boot Harvey with an ahci driver and our new virtual disk:
 kvm -s -cpu Opteron_G5 -smp 8 -m 2048 -monitor stdio -serial /dev/pts/2 --machine pc -net nic,model=rtl8139 -net user,hostfwd=tcp::1522-:1522 -redir tcp:17010::17010 -redir tcp:17013::17013 -device ahci,id=ahci -drive id=disk,file=/home/elbing/source/harvey/harvey.qcow2,index=0,cache=writeback,if=none -device ide-drive,drive=disk,bus=ahci.0 -append "nobootprompt=tcp fs=10.0.2.2 auth=10.0.2.2 nvram=/boot/nvram nvrlen=512 nvroff=0" -kernel $PATHTOYOURKERNEL/harvey.32bit
 </pre>
 
-Once in Harvey, with our disk loaded but running from Go9P, let's go to complete the set up of the disk **from Harvey**:
+Once in Harvey, with our disk loaded but running from 'ufs', let's go to complete the set up of the disk **from Harvey**:
 
     # disk/mbr /dev/sdE0/data
     # disk/fdisk -aw /dev/sdE0/data
@@ -102,7 +102,7 @@ Without it you will get dragons... continuing.
 
     # fossil/flfmt /dev/sdE0/fossil
 
-You can do this file from linux and putting it into your Go9P root or you can use "ed" as we show you with venti some lines ago, do you remember?
+You can do this file from linux and putting it into your 'ufs' root or you can use 'ed' as we show you with venti some lines ago, do you remember?
 
     # cat /tmp/flproto
     srv -p fscons
@@ -153,7 +153,7 @@ Now you'll have:
     # ls /n/fossil
     /n/fossil/adm
 
-Nice, no? let's go to copy Harvey's binaries to test the disk:
+Nice, isn't it? let's go to copy Harvey's binaries to test the disk:
 
     # cd /n/fossil
     # mkdir amd64
@@ -166,7 +166,7 @@ Nice, no? let's go to copy Harvey's binaries to test the disk:
     /root/amd64/mkfile.clang
     /root/amd64/tmp
 
-OK let's reboot but first let's do a snapshot:
+OK, let's reboot but first let's do a snapshot:
 
     # con /srv/fscons
     prompt: sn^U
@@ -181,7 +181,7 @@ The vac line means the snapshot is done.
 
 Just turn off it.
 
-Assuming you rebooted Harvey using params you saw before and connecting against your Go9P server, let's go to see what we should do to mount our venti/fossil mess manually:
+Assuming you rebooted Harvey using params you saw before and connecting against your 'ufs' server, let's go to see what we should do to mount our venti/fossil mess manually:
 
     # cat /tmp/disk
     disk/fdisk -p /dev/sdE0/data > /dev/sdE0/ctl
