@@ -1,4 +1,4 @@
-Although we have scripts in the harvey repo to run a single VM, if you want to run a _network_ of Harvey VMs the scripts may turn out to be insufficient. That's where minimega comes in.
+Although we have scripts in the Harvey repo to run a single VM, if you want to run a _network_ of Harvey VMs the scripts may turn out to be insufficient. That's where minimega comes in.
 
 # Build minimega
 
