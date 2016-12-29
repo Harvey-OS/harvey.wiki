@@ -2,6 +2,42 @@
 
 With the recent merges, Harvey is now capable of using the Virtio capabilities provided by QEMU. Here is a brief guide how to set it up on both guest and host sides.
 
+## Virtio Devices Identification
+
+Harvey uses the [PCI representation](http://docs.oasis-open.org/virtio/virtio/v1.0/virtio-v1.0.pdf) of Virtio devices. During the kernel initialization, all PCI devices are scanned and enumerated. Separate additional enumeration is maintained for virtio devices. They are given internal names consisting of the word "virtio", device class (9p, console, etc.), and the internal number given during the initial enumeration. These names can be seen in the file ```/dev/irqalloc``` as an example below shows:
+
+```
+          3           0                    0                    0 trap     #BP
+          7           0                    1                 1975 trap     #NM
+          8           0                    0                    0 trap     #DF
+         14           0                 1552           2642646005 trap     #PF
+         15           0                    0                    0 trap     #15
+         16           0                    0                    0 trap     #MF
+         19           0                    0                    0 trap     #XF
+         50          50                65193          10844815152 lapic    APIC timer
+         65           1                  440            312778444 ioapic   keyb
+         73          12                  956            338362551 ioapic   mouse
+         89          11                 3526           1351727073 ioapic   virtio-9p-0
+         89          11                 3526           1351727073 ioapic   ether0
+        113          10                    1               187675 ioapic   virtio-console-2
+        113          10                    1               187675 ioapic   virtio-9p-1
+```
+
+The order of PCI devices as presented to the quest is supposedly defined by the order of the device definitions in the QEMU command line, so it is important to remember that internal names of virtio devices as seen by the Harvey kernel are not persistent. The QEMU command line fragment corresponding to the output above is presented below:
+
+```
+-device virtio-9p-pci,fsdev=hrvtmp,mount_tag=harvtmp \                     [0]
+-fsdev local,path=$HARVEY/usr/harvey/tmp,id=hrvtmp,security_model=none \
+-device virtio-9p-pci,fsdev=fstmp,mount_tag=hosttmp \                      [1]
+-fsdev local,path=/tmp,id=fstmp,security_model=none \
+-device virtio-serial-pci,max_ports=1 \                                    [2]
+-device virtconsole,chardev=vc02 \
+-chardev socket,id=vc02,path=/tmp/vc02 \
+
+```
+
+The representation of virtio devices to userland programs may not be the same for all devices. For example, native 9p mount device operates "under the hood", and does not expose itself directly; device identification is done via mount tags. Contrarily, virtio-serial devices expose their raw virtqueues for direct file read-write operations. Details of such representations will be discussed for each device type.
+
 ## Native 9p 
 
 A well-known capability of QEMU is to provide access to any host directory via 9p to a guest which has to use a specialized virtio device in order to access them. The actual implementation is based on the 9p2000.u (or .L) flavors of 9p, but the Harvey kernel-level driver performs the necessary protocol translation by stripping extra message elements, so the rest of the Harvey kernel is not confused.
