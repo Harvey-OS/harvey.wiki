@@ -45,7 +45,7 @@ In order to mount a tag, the following format of a command is used:
 mount -d '#9' /dev/null /mnt/xxx harvtmp
 ```
 
-What matters here: use the '#9' mount device in order to get proper translation of the protocol (the standard '#M' device does not support 9p2000.u, and '#9' is a "phantom" device on top of '#M' which takes care of it. The first command parameter, ```/dev/null``` can be arbitrary existing file, it will not be accessed, and is needed here just as a placeholder. The next parameter is the mount point location, provided as usual. The last parameter, ```harvtmp``` is mandatory. It is the "spec" in the mount parlance, and must contain the mount tag to identify the host share to be mounted.
+What matters here: use the '#9' mount device in order to get proper translation of the protocol (the standard '#M' device does not support 9p2000.u, and '#9' is a "phantom" device on top of '#M' which takes care of it). The first command parameter, ```/dev/null``` can be arbitrary existing file, it will not be accessed, and is needed here just as a placeholder. The next parameter is the mount point location, provided as usual. The last parameter, ```harvtmp``` is mandatory. It is the "spec" in the mount parlance, and must contain the mount tag to identify the host share to be mounted.
 
 After the command above, the contents of /dev/mtags is now presented differently:
 
