@@ -118,12 +118,42 @@ The host setup looks like this:
 -chardev socket,id=vc02,path=/tmp/vc02 \  [line 3]
 ```
 
-Even though QEMU provides multi-port feature with virtio serial ports (multiple virtqueues per controller), Harvey does not use it. The interrupt bit is set per device rather than per virtqueue, and if a device has multiple virtqueues, additional step is required to find which queue caused an interrupt which makes interrupt processing longer. So it is more feasible to have N serial devices each with one port than one serial device with N port.
+Even though QEMU provides multi-port feature with virtio serial ports (multiple virtqueues per controller), Harvey does not use it. The interrupt bit is set per device rather than per virtqueue, and if a device has multiple virtqueues, additional step is required to find which queue caused an interrupt which makes interrupt processing longer. So it is more feasible to have N serial devices each with one port than one serial device with N ports.
 
 Line 1 in the example above defines the controller. The property max_ports=1 is recommended as it limits the number of virtqueues created per controller, reduces PCI scan time, and interrupt processing time. Line 2 names the serial device and its associated host pipe resource. It is necessary to use ```virtconsole``` rather than ```virtio-serial-port``` because ```max_ports=1``` sets the upper limit for port index to 0, and QEMU associates port 0 with virtual console specifically. Line 3 defines the pipe resource on the host (```chardev=``` on line 2 should be the same as ```id=``` on line 3). A socket can be in either client (as shown) or in server mode (refer to the QEMU documentation for details).
 
-Write operations on a virtio serial port whose host reaource is not connected will lose information, read operations on such resource will block. Beware that malfunctioning host program connected to the resource (not returning from a read-write operation) may block entire QEMU, but this is not a Harvey limitation.
+Write operations on a virtio serial port whose host resource is not connected will lose information, read operations on such resource will block. Beware that malfunctioning host program connected to the resource (not returning from a read-write operation) may block entire QEMU, but this is not a Harvey limitation.
 
 ## 9p over Virtio-serial-pci
 
-[TBD]
+The native 9p under QEMU has limitation that it cannot work with an arbitrary host program which would serve 9p on its standard input/output. Using virtio serial ports for 9p makes it possible. In this example we use ```ufs``` to serve a host directory via 9p over a virtio serial port, but any other compliant program can be used. Host file system access over virtio serial ports is generally slower and less stable than over native 9p.
+
+### Setup on the host side
+
+Define a Unix socket in client mode, like shown in the example above. Before starting QEMU with Harvey, make sure that ```ufs``` is serving the desired host directory:
+
+```
+rm -f  /tmp/vc02
+
+$HARVEY/util/ufs -ntype=unix -addr=/tmp/vc02 -root=/tmp -debug=1 &
+nppid=$!
+
+sleep 1
+```
+
+### Setup on the guest side
+
+The virtio serial port device limitation (no way to know actual number of information provided in the read buffer) makes it impossible (at least with existing devmnt) to directly mount a virtqueue file: devmnt validates the 9p messages received, and at least with Rversion, it rejects messages whose actual (returned by read) length differs from the length encoded in the first 4 octets.
+
+A very simple userland program, ```9pvpxy``` (9p virtio proxy) was added to Harvey to enable proper 9p message handling that works around the said device limitation. The program takes a single parameter with the virtio serial port virtqueue file name, and no other options. From the kernel standpoint, this program forms a 9p server over its standard input/output which makes it possible to work with ```srv``` and ```mount``` as shown below:
+
+```
+srv -e '9pvpxy /dev/virtcon/virtio-console-2' vc2
+mount -c -n /srv/vc2 /mnt/xxx
+```
+
+After these commands, the host directory served by ```ufs``` on the host side is visible under the mountpoint chosen on the guest side.
+
+#### Discussion
+
+It might be technically possible to modify the driver for the '#9' device to work with virtio serial port virtqueues as well, keeping both mechanisms under the kernel hood. On the other hand, virtio serial ports can be viewed as a generic guest-host pipes usable for various purposes (e. g. the Spice remote guest viewer uses them as control channels). It is more logical to expect userland programs on both sides communicating over such pipes rather than to restrict them for filesystem services within the kernel only. Future usage practice will show the correctness of such assumption.
