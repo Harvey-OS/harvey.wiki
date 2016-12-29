@@ -36,11 +36,11 @@ The order of PCI devices as presented to the quest is supposedly defined by the 
 
 ```
 
-The representation of virtio devices to userland programs may not be the same for all devices. For example, native 9p mount device operates "under the hood", and does not expose itself directly; device identification is done via mount tags. Contrarily, virtio-serial devices expose their raw virtqueues for direct file read-write operations. Details of such representations will be discussed for each device type.
+The representation of virtio devices to userland programs may not be the same for all devices. For example, native 9p mount device operates "under the hood", and does not expose itself directly; device identification is done via mount tags. Contrarily, virtio-serial devices expose their raw virtqueues for direct file read-write operations, and are addressed by their internal name. Details of such representation will be discussed further for each device type.
 
 ## Native 9p 
 
-A well-known capability of QEMU is to provide access to any host directory via 9p to a guest which has to use a specialized virtio device in order to access them. The actual implementation is based on the 9p2000.u (or .L) flavors of 9p, but the Harvey kernel-level driver performs the necessary protocol translation by stripping extra message elements, so the rest of the Harvey kernel is not confused.
+A well-known capability of QEMU is to provide access to any host directory via 9p to a guest which has to use a specialized virtio device in order to access them. The actual implementation is based on the 9p2000.u (or .L) flavors of 9p, but the special Harvey kernel-level driver performs the necessary protocol translation by stripping extra message elements, so the rest of the Harvey kernel is not confused.
 
 Each host share should be properly tagged in order for guests to distinguish between them. For use with Harvey, mount tags should not contain spaces and colons.
 
@@ -81,7 +81,7 @@ In order to mount a tag, the following format of a command is used:
 mount -d '#9' /dev/null /mnt/xxx harvtmp
 ```
 
-What matters here: use the '#9' mount device in order to get proper translation of the protocol (the standard '#M' device does not support 9p2000.u, and '#9' is a "phantom" device on top of '#M' which takes care of it). The first command parameter, ```/dev/null``` can be arbitrary existing file, it will not be accessed, and is needed here just as a placeholder. The next parameter is the mount point location, provided as usual. The last parameter, ```harvtmp``` is mandatory. It is the "spec" in the mount parlance, and must contain the mount tag to identify the host share to be mounted.
+What matters here: use the '#9' mount device in order to get proper translation of the protocol (the standard '#M' device does not support 9p2000.u, and '#9' is a "phantom" device on top of '#M' which takes care of it). The first command parameter, ```/dev/null``` can be arbitrary existing file, it will not be accessed, and is needed here just as a placeholder (cf. ```mount none -t tmpfs...``` in Linux). The next parameter is the mount point location, provided as usual. The last parameter, ```harvtmp``` is mandatory. It is the "spec" in the mount parlance, and must contain the mount tag to identify the host share to be mounted.
 
 After the command above, the contents of /dev/mtags is now presented differently:
 
@@ -97,6 +97,32 @@ the first tag is now mounted, so its line now displays tag name, protocol versio
 * Unmounting of a tag is not properly detected, so even after ```unmount /mnt/xxx``` the contents of ```/dev/mtags``` remains unchanged.
 
 * If a host directory contains "non-regular" files (e. g. sockets) reading the directory contents causes "malformed stat buffer" error.
+
+## Virtio-serial-pci Raw Virtqueues
+
+The Virtio Serial Port device is provided by QEMU for arbitrary stream-like exchange of information. It can be connected with a pipe-like resource (e. g. an Unix socket, or a TCP connection) on the host side. Guest provides a buffer to be written to the pipe, and it will be read on the host side; consequently the information written by the host program into the pipe will be returned in the read buffer to the guest. The device has one limitation that it is not possible to know how much of the read buffer was filled by the host program. So whatever is the size of the read buffer provided by the guest, the same number will always be returned by the read operation even if the host modified nothing in the buffer.
+
+The virtio-serial-pci devices are presented under ```/dev/virtcon```, one file per virtqueue:
+
+```
+--rw-rw-rw- C 0 harvey harvey 0 Feb  7  2006 /dev/virtcon/virtio-console-2
+```
+
+Note the file name: it matches the internal PCI device name as shown in the ```/dev/irqalloc``` example earlier. The file can be opened, read, written, closed as usual. Seek is not supported, and the ```offset``` parameter of read/write is ignored.
+
+The host setup looks like this:
+
+```
+-device virtio-serial-pci,max_ports=1 \   [line 1]
+-device virtconsole,chardev=vc02 \        [line 2]
+-chardev socket,id=vc02,path=/tmp/vc02 \  [line 3]
+```
+
+Even though QEMU provides multi-port feature with virtio serial ports (multiple virtqueues per controller), Harvey does not use it. The interrupt bit is set per device rather than per virtqueue, and if a device has multiple virtqueues, additional step is required to find which queue caused an interrupt which makes interrupt processing longer. So it is more feasible to have N serial devices each with one port than one serial device with N port.
+
+Line 1 in the example above defines the controller. The property max_ports=1 is recommended as it limits the number of virtqueues created per controller, reduces PCI scan time, and interrupt processing time. Line 2 names the serial device and its associated host pipe resource. It is necessary to use ```virtconsole``` rather than ```virtio-serial-port``` because ```max_ports=1``` sets the upper limit for port index to 0, and QEMU associates port 0 with virtual console specifically. Line 3 defines the pipe resource on the host (```chardev=``` on line 2 should be the same as ```id=``` on line 3). A socket can be in either client (as shown) or in server mode (refer to the QEMU documentation for details).
+
+Write operations on a virtio serial port whose host reaource is not connected will lose information, read operations on such resource will block. Beware that malfunctioning host program connected to the resource (not returning from a read-write operation) may block entire QEMU, but this is not a Harvey limitation.
 
 ## 9p over Virtio-serial-pci
 
