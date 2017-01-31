@@ -29,8 +29,11 @@ _these aren't tested development platforms_
 
 If you are in a FreeBSD, you should do:
 
- 	pkg install git go gcc bison
+ 	pkg install git go gcc6 clang38 bison
  	export PATH=/usr/local/bin:$PATH
+
+In case you want to use gcc, this trick will be needed ensuring you use right flags for gcc 6:
+ 	ln -s /usr/local/bin/gcc6 /usr/bin/gcc
 
 #### OpenBSD
 ##### (tested on 5.9 GENERIC#1761)
@@ -74,9 +77,9 @@ In case you want to build it with clang:
 
 	CC=clang ARCH=amd64 util/build
 
-For OpenBSD users who want to use gcc:
+For FreeBSD users who want to use gcc6:
 
-	CC=egcc ARCH=amd64 util/build
+	CC=/usr/bin/gcc ARCH=amd64 util/build
 
 ### Getting ninep to serve your files
 
