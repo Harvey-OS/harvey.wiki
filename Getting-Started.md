@@ -33,6 +33,7 @@ If you are in a FreeBSD, you should do:
  	export PATH=/usr/local/bin:$PATH
 
 In case you want to use gcc, this trick will be needed ensuring you use right flags for gcc 6:
+
  	ln -s /usr/local/bin/gcc6 /usr/bin/gcc
 
 #### OpenBSD
