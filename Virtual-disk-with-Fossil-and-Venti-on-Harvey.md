@@ -23,10 +23,12 @@ Now let's go to make a DOS files system into nbd0p1:
 
 And now install syslinux and copy your Harvey's kernel inside (mounting dir is optional, name it as you like).
 
-    sudo cat /usr/lib/syslinux/mbr/mbr.bin >/dev/nbd0
-    sudo mount /dev/nbd0p1 disk/
-    sudo extlinux -i disk/
-    sudo cp ../sys/src/9/amd64/harvey.32bit disk/harvey
+    sudo -s
+    cat /usr/lib/syslinux/mbr/mbr.bin >/dev/nbd0
+    mount /dev/nbd0p1 disk/
+    extlinux -i disk/
+    cp ../sys/src/9/amd64/harvey.32bit disk/harvey
+    exit (or ^d)
 
 Now go to your Harvey's tree (your local copy of git repo) and read **`/util/SYSLINUX`** to set up your extlinux/syslinux installation completely, in order to have a menu and other needed things.
 
