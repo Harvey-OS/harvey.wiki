@@ -120,14 +120,7 @@ Once ninep is running, move to Harvey's repo directory and just boot Harvey as c
 
 --
 
-Once Harvey is up, you can telnet onto it with
-
-	util/telnet localhost:5555
-
-Where 5555 is forwarded to the Harvey instance. This gives you a prompt 
-**without any security**, so be careful if you want to open that to internet.
-
-Now let's go to see how to have some GUI working.
+Once Harvey is up, let's go to see how to have some GUI working.
 
 ###Getting rio GUI on Harvey
 
