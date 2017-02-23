@@ -72,7 +72,7 @@ You'll need to bootstrap everything the first time:
 This will set up the git repo for code review and build the `build` tool.
 You should now be able to build everything by running
 
-	ARCH=amd64 util/build
+	CC=gcc ARCH=amd64 util/build
 
 In case you want to build it with clang:
 
