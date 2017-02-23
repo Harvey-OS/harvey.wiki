@@ -25,7 +25,7 @@ On a Debian, Ubuntu or other .deb system, you should be able to get going with:
 ### Experimental 
 _these aren't tested development platforms_
 #### FreeBSD
-##### (tested on 10.3-RELEASE-p5 and 11.0-RELEASE-p1)
+##### (tested on 10.3-RELEASE-p5 and 11.0-RELEASE-p7)
 
 If you are in a FreeBSD, you should do:
 
