@@ -34,7 +34,7 @@ If you are in a FreeBSD, you should do:
 
 In case you want to use gcc, this trick will be needed ensuring you use right flags for gcc 6:
 
- 	ln -s /usr/local/bin/gcc6 /usr/bin/gcc
+ 	ln -s /usr/local/bin/gcc6 /usr/bin/gcc-6
 
 #### OpenBSD
 ##### (tested on 5.9 GENERIC#1761)
@@ -80,7 +80,7 @@ In case you want to build it with clang:
 
 For FreeBSD users who want to use gcc6:
 
-	CC=/usr/bin/gcc ARCH=amd64 util/build
+	CC=gcc-6 ARCH=amd64 util/build
 
 ### Getting ninep to serve your files
 
