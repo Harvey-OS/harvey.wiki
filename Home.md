@@ -6,6 +6,11 @@ For now it runs in x86_64 (amd64) machines, but we're working at RISCV and ARM64
 
 Harvey is a general purpose operating system, so every idea you can think could be welcome here. Come and see, and do it by yourself.
 
+----
+Harvey is a member of [Software Freedom Conservancy](https://github.com/Harvey-OS/harvey/wiki/Conservancy)
+
+----
+
 ### Getting Started
 
 If you're beginning check the *Beginners Guide* page. It will provide the step-by-step to build and access to a filesystem. **under work**
