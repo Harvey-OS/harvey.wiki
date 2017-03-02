@@ -17,7 +17,7 @@ ___________________________
 | Clang             | Lang          | Ron/Sevki     | Stable                  | Harvey can be (cross) built with clang  |
 | Missing programs  | Tools         | Keith         | Testing                  | Trying to make Harvey more habitable (no cupcakes allowed)|
 | MMAP              | Internals     | Ron           | Development              | New pager "Pager" (ask Ron) |
-| Unix ports        | Tools         | Álvaro/Rafael | Development              | Essential programs to build different  toolchains |
+| Unix ports        | Tools         | Álvaro/Rafael | Development              | Essential programs for building different  toolchains |
 | GDB server        | Tools         | Álvaro/Keith | Testing  | Debugging and suffering |
 | Iozone            | Tools         | Rafael        | Stable (port) | Measurement and benchmarks with [Iozone](http://www.iozone.org/) |
 | devmntn #N device | Internals     | Keith         | Testing    | Experimenting alternative file servers for new 9P hooks  |
