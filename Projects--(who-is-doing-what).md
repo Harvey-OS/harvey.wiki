@@ -22,7 +22,7 @@ ___________________________
 | Iozone            | Tools         | Rafael        | Stable (port) | Measurement and benchmarks with [Iozone](http://www.iozone.org/) |
 | devmntn #N device | Internals     | Keith         | Testing    | Experimenting alternative file servers for new 9P hooks  |
 | RISC-V arch port  | System/Kernel | Ron/John      | Rises an rc shell (Testing?) | Harvey meets RISC-V architecture  |
-| ZFS               | System        | Rafael        | Testing | Bringing up ZFS file system (external see [ZFS9P](https://github.com/zfs9p)) |
+| ZFS               | System        | Rafael        | Testing | Bringing up ZFS file system (external: see [ZFS9P](https://github.com/zfs9p)) |
 | aarch64 arch port | System/kernel | Dan           | Development| Harvey meets ARM 64 architecture  |
 | ninep             | FS            | Ron    | Stable | New ninep file server improved |
 | Media, webs, blog, social | Other         | Sevki/Paul/Álvaro  | Maintaining| Showing Harvey to the world  |
