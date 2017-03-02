@@ -7,27 +7,26 @@ Thanks!
 ___________________________
 
 | PROJECT           | CATEGORY      | WHO           | STATUS                   | COMMENTS                                   |
-|-------------------|---------------|---------------|--------------------------|--------------------------------------------|
-| Mouse             | VGA           | Ron           | Testing                  | Hardware driver                            |
-| Go                | Lang          | Ron           | Stable        |  Now harvey can build and run Go programs natively |
-| APEX(C99-C11)/GCC  | Lang          | Alvaro        | Testing                  | Native toolchain over real hardware                                      |
-| Profiling         | Internals     | Keith         | Testing                  |                                            |
-| bldy (build tool)             | Tools         | Sevki         | Testing        | Integrating Harvey with bldy |
-| FreeBSD IP stack  | Networking    |               |                          |                                            |
-| TLS upgrade       | Internals     | Rafael        | Development              | Needed libcrypt                            |
+|-------------------|---------------|---------------|--------------------------|--------------------------------------------|                           |
+| Go                | Lang          | Ron           | Stable        |  Harvey builds and runs Go programs natively |
+| APEX(C99-C11)/GCC  | Lang          | Álvaro        | Testing                  | Native toolchain over real hardware                                      |
+| Profiling         | Internals     | Keith         | Testing | If you can understand profiling, you don't need to read this. |
+| bldy  | Tools         | Sevki         | Testing        | Integrating Harvey with [bldy](https://bldy.build/) distributed build tool |
+| FreeBSD IP stack  | Networking    | No owner | Not scheduled yet  | Episode IV: A new hope |
+| TLS upgrade       | Internals     | Rafael        | Development              | TLS 1.2, welcome to XXI century |
 | Clang             | Lang          | Ron/Sevki     | Stable                  | Harvey can be (cross) built with clang  |
-| Missing programs  | Tools         | Keith         | Testing                  | Trying to make Harvey more habitable       |
-| X11               | VGA           |               |                          |                                            |
-| MMAP              | Internals     | Ron           | Development              | New pager "Pager"                          |
-| Unix ports        | Tools         | Alvaro/Rafael | Development              | Essential programs to build different  toolchains      |
-| GDB server        | Tools         | Ron           | Testing                  | Essential toolchain and debugging programs |
-| Iozone            | Tools         | Rafael        | Testing (port)           | http://www.iozone.org/                     |
-| devmntn #N device | Internals     | Keith         | Testing    | Needed libcrypt                            |
-| RISC-V arch port  | System/Kernel | Ron/John      | Development| Bringing up Harvey to RISC-V architecture  |
-| ZFS               | System        | Rafael        | Development| Bringing up ZFS file system                |
-| ZFS-fuse          | System        | Rafael        | Development| Bringing up ZFS-fuse file server           |
-| aarch64 arch port | System/kernel | Dan           | Development| Bringing up Harvey to ARM 64 architecture  |
-| ninep             | FS            | Ron/Nathan    | Stable | New ninep file server improved             |
-| Media, webs, blog, social | Other         | Sevki/Paul    | Maintaining| Showing Harvey to the world  |
-| ACPI             | Kernel            | Ron    | Testing | Researching ways for ACPI             |
-| Virtio | Kernel            | Dmitry | Development| Bringing Virtio drivers to Harvey             |
+| Missing programs  | Tools         | Keith         | Testing                  | Trying to make Harvey more habitable (no cupcakes allowed)|
+| MMAP              | Internals     | Ron           | Development              | New pager "Pager" (ask Ron) |
+| Unix ports        | Tools         | Álvaro/Rafael | Development              | Essential programs to build different  toolchains |
+| GDB server        | Tools         | Álvaro/Keith | Testing  | Debugging and suffering |
+| Iozone            | Tools         | Rafael        | Stable (port) | Measurement and benchmarks with [Iozone](http://www.iozone.org/) |
+| devmntn #N device | Internals     | Keith         | Testing    | Experimenting alternative file servers for new 9P hooks  |
+| RISC-V arch port  | System/Kernel | Ron/John      | Rises an rc shell (Testing?) | Harvey meets RISC-V architecture  |
+| ZFS               | System        | Rafael        | Testing | Bringing up ZFS file system (external see [ZFS9P](https://github.com/zfs9p)) |
+| aarch64 arch port | System/kernel | Dan           | Development| Harvey meets ARM 64 architecture  |
+| ninep             | FS            | Ron    | Stable | New ninep file server improved |
+| Media, webs, blog, social | Other         | Sevki/Paul/Álvaro  | Maintaining| Showing Harvey to the world  |
+| ACPI             | System/Kernel            | Ron    | Testing | Harvey vs [The Blob](http://www.imdb.com/title/tt0094761/) |
+| Virtio | Kernel            | Dmitry | Testing | Bringing Virtio drivers to Harvey |
+| SDL | Tools | Rafael | Development | Draw through SDL for opening doors. |
+| Build.go | Tools | Ron | Maintaining | Harvey's main builder |
