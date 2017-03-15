@@ -6,10 +6,10 @@ Below you can see some of the projects on which we're working on. Everybody can 
 Thanks!
 ___________________________
 
-| PROJECT           | CATEGORY      | WHO           | STATUS                   | COMMENTS                                   |
-|-------------------|---------------|---------------|--------------------------|--------------------------------------------|                           |
+| PROJECT           | CATEGORY      | WHO           | STATUS                   | COMMENTS       |
+|-------------------|---------------|---------------|--------------------------|----------------|
 | Go                | Lang          | Ron           | Stable        |  Harvey builds and runs Go programs natively |
-| APEX(C99-C11)/GCC  | Lang          | Álvaro        | Testing                  | Native toolchain over real hardware                                      |
+| APEX(C99-C11)/GCC  | Lang          | Álvaro        | Testing                  | Native toolchain over real hardware |
 | Profiling         | Internals     | Keith         | Testing | If you can understand profiling, you don't need to read this. |
 | bldy  | Tools         | Sevki         | Testing        | Integrating Harvey with [bldy](https://bldy.build/) distributed build tool |
 | FreeBSD IP stack  | Networking    | No owner | Not scheduled yet  | Episode IV: A new hope |
