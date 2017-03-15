@@ -1,7 +1,6 @@
 Below you can see some of the projects on which we're working on. Everybody can help on any of them or start a new one.
-* To give a hand in any of listed below, please contact with person who is working on it or just send an email to our [list](http://groups.google.com/forum/#!forum/harvey) .
-* If it's a non-started project, just send an email to our [list](http://groups.google.com/forum/#!forum/harvey) in order we could know that someone is working on it.
-* If it's a new one, please tell us in our [list](http://groups.google.com/forum/#!forum/harvey) too.
+* For giving a hand in any of listed below, please contact with people who is working on it, send an email to our [list](http://groups.google.com/forum/#!forum/harvey), or just tell us in [Slack](https://harvey-slack.herokuapp.com/).
+* ... or if you imagined a new one thinking it's *cool-incredible-funny*, don't wait and tell us about it through the same ways mentioned above.
 
 Thanks!
 ___________________________
