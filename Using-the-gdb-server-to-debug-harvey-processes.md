@@ -1,16 +1,29 @@
-# The basics
+# Introduction
 
-The gdbserver, now built as a standard part of harvey, assumes gdb control on fd 0. This is fine; you just need to set it up to run under listen1, viz:
+You can debug processes running harvey using gdb, remotely.
 
-    aux/listen1 -tv tcp!*!12345 /bin/gdbserver
+As an example, let's run the command `dd` and attach to it.
 
-If you're using one of the scripts in `util`, you'll also need to tell qemu to forward the port. Be aware that these scripts run with `-s` by default, meaning qemu itself will have a debugger running on port 1234.
+## Running in qemu
 
-# Start debugging
+The GO9PTERM and GO9PCPU scripts in the util folder both specify the `-s` option.  This is shorthand for `-gdb tcp::1234` and will allow us to connect from the host to the guest via port 1234.
 
-Let's pretend you want to debug `cat` on an amd64 machine, and your harvey host is at `harvey`, listening on port 12345:
+1. On the guest (harvey):
+    1. Open 2 rio windows
+    2. In one, run `dd`
+   3. In the other run `ps` to get the process ID...
+    4. Next, run `gdbserver -p <processid>`
 
-    gdb amd64/bin/cat
-    (gdb) target remote harvey:12345
+2. On the host:
+    1. Run `gdbserver amd64/bin/dd`
+   2. Ensure the architecture is set to `i386:x86-64`.  You can check with `show architecture` and set with `set architecture i386:x86-64`.  (You may not need this step).
+    3. In gdb, enter `target remote localhost:1234`
+   4. At this point you should have connected.  To continue executing, enter `c`.
 
-(how to we list and select the process again?)
+3. On the guest again:
+    1. Now you can debug.  Interact with the application, e.g. in the window running dd, hit return.  Add breakpoints from the gdb command line, etc.
+    
+
+## Running on real hardware
+
+If you have harvey running on real hardware, follow the same process as above, but at (2.3) connect via port 1666 - `target remote localhost:1666`
