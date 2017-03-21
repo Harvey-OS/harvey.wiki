@@ -26,4 +26,4 @@ The GO9PTERM and GO9PCPU scripts in the util folder both specify the `-s` option
 
 ## Running on real hardware
 
-If you have harvey running on real hardware, follow the same process as above, but at (2.3) connect via port 1666 - `target remote localhost:1666`
+If you have harvey running on real hardware, follow the same process as above, but at (2.3) connect via port 1666 - `target remote <machine-ip>:1666`
