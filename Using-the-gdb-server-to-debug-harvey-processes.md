@@ -15,7 +15,7 @@ The GO9PTERM and GO9PCPU scripts in the util folder both specify the `-s` option
     4. Next, run `gdbserver -p <processid>`
 
 2. On the host:
-    1. Run `gdbserver amd64/bin/dd`
+    1. Run `gdb amd64/bin/dd`
    2. Ensure the architecture is set to `i386:x86-64`.  You can check with `show architecture` and set with `set architecture i386:x86-64`.  (You may not need this step).
     3. In gdb, enter `target remote localhost:1234`
    4. At this point you should have connected.  To continue executing, enter `c`.
