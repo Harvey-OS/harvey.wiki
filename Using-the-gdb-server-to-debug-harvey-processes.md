@@ -27,3 +27,9 @@ The GO9PTERM and GO9PCPU scripts in the util folder both specify the `-s` option
 ## Running on real hardware
 
 If you have harvey running on real hardware, follow the same process as above, but at (2.3) connect via port 1666 - `target remote <machine-ip>:1666`
+
+# Gdbserver Development
+gdbserver is still under development.  It's missing lots of features, and has bugs.  It's very useful to be able to see the packets going between the gdb client and gdbserver.  You can see this in two ways.
+
+* Either turn on debug info in gdb, which will show all packets, by entering `set debug remote 1` before `target remote...`.
+* Or enable gdbserver logging by creating the file `sys/log/gdbserver`.
