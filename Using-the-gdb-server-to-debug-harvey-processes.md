@@ -17,16 +17,11 @@ The GO9PTERM and GO9PCPU scripts in the util folder both specify the `-s` option
 2. On the host:
     1. Run `gdb amd64/bin/dd`
    2. Ensure the architecture is set to `i386:x86-64`.  You can check with `show architecture` and set with `set architecture i386:x86-64`.  (You may not need this step).
-    3. In gdb, enter `target remote localhost:1234`
+    3. In gdb, enter `target remote localhost:1666`
    4. At this point you should have connected.  To continue executing, enter `c`.
 
 3. On the guest again:
     1. Now you can debug.  Interact with the application, e.g. in the window running dd, hit return.  Add breakpoints from the gdb command line, etc.
-    
-
-## Running on real hardware
-
-If you have harvey running on real hardware, follow the same process as above, but at (2.3) connect via port 1666 - `target remote <machine-ip>:1666`
 
 # Gdbserver Development
 gdbserver is still under development.  It's missing lots of features, and has bugs.  It's very useful to be able to see the packets going between the gdb client and gdbserver.  You can see this in two ways.
