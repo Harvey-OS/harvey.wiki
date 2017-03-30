@@ -1,5 +1,3 @@
-#  Getting started
-
 Harvey is a distributed operating system. It can be built with clang, gcc or icc ([Intel Compiler](https://software.intel.com/en-us/node/522349)). It can run on amd64 (x86_64), main line of the project, RISC-V and aarch64 (ARM 64).
 
 This file is a quick list of instructions to get you started quickly.
