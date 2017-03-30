@@ -1,4 +1,6 @@
-Below you can see some of the projects on which we're working on. Everybody can help on any of them or start a new one.
+For seeing what are we doing at this moment, check first [projects](https://github.com/Harvey-OS/harvey/projects). There we have the priorized issues and works in what we are involved for milestones, because we consider there are blocking problems or we decided to dedicate our time in a specific area for different reasons.
+
+Below you can see some of the projects on which we're working on from time to time, testing them or maintaining them. Everybody can help on any of them or start a new one.
 * For giving a hand in any of listed below, please contact with people who is working on it, send an email to our [list](http://groups.google.com/forum/#!forum/harvey), or just tell us in [Slack](https://harvey-slack.herokuapp.com/).
 * ... or if you imagined a new one thinking it's *cool-incredible-funny*, don't wait and tell us about it through the same ways mentioned above.
 
