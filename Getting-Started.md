@@ -4,7 +4,6 @@ Harvey is a distributed operating system. It can be built with clang, gcc or icc
 
 This file is a quick list of instructions to get you started quickly.
 
-
 ### Before you start
 
 - [Sending a patch](https://github.com/Harvey-OS/harvey/blob/master/CONTRIBUTING.md)
@@ -13,6 +12,17 @@ This file is a quick list of instructions to get you started quickly.
 
 To build Harvey and play with it, you need to have `git`, `golang`, `qemu`, `gcc`, `clang`, `icc`,
 `binutils` and `bison` installed.
+
+#### Mac
+
+If you try to clone the git repo on Mac, you'll have problems due to files in some folders having names that differ only in case (e.g. HB and Hb).  This is due to the Mac filesystem ([HFS+](https://en.wikipedia.org/wiki/HFS_Plus)) being case-insensitive by default.
+
+The way to work around it is to create a case-sensitive disk image and clone the repo into that.  You can then do all your work there:
+- Download the workspace.sh script from [here](https://gist.github.com/scottsb/479bebe8b4b86bf17e2d).
+- Use it to create a new disk image (5g in this case, way more than necessary):
+  - CASE_SAFE_VOLUME_SIZE=5g workspace.sh create
+  - workspace.sh mount
+- Now you can clone the repo and continue with the build steps below.
 
 ### Official support 
 _we test with Linux on every commit_
