@@ -13,17 +13,6 @@ This file is a quick list of instructions to get you started quickly.
 To build Harvey and play with it, you need to have `git`, `golang`, `qemu`, `gcc`, `clang`, `icc`,
 `binutils` and `bison` installed.
 
-#### Mac
-
-If you try to clone the git repo on Mac, you'll have problems due to files in some folders having names that differ only in case (e.g. HB and Hb).  This is due to the Mac filesystem ([HFS+](https://en.wikipedia.org/wiki/HFS_Plus)) being case-insensitive by default.
-
-The way to work around it is to create a case-sensitive disk image and clone the repo into that.  You can then do all your work there:
-- Download the workspace.sh script from [here](https://gist.github.com/scottsb/479bebe8b4b86bf17e2d).
-- Use it to create a new disk image (5g in this case, way more than necessary):
-  - CASE_SAFE_VOLUME_SIZE=5g workspace.sh create
-  - workspace.sh mount
-- Now you can clone the repo and continue with the build steps below.
-
 ### Official support 
 _we test with Linux on every commit_
 #### Linux
@@ -59,7 +48,16 @@ be compatible.
 #### OSX 
 ##### (tested on OS X "El Capitan" and macOS "Sierra", see [homebrew-gcc_cross_compilers](https://github.com/sevki/homebrew-gcc_cross_compilers))
 
-If you are on a Mac, you should install [macports](https://www.macports.org/) and do
+If you try to clone the git repo on Mac, you'll have problems due to files in some folders having names that differ only in case (e.g. HB and Hb).  This is due to the Mac filesystem ([HFS+](https://en.wikipedia.org/wiki/HFS_Plus)) being case-insensitive by default.
+
+The way to work around it is to create a case-sensitive disk image and clone the repo into that.  You can then do all your work there:
+- Download the workspace.sh script from [here](https://gist.github.com/scottsb/479bebe8b4b86bf17e2d).
+- Use it to create a new disk image (5g in this case, way more than necessary):
+  - CASE_SAFE_VOLUME_SIZE=5g workspace.sh create
+  - workspace.sh mount
+- Now you can clone the repo and continue with the build steps below.
+
+After this, you should install [macports](https://www.macports.org/) and do
 
 	port install x86_64-elf-gcc
 	port install x86_64-elf-binutils
