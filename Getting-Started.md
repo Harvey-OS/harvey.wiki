@@ -161,4 +161,8 @@ cpu% aux/vga -m vesa -l 1024x768x24
 
 It's just in cpu server mode we disabled GUI by default.
 
+---
+#### Harvey on Docker see [dockerharvey](https://github.com/fuchicar/dockerharvey)
+---
+
 Come to our [list](http://groups.google.com/forum/#!forum/harvey) to see and learn more things. Don't forget looking at ["Virtual disk with Fossil and Venti on Harvey"](https://github.com/Harvey-OS/harvey/wiki/Virtual-disk-with-Fossil-and-Venti-on-Harvey) section for how to setup your disk.
