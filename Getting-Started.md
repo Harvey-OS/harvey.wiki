@@ -21,6 +21,19 @@ On a Debian, Ubuntu or other .deb system, you should be able to get going with:
 
 ### Experimental 
 _these aren't tested development platforms_
+#### Docker
+```
+docker run harveyos/harvey
+```
+to build harvey in your own machine
+```
+docker run -v `pwd`:/harvey --entrypoint=/harvey/util/build harveyos/harvey
+```
+and run it 
+```
+docker run -v `pwd`:/harvey harveyos/harvey
+```
+
 #### FreeBSD
 ##### (tested on 10.3-RELEASE-p5 and 11.0-RELEASE-p7)
 
@@ -161,8 +174,5 @@ cpu% aux/vga -m vesa -l 1024x768x24
 
 It's just in cpu server mode we disabled GUI by default.
 
----
-#### Harvey on Docker see [dockerharvey](https://github.com/fuchicar/dockerharvey)
----
 
 Come to our [list](http://groups.google.com/forum/#!forum/harvey) to see and learn more things. Don't forget looking at ["Virtual disk with Fossil and Venti on Harvey"](https://github.com/Harvey-OS/harvey/wiki/Virtual-disk-with-Fossil-and-Venti-on-Harvey) section for how to setup your disk.
