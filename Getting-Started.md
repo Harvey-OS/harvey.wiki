@@ -22,6 +22,7 @@ On a Debian, Ubuntu or other .deb system, you should be able to get going with:
 ### Experimental 
 _these aren't tested development platforms_
 #### Docker
+If you are familiarized with Docker, Harvey has available an updated [repo](https://hub.docker.com/r/harveyos/harvey/) in Docker Hub for you:
 ```
 docker run harveyos/harvey
 ```
@@ -134,21 +135,20 @@ Once ninep is running, move to Harvey's repo directory and just boot Harvey as c
 
 	export HARVEY=$(pwd)
         util/GO9PCPU
---
+
 This will start harvey and it will use DHCP to get an IP. On some systems (VMWare Fusion on OSX) the DHCP may not work well. You can extend the arguments in the scripts, with, e.g.:
 
 	bootargs='tcp -g 182.168.0.2 ether /net/ether0 192.168.0.15 255.255.255.0'
 
---
 In this case, our gateway is 192.168.0.2, and our IP is 192.168.0.15, and it's a class C network.
 
+---
 - You could test Harvey with **Virtio** capabilities of QEMU, just follow [this guide](https://github.com/Harvey-OS/harvey/wiki/Using-Virtio-(QEMU)) for it.
 
---
-
+---
 Once Harvey is up, let's go to see how to have some GUI working.
 
-###Getting rio GUI on Harvey
+### Getting rio GUI on Harvey
 
 As many other things across the system, Harvey inherited a GUI program from its ancestors. This is `rio`, an small program that allows you to move inside Harvey through menus and windows. But the story doesn't ends here, please read carefully [how to use rio](http://9p.io/wiki/plan9/Using_rio/index.html) and some [history](http://9p.io/sys/doc/8%C2%BD/8%C2%BD.html) about it. Draw is something in what you could be interested.
  
