@@ -19,7 +19,7 @@ ___________________________
 | Missing programs  | Tools         | Keith         | Testing                  | Trying to make Harvey more habitable (no cupcakes allowed)|
 | MMAP              | Internals     | Ron           | Development              | New pager "Pager" (ask Ron) |
 | Unix ports        | Tools         | Álvaro/Rafael | Development              | Essential programs for building different  toolchains |
-| GDB server        | Tools         | Álvaro/Keith | Testing  | Debugging and suffering |
+| GDB server        | Tools         | Graham | Development | Debugging and suffering |
 | Iozone            | Tools         | Rafael        | Stable (port) | Measurement and benchmarks with [Iozone](http://www.iozone.org/) |
 | devmntn #N device | Internals     | Keith         | Testing    | Experimenting alternative file servers for new 9P hooks  |
 | RISC-V arch port  | System/Kernel | Ron/John      | Rises an rc shell (Testing?) | Harvey meets RISC-V architecture  |
