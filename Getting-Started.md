@@ -11,6 +11,16 @@ This file is a quick list of instructions to get you started quickly.
 To build Harvey and play with it, you need to have `git`, `golang`, `qemu`, `gcc`, `clang`, `icc`,
 `binutils` and `bison` installed.
 
+This programs could have different versions across the platforms in what Harvey can be built. As a reference, we're now working with this toolchain versions:
+
+**GCC**: gcc 4.8, 5.x and 6.x
+
+**Clang**: 3.8, 3.9 and 4.0
+
+**Binutils**: 2.26 and higher.
+
+Errors derived from other versions, please report to our [List](http://groups.google.com/forum/#!forum/harvey).
+
 ### Official support 
 _we test with Linux on every commit_
 #### Linux
@@ -54,8 +64,7 @@ In case you were in an OpenBSD box, you should do:
 
  	pkg_add git go gcc bison
 
-But you will need to build your own recent binutils package, because actual one shipped with OBSD won't
-be compatible.
+But, as it was warned in Prerequisites section above, you will need to build your own recent binutils package, because actual one shipped with OBSD (2.17) won't be compatible.
 
 #### OSX 
 ##### (tested on OS X "El Capitan" and macOS "Sierra", see [homebrew-gcc_cross_compilers](https://github.com/sevki/homebrew-gcc_cross_compilers))
