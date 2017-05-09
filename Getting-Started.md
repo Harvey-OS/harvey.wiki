@@ -147,7 +147,7 @@ Once ninep is running, move to Harvey's repo directory and just boot Harvey as c
 
 This will start harvey and it will use DHCP to get an IP. On some systems (VMWare Fusion on OSX) the DHCP may not work well. You can extend the arguments in the scripts, with, e.g.:
 
-	bootargs='tcp -g 182.168.0.2 ether /net/ether0 192.168.0.15 255.255.255.0'
+	bootargs='tcp -g 192.168.0.2 ether /net/ether0 192.168.0.15 255.255.255.0'
 
 In this case, our gateway is 192.168.0.2, and our IP is 192.168.0.15, and it's a class C network.
 
