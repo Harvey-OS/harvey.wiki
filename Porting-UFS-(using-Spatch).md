@@ -15,3 +15,5 @@ The process we intend to follow is:
 
 ## Notes
 Spatch sometimes has problems parsing code with macros.  An example is the use of the TAILQ_ENTRY() macro in the inode struct in ufs/inode.h.  If spatch cannot parse this entry in the struct, it cannot transform any part of the struct.  We can resolve this by adding the definition of the macro to a macro file, and pass this to spatch when applying the patches.  We will build up this macro file as we go, from the actual macros in FreeBSD.
+
+You can check that a file can be fully parsed by spatch as so: `spatch --parse-c ../ufs/acl.h`.  This will report whether spatch can fully parse the file or not.
