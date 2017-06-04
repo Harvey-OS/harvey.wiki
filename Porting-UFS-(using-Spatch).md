@@ -26,3 +26,10 @@ You can check that a file can be fully parsed by spatch as so: `spatch --parse-c
 **Journalled soft updates** were added to FreeBSD 9.  This extension prevents the inconsistencies not covered by soft updates, and avoids the need for a background fsck after a crash.  If journalled soft updates are enabled on the filesystem, then [snapshots are not supported](https://bugs.freebsd.org/bugzilla/show_bug.cgi?id=195485).
 
 **gjournal** is another journalling method, but it seems to be implemented in the GEOM layer, outside UFS.  If so, it won't be supported initially, and probably not at all.
+
+**Quotas** is another UFS feature implemented in FreeBSD.  We won't be supporting it in the initial version.
+
+## devufs
+Devufs will be the kernel device implemented over libufs.  First pass will be a blank device (e.g. based on devregress) that errors for every message.  Next come the init and reset message implementations.  Eventually it will have to manage multiple UFS filesystems, but we can focus on handling a single filesystem initially. 
+
+When we first bind, it will read in the superblock, and perform any additional initialisation.
