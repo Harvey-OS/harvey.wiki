@@ -33,3 +33,19 @@ You can check that a file can be fully parsed by spatch as so: `spatch --parse-c
 Devufs will be the kernel device implemented over libufs.  First pass will be a blank device (e.g. based on devregress) that errors for every message.  Next come the init and reset message implementations.  Eventually it will have to manage multiple UFS filesystems, but we can focus on handling a single filesystem initially. 
 
 When we first bind, it will read in the superblock, and perform any additional initialisation.
+
+Assuming we name it #U as the device name for now.  At the very least we need to be able to mount, unmount and access UFS filesystems.
+
+### Mount
+To mount a partition as a UFS filesystem: `echo #S/sdE0/whatever > #U/mount`
+
+To mount an arbitrary file as a UFS filesystem: `echo path/to/some/file > #U/mount`
+
+In both cases, a new directory will be created for the mounted filesystem with a numeric name.
+
+### Unmount
+Assuming a mounted filesystem has been given the name '0', it can be unmounted as so: `echo unmount > #U/0/ctl`.
+
+### Access
+Assuming a mounted filesystem has been given the name '3', the directory corresponding to the root can be accessed as so: `ls #U/3/root`.
+
