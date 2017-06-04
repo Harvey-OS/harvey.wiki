@@ -9,11 +9,20 @@ To achieve this, it was suggested we use [spatch](http://coccinelle.lip6.fr/) to
 The process we intend to follow is:
 1. [Fork FreeBSD](https://github.com/Harvey-OS/freebsd). **(Done)**
 2. Copy the ufs code into a new library (libufs). **(Done)**
-3. Add an initially empty build file to allow us to build the library as a kernel library in Harvey.
-3. Develop simple spatches that can be applied to the code to slowly transform it into something that can be built.
+3. Add an initially empty build file to allow us to build the library as a kernel library in Harvey. **(Done)**
+3. Develop simple spatches that can be applied to the code to slowly transform it into something that can be built.  Combine with hand editing and commenting out code where spatches are less useful.  **(In Progress)**
 4. Implement a driver to integrate libufs with Harvey.
 
 ## Notes
 Spatch sometimes has problems parsing code with macros.  An example is the use of the TAILQ_ENTRY() macro in the inode struct in ufs/inode.h.  If spatch cannot parse this entry in the struct, it cannot transform any part of the struct.  We can resolve this by adding the definition of the macro to a macro file, and pass this to spatch when applying the patches.  We will build up this macro file as we go, from the actual macros in FreeBSD.
 
 You can check that a file can be fully parsed by spatch as so: `spatch --parse-c ../ufs/acl.h`.  This will report whether spatch can fully parse the file or not.
+
+## UFS2 Features
+**Snapshots** can be made of the filesystem at the current time.  These can then be mounted as frozen images.  There is a limit of 20 snapshots, linked to the superblock.
+
+**Soft updates** ensure files system metadata remains consistent in the case of a crash by strictly ordering operations.  I've seen some doubts about whether this is compatible with the disk writeback cache, with some people suggesting that the cache needs to be disabled, with a noticeable performance impact.
+
+**Journalled soft updates** were added to FreeBSD 9.  This extension prevents the inconsistencies not covered by soft updates, and avoids the need for a background fsck after a crash.  If journalled soft updates are enabled on the filesystem, then [snapshots are not supported](https://bugs.freebsd.org/bugzilla/show_bug.cgi?id=195485).
+
+**gjournal** is another journalling method, but it seems to be implemented in the GEOM layer, outside UFS.  If so, it won't be supported initially, and probably not at all.
