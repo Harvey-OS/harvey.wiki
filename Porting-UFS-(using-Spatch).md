@@ -30,7 +30,7 @@ You can check that a file can be fully parsed by spatch as so: `spatch --parse-c
 **Quotas** is another UFS feature implemented in FreeBSD.  We won't be supporting it in the initial version.
 
 ## devufs
-Devufs will be the kernel device implemented over libufs.  First pass will be a blank device (e.g. based on devregress) that errors for every message.  Next come the init and reset message implementations.  Eventually it will have to manage multiple UFS filesystems, but we can focus on handling a single filesystem initially. 
+Devufs will be the kernel device implemented over libufs.  First pass will be a blank device (e.g. based on devregress) that errors for every message.  Next comes the init and reset message implementations.  Eventually it will have to manage multiple UFS filesystems, but we can focus on handling a single filesystem initially. 
 
 When we first bind, it will read in the superblock, and perform any additional initialisation.
 
@@ -48,4 +48,3 @@ Assuming a mounted filesystem has been given the name '0', it can be unmounted a
 
 ### Access
 Assuming a mounted filesystem has been given the name '3', the directory corresponding to the root can be accessed as so: `ls #U/3/root`.
-
