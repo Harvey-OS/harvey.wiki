@@ -1,4 +1,4 @@
-#Code of Conduct
+# Code of Conduct
 
 This code of conduct outlines our rules and expectations for everybody participating in the Harvey community.
 
