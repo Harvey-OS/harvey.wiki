@@ -1,1 +1,0 @@
-See the [contribution guide](https://github.com/Harvey-OS/harvey/blob/master/CONTRIBUTING.md).
