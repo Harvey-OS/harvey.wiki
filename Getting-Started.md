@@ -91,7 +91,12 @@ or if you use [homebrew](https://http://brew.sh/)
 	brew install sevki/gcc_cross_compilers/x86_64-elf-gcc
 	brew install qemu go
 	export TOOLPREFIX=x86_64-elf-
+#### Windows 10
+You can use the Windows Linux Subsystem to compile and run Harvey. First you need to install it, you can follow the steps in the [official Windows documentation](https://docs.microsoft.com/es-es/windows/wsl/install-win10).
 
+Once you have a bash terminal on you windows, just follows the steps for Linux, and when you have Harvey compiled, use the script ```util/GO9PCPUDOCKER``` to run it.
+
+Now you need ```drawterm```to connect to your Harvey. To do this, you can download the [9front version](http://drawterm.9front.org/drawterm.exe).
 ### BUILD
 
 You'll need to bootstrap everything the first time:
