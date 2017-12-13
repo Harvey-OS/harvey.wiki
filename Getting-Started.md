@@ -46,7 +46,7 @@ docker run -v `pwd`:/harvey harveyos/harvey
 ```
 
 #### FreeBSD
-##### (tested on 10.3-RELEASE-p5 and 11.0-RELEASE-p7)
+##### (Regulary tested with latest version)
 
 If you are in a FreeBSD, you should do:
 
