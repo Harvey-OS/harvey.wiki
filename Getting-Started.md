@@ -50,12 +50,12 @@ docker run -v `pwd`:/harvey harveyos/harvey
 
 If you are in a FreeBSD, you should do:
 
- 	pkg install git go gcc6 clang38 bison
+ 	pkg install git go gcc7 clang4 bison
  	export PATH=/usr/local/bin:$PATH
 
-In case you want to use gcc, this trick will be needed ensuring you use right flags for gcc 6:
+In case you want to use gcc, this trick will be needed ensuring you use right flags for gcc 7:
 
- 	ln -s /usr/local/bin/gcc6 /usr/bin/gcc-6
+ 	ln -s /usr/local/bin/gcc6 /usr/bin/gcc-7
 
 #### OpenBSD
 ##### (tested on 5.9 GENERIC#1761)
