@@ -112,9 +112,9 @@ In case you want to build it with clang:
 
 	CC=clang ARCH=amd64 util/build
 
-For FreeBSD users who want to use gcc6:
+For FreeBSD users who want to use gcc7:
 
-	CC=gcc-6 ARCH=amd64 util/build
+	CC=gcc-7 ARCH=amd64 util/build
 
 ### Getting ninep to serve your files
 
