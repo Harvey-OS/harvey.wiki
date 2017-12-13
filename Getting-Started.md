@@ -13,7 +13,7 @@ To build Harvey and play with it, you need to have `git`, `golang`, `qemu`, `gcc
 
 This programs could have different versions across the platforms in what Harvey can be built. As a reference, we're now working with this toolchain versions:
 
-**GCC**: gcc 4.8, 5.x and 6.x
+**GCC**: gcc 4.8, 5.x, 6.x and 7.x
 
 **Clang**: 3.8, 3.9 and 4.0
 
