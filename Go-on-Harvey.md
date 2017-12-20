@@ -28,7 +28,7 @@ Now make a dir for Go 1.5 for Harvey:
 And you have Go ready for building programs for Harvey or for building Go itself in Harvey.
 Just move to the place where your Go program is:
 
-    GOOS=plan9 /where-go-is/bin/go build -ldflags "-H linux -R 0x200000" 
+    GOOS=plan9 /where-go-is/bin/go build 
 
 or whatever.go if you just want to do one file. And you can run it on harvey.
 
