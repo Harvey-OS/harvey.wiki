@@ -154,7 +154,7 @@ This will start harvey and it will use DHCP to get an IP. On some systems (VMWar
 
 	bootargs='tcp -g 192.168.0.2 ether /net/ether0 192.168.0.15 255.255.255.0'
 
-In this case, our gateway is 192.168.0.2, and our IP is 192.168.0.15, and it's a class C network.
+In this case, our gateway is 192.168.0.2, and our IP is 192.168.0.15.
 
 ---
 - You could test Harvey with **Virtio** capabilities of QEMU, just follow [this guide](https://github.com/Harvey-OS/harvey/wiki/Using-Virtio-(QEMU)) for it.
