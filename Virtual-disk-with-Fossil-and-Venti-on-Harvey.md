@@ -30,7 +30,7 @@ And now install syslinux and copy your Harvey's kernel inside (mounting dir is o
     cp ../sys/src/9/amd64/harvey.32bit disk/harvey
     exit (or ^d)
 
-Now go to your Harvey's tree (your local copy of git repo) and read **`/util/SYSLINUX`** to set up your extlinux/syslinux installation completely, in order to have a menu and other needed things.
+Now go to your Harvey's tree (your local copy of git repo) and read **`util/SYSLINUX`** to set up your extlinux/syslinux installation completely, in order to have a menu and other needed things.
 
 Then it's all ready now to boot into Harvey with our new blank disk.
 
