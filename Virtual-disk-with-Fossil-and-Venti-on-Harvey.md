@@ -19,7 +19,7 @@ Once you are into fdisk, just follows the instructions to make a DOS partition: 
 
 Now let's go to make a DOS files system into nbd0p1:
 
-    mkdosfs /dev/nbd0p1 -s 64 -F 32 -I
+    sudo mkdosfs /dev/nbd0p1 -s 64 -F 32 -I
 
 And now install syslinux and copy your Harvey's kernel inside (mounting dir is optional, name it as you like).
 
