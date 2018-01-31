@@ -2,14 +2,14 @@ This is a short note describing how to debug Harvey using gdb. This was tested i
 
 Terminal output us shown in `like this`, and input in **`in bold`**
 
-###Setup.
+### Setup.
 You'll need four terminal windows:
 *    Terminal 1 - Qemu monitor
 *    Terminal 2 - gdb window
 *    Terminal 3 - To run the Harvey script
 *    Terminal 4 - Telnet window to connect to Harvey while its running.  This one is optional, you could always type directly into the Qemu window if you prefer.
 
-###Step 1.
+### Step 1.
 Find out the terminal for Terminal 1 name using the tty command, then sleep the terminal before the debugger starts:
 
 <pre>
@@ -19,7 +19,7 @@ keef@envy:~/src/harvey$ <b>sleep 4000</b>
 </pre>
 
 keep this name handy, you'll need it for the Harvey start command.
-###Step 2.
+### Step 2.
 in Terminal 3, enter the start command:
 
 <pre>
@@ -31,7 +31,7 @@ Terminal 1 should print a message like:
 	keef@envy:~/src/harvey$ QEMU 2.2.0 monitor - type 'help' for more information 
 	(qemu)
 
-###Step 3.
+### Step 3.
 
 Switch to terminal 2 and start gdb:
 
@@ -46,7 +46,7 @@ Remote debugging using localhost:1234
 hardhalt () at l64v.S:471
 </pre>
 
-###Step 4.
+### Step 4.
 You're now connected to Harvey and can set breakpoints, as an example, I'll set a breakpoint in procopen of the proc (#p) driver (NB, this line number may change, so check the source in sys/src/9/port/devproc.c first):
 
 <pre>
@@ -54,7 +54,7 @@ You're now connected to Harvey and can set breakpoints, as an example, I'll set 
 Breakpoint 1 at 0xfffffffff019def5: file ../port/devproc.c, line 407.
 </pre>
 
-###Step 5.
+### Step 5.
 Now start Harvey:
 
 <pre>
@@ -64,7 +64,7 @@ Continuing.
 
 You should see the usual boot messages in the Qemu window.
 
-###Step 6.
+### Step 6.
 Now, I'll connect to Harvey and use the `ns` command, which will call procopen:
 
 In Terminal 4, telnet onto Harvey machine and connect the file server with entire Harvey's tree:
