@@ -15,3 +15,9 @@ Insert `die("labelfoo")` where you want the kernel to stop.  Once the kernel pri
 ### Print syscalls
 
 To print info for every syscall enter and exit, go to `syscall.c`, set the variable `printallsyscalls` to 1 and recompile the kernel.
+
+### Run on a single core
+
+The Harvey kernel can be forced to run on only a single core by setting `nosmp=1` in the `sys/src/9/amd64/main.c`.
+
+Another option is to modify the `GO9PCPU` or `GO9PTERM` script to change the `-smp 4` flag to `-smp 1`.
