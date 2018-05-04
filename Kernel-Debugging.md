@@ -5,6 +5,8 @@ This page is a collection of various techniques and tips for debugging the Harve
 When running Harvey in QEMU using the usual launch scripts, you can connect gdb by running:
 ```
 gdb sys/src/9/amd64/harvey
+gdb> set architecture i386:x86-64
+The target architecture is assumed to be i386:x86-64
 gdb> target remote localhost:1234
 ```
 
