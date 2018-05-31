@@ -122,7 +122,7 @@ Usually `bootstrap.sh` script will do this for you, but if you love some craft y
 
 	git submodule init
 	git submodule update
-	export GOPATH=$(pwd)/util
+	export GOPATH=$(pwd)/util/third_party:$(pwd)/util
 	export GOBIN=$(pwd)/util
 	go install github.com/Harvey-OS/ninep/cmd/ufs
 
