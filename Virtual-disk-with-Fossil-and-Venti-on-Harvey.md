@@ -16,28 +16,14 @@ This will have created a file named harvey.qcow2 in $HARVEY.  This contains the 
 
 Then it's all ready now to boot into Harvey with our new blank disk.
 
---------------------------------
-# Below needs to be updated
---------------------------------
-
-
 ## Setting up Fossil + Venti from Harvey
 
-To boot Harvey with an ahci driver and our new virtual disk:
+To boot Harvey your new image:
 
-<pre>
-kvm -s -cpu Opteron_G5 -smp 8 -m 2048 -monitor stdio -serial /dev/pts/2 --machine pc -net nic,model=rtl8139 -net user,hostfwd=tcp::1522-:1522 -redir tcp:17010::17010 -redir tcp:17013::17013 -device ahci,id=ahci -drive id=disk,file=/home/elbing/source/harvey/harvey.qcow2,index=0,cache=writeback,if=none -device ide-drive,drive=disk,bus=ahci.0 -append "nobootprompt=tcp fs=10.0.2.2 auth=10.0.2.2 nvram=/boot/nvram nvrlen=512 nvroff=0" -kernel $PATHTOYOURKERNEL/harvey.32bit
-</pre>
+    ./util/GO9PIMG
 
-Once in Harvey, with our disk loaded but running from `ufs`, let's go to complete the set up of the disk **from Harvey**:
+We now need to set up the plan 9 partitions.  In a terminal in Harvey, enter the commands beginning with a '#'.  You'll see the expected response below each command line:
 
-    # disk/mbr /dev/sdE0/data
-    # disk/fdisk -aw /dev/sdE0/data
-    # ls /dev/sdE0
-    /dev/sdE0/ctl
-    /dev/sdE0/data
-    /dev/sdE0/plan9
-    /dev/sdE0/raw
     # disk/prep -w -a^(nvram fossil arenas bloom isect) /dev/sdE0/plan9
     nvram 1
     fossil 2548768
@@ -48,44 +34,24 @@ Once in Harvey, with our disk loaded but running from `ufs`, let's go to complet
 Doesn't matter if this numbers are not equal to yours.
 Now let's go to set up venti.
 
-<pre>
-# venti/fmtarenas arenas0 /dev/sdE0/arenas
-fmtarenas /dev/sdE0/arenas: 13 arenas, 6,524,051,456 bytes storage, 524,288 bytes for index map
-# venti/fmtisect isect0 /dev/sdE0/isect
-fmtisect /dev/sdE0/isect: 39,727 buckets of 215 entries, 524,288 bytes for index map
-</pre>
+    # venti=127.0.0.1
 
-Config file for venti:
+    # venti/fmtarenas arenas0 /dev/sdE0/arenas
+    fmtarenas /dev/sdE0/arenas: 13 arenas, 6,524,051,456 bytes storage, 524,288 bytes for index map
+    # venti/fmtisect isect0 /dev/sdE0/isect
+    fmtisect /dev/sdE0/isect: 39,727 buckets of 215 entries, 524,288 bytes for index map
 
-    # ed /tmp/venti.conf
-    a
-    /tmp/venti.conf
-    index main
-    isect /dev/sdE0/isect
-    arenas /dev/sdE0/arenas
-    addr tcp!127.0.0.1!venti
-    .
-    w
-    (ed will print 72)
-    q
+    # venti/fmtindex /util/img/venti.conf
+    fmtindex: 13 arenas, 39,727 index buckets, 6,523,838,464 bytes storage
+    # venti/conf -w /dev/sdE0/arenas &#60; /util/img/venti.conf
+    "WE ARE ASSUMING YOUR CONFIG IS LESS THAN 8k. IF NOT, THINGS WILL GO BADLY"
+    # venti/venti -c /dev/sdE0/arenas
+    2015/1120 23:46:17 venti: conf...venti/venti: mem 2,236,962 bcmem 4,473,924 icmem 6,710,886...init...icache  6,710,886 bytes = 66,728 entries; 4 scache
+    sync...announce tcp!127.0.0.1!venti...serving.
 
-Continuing with venti installation:
-
-<pre>
-# venti/fmtindex /tmp/venti.conf
-fmtindex: 13 arenas, 39,727 index buckets, 6,523,838,464 bytes storage
-# venti/conf -w /dev/sdE0/arenas &#60; /tmp/venti.conf
-"WE ARE ASSUMING YOUR CONFIG IS LESS THAN 8k. IF NOT, THINGS WILL GO BADLY"
-# venti/venti -c /dev/sdE0/arenas
-2015/1120 23:46:17 venti: conf...venti/venti: mem 2,236,962 bcmem 4,473,924 icmem 6,710,886...init...icache  6,710,886 bytes = 66,728 entries; 4 scache
-sync...announce tcp!127.0.0.1!venti...serving.
-</pre>
-
-**Very important!**
-
-<pre>
-<b># venti=127.0.0.1</b>
-</pre>
+--------------------------------
+# -----Below needs to be updated-----
+--------------------------------
 
 Without it you will get dragons... continuing.
 
@@ -123,7 +89,7 @@ So let's go to connect to file server console and make some magic things:
     main: create /active/adm adm sys d775
     main: create /active/adm/users adm sys 664
     main: users -w
-	nuser 5 len 84
+    nuser 5 len 84
     main: ^\ **<- this is ctrl+\**
     main: >>> quit
 
