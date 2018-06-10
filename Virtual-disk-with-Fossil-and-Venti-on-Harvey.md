@@ -1,40 +1,27 @@
-## Setting up a virtual disk from Linux
+## Creating a Harvey OS image (WIP!)
 
-This howto will do you can set up a Fossil/Venti disk, which means we'll have to manage some Plan 9 concepts around here. When we have another kind of file server, concepts will be different too.
+This page will show you how to set up a Harvey OS image with a Fossil/Venti disk.
 
-First of all, we need to set up a disk from Linux, because Harvey's prep/fdisk utilities are not ready to prepare a disk with syslinux/extlinux as bootloader yet. Remember: Harvey is a work in progress. So first of all, let's go to create a qcow2 virtual disk for Qemu:
+We want to create a qcow2 image with 2 partitions - an ext4 Linux partition for the syslinux bootloader and the Harvey kernel, and a Plan 9 partition for all other use by Harvey.
 
-    qemu-img create -f qcow2 harvey.qcow2 20G
+There are several ways to build this, but we will be using a script that depends on guestfish, so the first step is to install that.  The method depends on your OS, but for Fedora Linux you would run:
 
-Now we need to be able to mount the disk in linux in order to make partitions on it, so:
+    sudo dnf install libguestfs
 
-    sudo modprobe nbd max_part=63
-    sudo qemu-nbd -c /dev/nbd0 harvey.qcow2
-    sudo fdisk /dev/nbd0
+Before building the image, you should have built Harvey.  Assuming you've done that, you can create your qcow2 image by running:
 
-Once you are into fdisk, just follows the instructions to make a DOS partition: "o" for DOS partition table, "n" to create new, give it around 40MB (you won't need too much for kernel and extlinux), toggle bootable with "a" and after all of that, make a new partition of Plan 9 type (we're setting up a fossil disk and it uses Plan 9 partition type) and nothing more. You should have something like this:
+    ./util/build-img.sh
 
-    /dev/nbd0p1 *            63    80324    80262  39,2M  c W95 FAT32 (LBA)
-    /dev/nbd0p2           80325 41929649 41849325    20G 39 Plan 9
-
-Now let's go to make a DOS files system into nbd0p1:
-
-    sudo mkdosfs /dev/nbd0p1 -s 64 -F 32 -I
-
-And now install syslinux and copy your Harvey's kernel inside (mounting dir is optional, name it as you like).
-
-    sudo -s
-    cat /usr/lib/syslinux/mbr/mbr.bin >/dev/nbd0
-    mount /dev/nbd0p1 disk/
-    extlinux -i disk/
-    cp ../sys/src/9/amd64/harvey.32bit disk/harvey
-    exit (or ^d)
-
-Now go to your Harvey's tree (your local copy of git repo) and read **`util/SYSLINUX`** to set up your extlinux/syslinux installation completely, in order to have a menu and other needed things.
+This will have created a file named harvey.qcow2 in $HARVEY.  This contains the partitions as described above, syslinux, and the most recent Harvey kernel you've built.  Currently, if you rebuild the kernel, you need to rerun `build-img.sh` to replace the image.  It doesn't update, so you will lose any changes you made.  This process will be improved.
 
 Then it's all ready now to boot into Harvey with our new blank disk.
 
-## Setting up Fossil + venti from Harvey
+--------------------------------
+# Below needs to be updated
+--------------------------------
+
+
+## Setting up Fossil + Venti from Harvey
 
 To boot Harvey with an ahci driver and our new virtual disk:
 
