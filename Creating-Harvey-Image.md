@@ -10,7 +10,7 @@ This document aims to show how to create various types of Harvey images.  Curren
 
 ## Standalone Harvey qcow2 image
 
-### 1. Build harvey
+### 1. Build Harvey
 ```
 ./util/build
 ```
@@ -22,11 +22,15 @@ sudo go run syslinux.go -imgtype qcow2
 ```
 
 ### 3. Populate filesystem
- Here, select the 3rd option from the syslinux menu and.... wait.... for a long time
+Select the 3rd option from the syslinux menu and.... wait.... for a long time
 
 ```./GO9PIMG```
 
 ### 4. Run standalone Harvey
-Now select the 1st option - Harvey with local filesystem.
+Select the 1st option - 'Harvey with local filesystem'.
 
 ```./GO9PIMG```
+
+## Standalone Harvey USB image
+
+...todo...
