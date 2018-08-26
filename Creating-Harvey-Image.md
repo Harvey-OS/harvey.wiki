@@ -4,30 +4,30 @@ This document aims to show how to create various types of Harvey images.  Curren
 
 ### Todo
  - Combine steps 2 and 3 (requires being able to shutdown)
- - Steps to write image to USB
  - Improve performance
  - Improve prepfs script
 
-## Standalone Harvey qcow2 image
-
-### 0. Prerequisites
+### 1. Prerequisites
 In addition to the prerequisites of Harvey to compile, you need to install extlinux package
 ```
 sudo apt-get install extlinux
 ```
 
-### 1. Build Harvey
+### 2. Build Harvey
 ```
 ./util/build
 ```
 
-### 2. Build image
+
+## Standalone Harvey qcow2 image
+
+### 1. Build qcow2 image
 ```
 cd util
 sudo go run syslinux.go -imgtype qcow2
 ```
 
-### 3. Populate filesystem
+### 2. Populate filesystem
 Select the 3rd option from the syslinux menu and.... wait.... for a long time
 
 ```./GO9PIMG```
@@ -37,6 +37,26 @@ Select the 1st option - 'Harvey with local filesystem'.
 
 ```./GO9PIMG```
 
+
 ## Standalone Harvey USB image
 
-...todo...
+### 1. Build raw image
+```
+cd util
+sudo go run syslinux.go -imgtype raw
+```
+
+### 2. Write to USB
+
+Assuming your USB stick is at `/dev/sdc` (check with `lsblk` first!)
+```sudo dd if=harvey.raw  of=/dev/sdc bs=1MB status=progress```
+
+### 2. Boot and populate filesystem
+(TBC) Boot USB on Real Harware and select the 3rd option from the syslinux menu and.... wait.... for a long time
+
+```./GO9PIMG```
+
+### 4. Run standalone Harvey
+(TBC) Boot again on Real Hardware and select the 1st option - 'Harvey with local filesystem'.
+
+```./GO9PIMG```
