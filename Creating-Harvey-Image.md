@@ -10,6 +10,12 @@ This document aims to show how to create various types of Harvey images.  Curren
 
 ## Standalone Harvey qcow2 image
 
+### 0. Prerequisites
+In addition to the prerequisites of Harvey to compile, you need to install extlinux package
+```
+sudo apt-get install extlinux
+```
+
 ### 1. Build Harvey
 ```
 ./util/build
