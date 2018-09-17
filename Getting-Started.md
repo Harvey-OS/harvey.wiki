@@ -13,9 +13,9 @@ To build Harvey and play with it, you need to have `git`, `golang`, `qemu`, `gcc
 
 This programs could have different versions across the platforms in what Harvey can be built. As a reference, we're now working with this toolchain versions:
 
-**GCC**: gcc 4.8, 5.x, 6.x and 7.x
+**GCC**: gcc 4.8, 6.x, 7.x and 8.x
 
-**Clang**: 3.8, 3.9 and 4.0
+**Clang**: 3.9, 4.0 and 6.0
 
 **Binutils**: 2.26 and higher.
 
@@ -27,7 +27,7 @@ _we test with Linux on every commit_
 
 On a Debian, Ubuntu or other .deb system, you should be able to get going with:
 
-	sudo apt-get install git golang build-essential bison qemu-system curl
+	sudo apt install git golang build-essential bison qemu-system curl
 
 ### Experimental 
 _these aren't tested development platforms_
@@ -46,7 +46,7 @@ docker run -v `pwd`:/harvey harveyos/harvey
 ```
 
 #### FreeBSD
-##### (Regulary tested with latest version)
+##### (Regulary tested with latest release version)
 
 If you are in a FreeBSD, you should do:
 
