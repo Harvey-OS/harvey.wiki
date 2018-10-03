@@ -1,1 +1,1 @@
-*[Index](https://github.com/Harvey-OS/harvey/wiki)*
+**[Index](https://github.com/Harvey-OS/harvey/wiki)**
