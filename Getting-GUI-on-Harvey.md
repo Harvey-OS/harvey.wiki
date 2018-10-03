@@ -32,4 +32,4 @@ jay:
 rio:
 ![rio](https://harvey-os.org/images/rio.png)
 
-Come to our [list](http://groups.google.com/forum/#!forum/harvey) to see and learn more things. Don't forget looking at ["Virtual disk with Fossil and Venti on Harvey"](https://github.com/Harvey-OS/harvey/wiki/Virtual-disk-with-Fossil-and-Venti-on-Harvey) section for how to setup your disk.
+Come to our [list](http://groups.google.com/forum/#!forum/harvey) to see and learn more things. Don't forget looking at ["Creating a Harvey Image"](https://github.com/Harvey-OS/harvey/wiki/Creating-Harvey-Image) section for how to setup your disk.
