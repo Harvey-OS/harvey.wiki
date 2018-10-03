@@ -13,13 +13,13 @@ To build Harvey and play with it, you need to have `git`, `golang`, `qemu`, a wo
 
 This programs could have different versions across the platforms in what Harvey can be built. As a reference, we're now working with this toolchain versions:
 
-**GCC**: gcc 4.8, 6.x, 7.x and 8.x
+**GCC**: gcc 6.x, 7.x and 8.x for cross compiling. gcc 4.7 as first attempt of native toolchain.
 
 **Clang**: 3.9, 4.0 and 6.0
 
-**Binutils**: 2.26 and higher.
+**Binutils**: 2.29 and higher. Lower versions won't be compatible with some ld flags.
 
-Errors derived from other versions, please report to our [List](http://groups.google.com/forum/#!forum/harvey).
+Errors derived from other versions, please report to our [List](http://groups.google.com/forum/#!forum/harvey) or Slack channels.
 
 ### Official support 
 _we test with Linux on every commit_
@@ -50,12 +50,12 @@ docker run -v `pwd`:/harvey harveyos/harvey
 
 If you are in a FreeBSD, you should do:
 
- 	pkg install git go gcc7 clang4 bison
+ 	pkg install git go gcc7 clang6 bison
  	export PATH=/usr/local/bin:$PATH
 
 In case you want to use gcc, this trick will be needed ensuring you use right flags for gcc 7:
 
- 	ln -s /usr/local/bin/gcc6 /usr/bin/gcc-7
+ 	ln -s /usr/local/bin/gcc7 /usr/bin/gcc-7
 
 #### OpenBSD
 ##### (tested on 5.9 GENERIC#1761)
@@ -160,33 +160,5 @@ In this case, our gateway is 192.168.0.2, and our IP is 192.168.0.15.
 - You could test Harvey with **Virtio** capabilities of QEMU, just follow [this guide](https://github.com/Harvey-OS/harvey/wiki/Using-Virtio-(QEMU)) for it.
 
 ---
-Once Harvey is up, let's go to see how to have some GUI working.
+Once Harvey is up, let's go to see [how to have some GUI working](https://github.com/Harvey-OS/harvey/wiki/Getting-GUI-on-Harvey).
 
-### Getting rio GUI on Harvey
-
-As many other things across the system, Harvey inherited a GUI program from its ancestors. This is `rio`, an small program that allows you to move inside Harvey through menus and windows. But the story doesn't ends here, please read carefully [how to use rio](http://9p.io/wiki/plan9/Using_rio/index.html) and some [history](http://9p.io/sys/doc/8%C2%BD/8%C2%BD.html) about it. Draw is something in what you could be interested.
- 
-
-After booting Harvey as a cpu server (previous paragraph), you can use [drawterm](https://github.com/0intro/drawterm) to have `rio` working. You could find useful a [drawterm info page](http://9p.io/wiki/plan9/drawterm/index.html) about how to use it and what is it.
-To make this work with qemu, you **must** add the user 'none' to your host system or the listen command which serves the connection will fail to start.
-
-Also you can start Harvey as a terminal, instead of a cpu server, using vesa driver and running `rio` with this:
-
-        export HARVEY=$(pwd)
-        util/GO9PTERM
-
-Look inside `GO9PTERM` script how we pass the needed params that will be catched by `/rc/bin/termrc` booting script, for starting your `rio` environment through profile set up of user harvey (`/usr/harvey/rc/lib/profile`).
-
-You can run `rio` in a cpu server too (Harvey's kernel is the same) with this series of commands:
-
-```
-cpu% aux/mouse ps2
-cpu% ms&
-cpu% aux/realemu
-cpu% aux/vga -m vesa -l 1024x768x24
-```
-
-It's just in cpu server mode we disabled GUI by default.
-
-
-Come to our [list](http://groups.google.com/forum/#!forum/harvey) to see and learn more things. Don't forget looking at ["Virtual disk with Fossil and Venti on Harvey"](https://github.com/Harvey-OS/harvey/wiki/Virtual-disk-with-Fossil-and-Venti-on-Harvey) section for how to setup your disk.
