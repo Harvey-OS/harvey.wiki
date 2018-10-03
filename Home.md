@@ -11,13 +11,39 @@ Harvey is a member of [Software Freedom Conservancy](https://github.com/Harvey-O
 
 ----
 
-### Getting Started
+### [Getting Started](https://github.com/Harvey-OS/harvey/wiki/Getting-Started)
 
-If you're beginning check the *Beginners Guide* page. It will provide the step-by-step to build and access to a filesystem. **under work**
+Just follow [the first page at the index](https://github.com/Harvey-OS/harvey/wiki/Getting-Started). You'll find there the step-by-step to build and run Harvey operating system.
 
-Else, jump right into *[Getting Started](https://github.com/Harvey-OS/harvey/wiki/Getting-Started)* page. It contains the basics about prerequisites, code review system and accessing files.
+Also it contains the basics about prerequisites, code review system and accessing files.
 
 If you find something wrong, outdated or any instruction that couldn't work in this wiki, feel free of telling us about it through the media listed below. Thanks for your collaboration!
+
+## Index
+- **Building and running Harvey**
+   - **[Getting Started](https://github.com/Harvey-OS/harvey/wiki/Getting-Started)** **<-- (!)**
+   - *[Getting GUI on Harvey](https://github.com/Harvey-OS/harvey/wiki/Getting-GUI-on-Harvey)*
+   - *[ANSI/POSIX Subsystem](https://github.com/Harvey-OS/harvey/wiki/ANSI-POSIX-Subsystem)*
+   - *[Environment Variables](https://github.com/Harvey-OS/harvey/wiki/Harvey-Environment-Variables)*
+   - *[Auth server on Harvey](https://github.com/Harvey-OS/harvey/wiki/Auth-How-to)*
+- **Kernel Hacking**
+   - *[Kernel Debugging](https://github.com/Harvey-OS/harvey/wiki/Kernel-Debugging)*
+   - *[Using GDB](https://github.com/Harvey-OS/harvey/wiki/Debugging-the-Harvey-kernel-using-gdb)*
+   - *[Using gdbserver](https://github.com/Harvey-OS/harvey/wiki/Using-the-gdb-server-to-debug-harvey-processes)*
+   - *[Kernel Error Handling](https://github.com/Harvey-OS/harvey/wiki/Kernel-Error-Handling)*
+- **Experimental**
+   - *[Creating Harvey Image](https://github.com/Harvey-OS/harvey/wiki/Creating-Harvey-Image)*
+   - *[Using Virtio](https://github.com/Harvey-OS/harvey/wiki/Using-Virtio-(QEMU))*
+   - *[Virtual Disk](https://github.com/Harvey-OS/harvey/wiki/Virtual-disk-with-Fossil-and-Venti-on-Harvey)*
+   - *[Using Minimega](https://github.com/Harvey-OS/harvey/wiki/Using-minimega-to-run-dozens-of-Harvey-VMs)*
+   - *[Porting UFS](https://github.com/Harvey-OS/harvey/wiki/Porting-UFS-(using-Spatch))* (WIP)
+- **About Harvey Organization**
+   - *[About system and team](https://github.com/Harvey-OS/harvey/wiki/About)*
+   - *[Code of Conduct](https://github.com/Harvey-OS/harvey/wiki/Code-of-Conduct)*
+   - *[Software Freedom Conservancy](https://github.com/Harvey-OS/harvey/wiki/Conservancy)*
+   - *[Style Guide](https://github.com/Harvey-OS/harvey/wiki/Style-Guide)*
+   - *[Board](https://github.com/Harvey-OS/harvey/projects)*
+   - *[Projects](https://github.com/Harvey-OS/harvey/wiki/Projects--(who-is-doing-what))*
 
 ## Links
 
