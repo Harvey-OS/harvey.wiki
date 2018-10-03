@@ -134,11 +134,7 @@ In case last would give you some problem, try installing libs first:
 
 After these, you have util/ufs and **you must add "harvey" and "none" users to your Linux/Mac/BSD system**. "harvey" because you will need that hostowner could be the appropriate owner of your file server. And "none" if you boot a cpu server and want to have all the available services running. Harvey inherited this from Plan 9, so it would be better if you would understand well this. Please read [this doc](http://9p.io/wiki/plan9/9p_services_using_srv,_listen,_exportfs,_import/index.html) and learn why "none" user is important and very useful, and any other things about 9P services.
 
--- 
-However, we're working to hack ninep in order to not having to add users to host system which is running the file server. But it would be just a hack at the begining, because you will want to have your users available across your network in case you would use ldap servers, or something like that, so this is not arbitrary and has its own reason and logic for being so.
-
---
-Well, after this parenthesis, you can run ninep manually in another shell session just executing this:
+You can run ninep manually in another shell session just executing this:
 
 	util/ufs -root=/$HARVEY-REPO_PATH -debug=3
 
