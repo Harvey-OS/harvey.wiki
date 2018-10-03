@@ -57,15 +57,6 @@ In case you want to use gcc, this trick will be needed ensuring you use right fl
 
  	ln -s /usr/local/bin/gcc7 /usr/bin/gcc-7
 
-#### OpenBSD
-##### (tested on 5.9 GENERIC#1761)
-
-In case you were in an OpenBSD box, you should do:
-
- 	pkg_add git go gcc bison
-
-But, as it was warned in Prerequisites section above, you will need to build your own recent binutils package, because actual one shipped with OBSD (2.17) won't be compatible.
-
 #### OSX 
 ##### (tested on OS X "El Capitan" and macOS "Sierra", see [homebrew-gcc_cross_compilers](https://github.com/sevki/homebrew-gcc_cross_compilers))
 
@@ -118,7 +109,11 @@ For FreeBSD users who want to use gcc7:
 
 ### Getting ninep to serve your files
 
-Usually `bootstrap.sh` script will do this for you, but if you love some craft you can get ninep in the following way
+You can run ninep manually in another shell session just executing this:
+
+	util/ufs -root=/$HARVEY-REPO_PATH -debug=3
+
+In case of `bootstrap.sh` script didn't gave you an `ufs` binary for whatever reason, or you found some problem running it, you can get and test ninep in the following way
 
 	git submodule init
 	git submodule update
@@ -130,14 +125,6 @@ In case last would give you some problem, try installing libs first:
 
 	go install github.com/Harvey-OS/ninep/protocol
 	go install github.com/Harvey-OS/ninep/filesystem
-
-
-After these, you have util/ufs and **you must add "harvey" and "none" users to your Linux/Mac/BSD system**. "harvey" because you will need that hostowner could be the appropriate owner of your file server. And "none" if you boot a cpu server and want to have all the available services running. Harvey inherited this from Plan 9, so it would be better if you would understand well this. Please read [this doc](http://9p.io/wiki/plan9/9p_services_using_srv,_listen,_exportfs,_import/index.html) and learn why "none" user is important and very useful, and any other things about 9P services.
-
-You can run ninep manually in another shell session just executing this:
-
-	util/ufs -root=/$HARVEY-REPO_PATH -debug=3
-
 
 ### Running Harvey
 
