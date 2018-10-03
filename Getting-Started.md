@@ -8,7 +8,7 @@ This file is a quick list of instructions to get you started quickly.
 
 ### How to get Prerequisites
 
-To build Harvey and play with it, you need to have `git`, `golang`, `qemu`, `gcc`, `clang`, `icc`,
+To build Harvey and play with it, you need to have `git`, `golang`, `qemu`, a working compiler `gcc`, `clang` or `icc`,
 `binutils` and `bison` installed.
 
 This programs could have different versions across the platforms in what Harvey can be built. As a reference, we're now working with this toolchain versions:
