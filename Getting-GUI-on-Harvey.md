@@ -26,10 +26,10 @@ It's just in cpu server mode we disabled GUI by default.
 
 Here you can see some examples:
 
-jay:
+jay (running sam and a few programs):
 ![jay](https://harvey-os.org/images/jay.png)
 
-rio:
+rio ([cpuing](http://9p.io/magic/man2html/1/cpu) a cpu server from a term):
 ![rio](https://harvey-os.org/images/rio.png)
 
 Come to our [list](http://groups.google.com/forum/#!forum/harvey) to see and learn more things. Don't forget looking at ["Creating a Harvey Image"](https://github.com/Harvey-OS/harvey/wiki/Creating-Harvey-Image) section for how to setup your disk.
