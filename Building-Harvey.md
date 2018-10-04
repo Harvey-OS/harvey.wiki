@@ -1,5 +1,3 @@
-### BUILD
-
 You'll need to bootstrap everything the first time:
 
 	./bootstrap.sh
