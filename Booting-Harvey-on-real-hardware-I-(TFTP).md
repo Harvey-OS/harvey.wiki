@@ -5,7 +5,7 @@ One of the goals of every operating system has is to run in a real machine. This
 - Another computer which will be the host, storing the main file server and dnsmasq program.
 
 We'll cover for this case a host with Linux and an empty "dumb" machine for booting Harvey. So if you're using one of the other platforms covered in [Getting Started](https://github.com/Harvey-OS/harvey/wiki/Getting-Started), just follow the proper instructions for your platform there. 
-You won't need any disk support for this since the main file server will be served by linux host machine.
+You won't need any disk support for this since the main file server will be served by the Linux host machine.
 
 #### Preparing the host
 The first step here is having Harvey built and ninep ready. So we'll assume you followed [building](https://github.com/Harvey-OS/harvey/wiki/Building-Harvey) tutorial and you have all the system ready.
