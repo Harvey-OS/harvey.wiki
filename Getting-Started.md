@@ -1,14 +1,8 @@
-Harvey is a distributed operating system. It can be built with clang, gcc or icc ([Intel Compiler](https://software.intel.com/en-us/node/522349)). It can run on amd64 (x86_64), main line of the project, and RISC-V.
-
-This file is a quick list of instructions to get you started quickly.
-
-### Before you start
-
-- [Sending a patch](https://github.com/Harvey-OS/harvey/blob/master/CONTRIBUTING.md)
+There isn't any ready install media for now that you could use for running Harvey in a real machine or Qemu, so this is the basic steps you will need to follow for building the source code later.
 
 ### How to get Prerequisites
 
-To build Harvey and play with it, you need to have `git`, `golang`, `qemu`, a working compiler `gcc`, `clang` or `icc`,
+To build Harvey and play with it, you need to have `git`, `golang`, `qemu`, a working compiler `gcc`, `clang` or `icc` ([Intel Compiler](https://software.intel.com/en-us/node/522349)),
 `binutils` and `bison` installed.
 
 This programs could have different versions across the platforms in what Harvey can be built. As a reference, we're now working with this toolchain versions:
@@ -29,6 +23,18 @@ On a Debian, Ubuntu or other .deb system, you should be able to get going with:
 
 	sudo apt install git golang build-essential bison qemu-system curl
 
+#### FreeBSD
+##### (Regulary tested with latest release version)
+
+If you are in a FreeBSD, you should do:
+
+ 	pkg install git go gcc7 clang6 bison
+ 	export PATH=/usr/local/bin:$PATH
+
+In case you want to use gcc, this trick will be needed ensuring you use right flags for gcc 7:
+
+ 	ln -s /usr/local/bin/gcc7 /usr/bin/gcc-7
+
 ### Experimental 
 _these aren't tested development platforms_
 #### Docker
@@ -44,18 +50,6 @@ and run it
 ```
 docker run -v `pwd`:/harvey harveyos/harvey
 ```
-
-#### FreeBSD
-##### (Regulary tested with latest release version)
-
-If you are in a FreeBSD, you should do:
-
- 	pkg install git go gcc7 clang6 bison
- 	export PATH=/usr/local/bin:$PATH
-
-In case you want to use gcc, this trick will be needed ensuring you use right flags for gcc 7:
-
- 	ln -s /usr/local/bin/gcc7 /usr/bin/gcc-7
 
 #### OSX 
 ##### (tested on OS X "El Capitan" and macOS "Sierra", see [homebrew-gcc_cross_compilers](https://github.com/sevki/homebrew-gcc_cross_compilers))
@@ -90,3 +84,9 @@ Once you have a bash terminal on your Windows, just follows the steps for Linux,
 Now you need ```drawterm```to connect to your Harvey. To do this, you can download the [9front version](http://drawterm.9front.org/drawterm.exe).
 
 Let's now to [build Harvey](https://github.com/Harvey-OS/harvey/wiki/Building-Harvey)
+
+-----
+*TIP*
+### Helping us
+
+- [Sending a patch](https://github.com/Harvey-OS/harvey/blob/master/CONTRIBUTING.md)
