@@ -24,7 +24,7 @@ sudo apt-get install extlinux
 ### 1. Build qcow2 image
 ```
 cd util
-sudo go run syslinux.go -imgtype qcow2
+sudo ./syslinux -imgtype qcow2
 ```
 
 ### 2. Populate filesystem
@@ -43,7 +43,7 @@ Select the 1st option - 'Harvey with local filesystem'.
 ### 1. Build raw image
 ```
 cd util
-sudo go run syslinux.go -imgtype raw
+sudo ./syslinux -imgtype raw
 ```
 
 ### 2. Write to USB
