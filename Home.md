@@ -27,7 +27,7 @@ If you find something wrong, outdated or any instruction that couldn't work in t
    - *[Using gdbserver](https://github.com/Harvey-OS/harvey/wiki/Using-the-gdb-server-to-debug-harvey-processes)*
    - *[Kernel Error Handling](https://github.com/Harvey-OS/harvey/wiki/Kernel-Error-Handling)*
 - **Experimental**
-   - *[Creating Harvey Image](https://github.com/Harvey-OS/harvey/wiki/Creating-Harvey-Image)*
+   - *[Creating Harvey Image](https://github.com/Harvey-OS/harvey/wiki/Creating-Harvey-Image)* (WIP)
    - *[Using Virtio](https://github.com/Harvey-OS/harvey/wiki/Using-Virtio-(QEMU))*
    - *[Virtual Disk](https://github.com/Harvey-OS/harvey/wiki/Virtual-disk-with-Fossil-and-Venti-on-Harvey)*
    - *[Using Minimega](https://github.com/Harvey-OS/harvey/wiki/Using-minimega-to-run-dozens-of-Harvey-VMs)*
