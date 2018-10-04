@@ -2,7 +2,7 @@ As many other things across the system, Harvey inherited a GUI program from its 
  
 Also, Harvey has an experimental GUI based on draw called `jay`. Similar to `rio` but with some concepts and features that maybe you find more comfortable or traditional.
 
-After booting Harvey as a cpu server (previous paragraph), you can use [drawterm](https://github.com/0intro/drawterm) to have `rio` or `jay` working. You could find useful a [drawterm info page](http://9p.io/wiki/plan9/drawterm/index.html) about how to use it and what is it.
+After booting Harvey as a cpu server (previous paragraph), you can use [drawterm](https://github.com/0intro/drawterm) to have `rio` or `jay` working. You could find useful a [drawterm info page](http://9p.io/wiki/plan9/drawterm/index.html) about how to use it and what is it. **Default username and password for a drawterm connection is "harvey"**.
 
 Also you can start Harvey as a terminal, instead of a cpu server, using vesa driver and running `rio` or `jay` with this:
 
