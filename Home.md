@@ -25,6 +25,7 @@ If you find something wrong, outdated or any instruction that couldn't work in t
    - *[Building Harvey](https://github.com/Harvey-OS/harvey/wiki/Building-Harvey)*
    - *[Running Harvey on Qemu](https://github.com/Harvey-OS/harvey/wiki/Running-Harvey-on-Qemu)*
    - *[Booting Harvey on real hardware I (TFTP)](https://github.com/Harvey-OS/harvey/wiki/Booting-Harvey-on-real-hardware-I-(TFTP))*
+   - *[Booting Harvey on real hardware II (USB)](https://github.com/Harvey-OS/harvey/wiki/Booting-Harvey-on-real-hardware-II-(USB))*
    - *[Getting GUI on Harvey](https://github.com/Harvey-OS/harvey/wiki/Getting-GUI-on-Harvey)*
    - *[ANSI/POSIX Subsystem](https://github.com/Harvey-OS/harvey/wiki/ANSI-POSIX-Subsystem)*
    - *[Environment Variables](https://github.com/Harvey-OS/harvey/wiki/Harvey-Environment-Variables)*
