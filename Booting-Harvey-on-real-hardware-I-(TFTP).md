@@ -4,7 +4,7 @@ One of the goals of every operating system has is to run in a real machine. This
 - A Local Area Network (LAN) ready.
 - Another computer which will be the host, storing the main file server and dnsmasq program.
 
-For this case we'll cover a host with linux and an empty "dumb" machine for booting Harvey.
+We'll cover for this case a host with linux and an empty "dumb" machine for booting Harvey. So if you're using one of the other platforms covered in [Getting Started](https://github.com/Harvey-OS/harvey/wiki/Getting-Started), just follow the proper instructions for your platform there. 
 You won't need any disk support for this since the main file server will be served by linux host machine.
 
 #### Preparing the host
