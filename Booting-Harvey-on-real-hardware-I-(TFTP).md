@@ -52,4 +52,4 @@ Then reload dnsmasq for getting the new configuration through `sudo systemctl re
 #### Preparing the target
 If your machine has UEFI, ensure you disable any security measure which could break the load of a kernel through the network. Then, BIOS/UEFI, select as primary device the network card and enable PXE protocol. This could be very different between vendors, so please read the manual of your motherboard: it always has worth.
 
-Once done, just reboot the machine and wait for loading Harvey kernel and see how it boots a cpuserver. Connec to to it through a [drawterm](https://github.com/0intro/drawterm).
+Once done, just reboot the machine and wait for loading Harvey kernel and see how it boots a cpuserver. Connect to it through a [drawterm](https://github.com/0intro/drawterm).
