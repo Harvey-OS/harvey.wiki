@@ -28,7 +28,7 @@ On a Debian, Ubuntu or other .deb system, you should be able to get going with:
 
 If you are in a FreeBSD, you should do:
 
- 	pkg install git go clang6 bison
+ 	pkg install git go bison
  	export PATH=/usr/local/bin:$PATH
 
 
