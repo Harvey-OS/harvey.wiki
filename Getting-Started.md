@@ -28,12 +28,9 @@ On a Debian, Ubuntu or other .deb system, you should be able to get going with:
 
 If you are in a FreeBSD, you should do:
 
- 	pkg install git go gcc7 clang6 bison
+ 	pkg install git go clang6 bison
  	export PATH=/usr/local/bin:$PATH
 
-In case you want to use gcc, this trick will be needed ensuring you use right flags for gcc 7:
-
- 	ln -s /usr/local/bin/gcc7 /usr/bin/gcc-7
 
 ### Experimental 
 _these aren't tested development platforms_
