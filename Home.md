@@ -1,14 +1,14 @@
 # Welcome to the Harvey's wiki!
 
-For latest news and general information about the project, please visit our website at [www.harvey-os.org](https://www.harvey-os.org).
+For the latest news, as well as general information about our project, please visit our website at [www.harvey-os.org](https://www.harvey-os.org).
 
 ### [Getting Started](https://github.com/Harvey-OS/harvey/wiki/Getting-Started)
 
-Just follow [the first page at the index](https://github.com/Harvey-OS/harvey/wiki/Getting-Started). You'll find there the step-by-step to build and run Harvey operating system.
+Just follow [the first page at the index](https://github.com/Harvey-OS/harvey/wiki/Getting-Started). You'll find there a step-by-step to build and run Harvey operating system.
 
-Also it contains the basics about prerequisites, code review system and accessing files.
+It also contains basic information about prerequisites, the code review system and accessing files.
 
-If you find something wrong, outdated or any instruction that couldn't work in this wiki, feel free of telling us about it through the media listed below. Thanks for your collaboration!
+If you find something wrong, outdated or any instruction that couldn't work in this wiki, feel free to tell us about it through any of the means listed below. Thank you for your collaboration!
 
 ## Index
 - **Building and running Harvey**
@@ -43,11 +43,11 @@ If you find something wrong, outdated or any instruction that couldn't work in t
 ## Links
 
 - *[Web Page](http://harvey-os.org/)*  
-You can check it for more information and news about the project.
+Check here for for more information and news about the project.
 - *[Mailing List](http://groups.google.com/forum/#!forum/harvey)*  
-There you can share your doubts, ideas and progress.
+Here you can share your doubts, ideas and progress.
 - *[Blog](http://blog.harvey-os.org/)*  
-Adventures, experiments, news and articles.
+Adventures, experiments, news, and articles.
 - *[Harvey Slack](https://harvey-slack.herokuapp.com/)*  
 Live chat with Harvey community members.
 - *[Harvey OS supplies](https://www.zazzle.es/harvey_os_supplies)*  
