@@ -9,6 +9,9 @@ This document aims to show how to create various types of Harvey images.  Curren
 
 ### 1. Prerequisites
 In addition to the prerequisites of Harvey to compile, you need to install extlinux package
+
+MacOS users probably will have to create their user group by hand for avoiding `illegal group` error with syslinux.
+
 ```
 sudo apt-get install extlinux
 ```
