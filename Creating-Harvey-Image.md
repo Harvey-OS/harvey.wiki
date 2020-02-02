@@ -1,6 +1,7 @@
 # WIP!
 
 This document aims to show how to create various types of Harvey images.  Currently we only document the creation of standalone qcow2 or raw images for use in QEMU.  At a later date we will show how to burn that to USB.
+This covers only Linux, because exclusive things like `modprobe` or nbd driver are used for mounting the QEMU virtual disk at some point. Which means that it will not work on BSD or Darwin (MacOS) systems.
 
 ### Todo
  - Combine steps 2 and 3 (requires being able to shutdown)
@@ -9,8 +10,6 @@ This document aims to show how to create various types of Harvey images.  Curren
 
 ### 1. Prerequisites
 In addition to the prerequisites of Harvey to compile, you need to install extlinux package
-
-MacOS users probably will have to create their user group by hand for avoiding `illegal group` error with syslinux.
 
 ```
 sudo apt-get install extlinux
