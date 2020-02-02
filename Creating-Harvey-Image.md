@@ -1,7 +1,8 @@
 # WIP!
 
 This document aims to show how to create various types of Harvey images.  Currently we only document the creation of standalone qcow2 or raw images for use in QEMU.  At a later date we will show how to burn that to USB.
-This covers only Linux, because exclusive things like `modprobe` or nbd driver are used for mounting the QEMU virtual disk at some point. Which means that it will not work on BSD or Darwin (MacOS) systems.
+
+This covers only the Linux recipe, because exclusive things like `modprobe` or nbd driver are used for mounting the QEMU virtual disk at some point. Which means that it will not work on BSD or Darwin (MacOS) systems.
 
 ### Todo
  - Combine steps 2 and 3 (requires being able to shutdown)
