@@ -14,16 +14,15 @@ You won't need any disk support for this since the main file server will be serv
 go get github.com/u-root/u-root
 go install github.com/u-root/u-root/cmds/exp/pxeserver
 ```
-2. Create the file `$HARVEY/cfg/pxe/tftboot/pxelinux.cfg/default`
-3. Paste the following into the file, taking care to change the references to `192.168.0.19` with the IP address of the machine that will run pxeserver and ufs:
+3. Create the file `$HARVEY/cfg/pxe/tftboot/pxelinux.cfg/default`, and paste the following into it, taking care to change the references to `192.168.0.19` with the IP address of the machine that will run pxeserver and ufs:
 ```
 DEFAULT harvey
 LABEL harvey
   KERNEL mboot.c32
   APPEND http://192.168.0.19/harvey.32bit service=cpu nobootprompt=tcp maxcores=1024 fs=192.168.0.19 auth=192.168.0.19 nvram=/boot/nvram nvrlen=512 nvroff=0 acpiirq=1
 ```
-4. Run ufs: `$HARVEY/util/ufs -root=$HARVEY -debug=3`
-5. Run pxeserver, taking care to change the IP address and interface to that of the machine running pxeserver:
+5. Run ufs: `$HARVEY/util/ufs -root=$HARVEY -debug=3`
+6. Run pxeserver, taking care to change the IP address and interface to that of the machine running pxeserver:
 ```
 sudo $HOME/go/bin/pxeserver \
   -tftp-dir $HARVEY/cfg/pxe/tftpboot/ \
