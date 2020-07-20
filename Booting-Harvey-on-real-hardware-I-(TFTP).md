@@ -14,7 +14,7 @@ You won't need any disk support for this since the main file server will be serv
 go get github.com/u-root/u-root
 go install github.com/u-root/u-root/cmds/exp/pxeserver
 ```
-3. Create the file `$HARVEY/cfg/pxe/tftboot/pxelinux.cfg/default`, and paste the following into it, taking care to change the references to `192.168.0.19` with the IP address of the machine that will run pxeserver and ufs:
+3. Create the file `$HARVEY/cfg/pxe/tftpboot/pxelinux.cfg/default`, and paste the following into it, taking care to change the references to `192.168.0.19` with the IP address of the machine that will run pxeserver and ufs:
 ```
 DEFAULT harvey
 LABEL harvey
