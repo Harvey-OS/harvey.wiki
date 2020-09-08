@@ -14,6 +14,7 @@ GOOS=plan9 go build
 copy `ipfs` binary into harvey so you can run it.
 
 ## Example Usage
+*Note: If ipfs is hanging, try coping the binary into ramfs and run it from there.*
 ```
 cpu% ipfs version
 ipfs version 0.8.0-dev
