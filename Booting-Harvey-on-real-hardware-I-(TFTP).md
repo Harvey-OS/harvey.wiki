@@ -67,7 +67,7 @@ sudo $HARVEY/linux_amd64/bin/centre \
 
 5. Boot your Harvey box. iPXE should fetch the "ipxe" file via TFTP, which then instructs it to grab the kernel over HTTP and boot it.
 
-If you're already running the ISC dhcpd, you should disable the DHCP service on pxeserver (add the flag `-4=false` to the command), then add the following to your dhcpd.conf entry for the Harvey system:
+If you're already running the ISC dhcpd, you should disable the DHCP service on `centre` (add the flag `-4=false` to the command), then add the following to your dhcpd.conf entry for the Harvey system:
 
 ```
         filename "ipxe";
