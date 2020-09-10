@@ -16,9 +16,10 @@ LABEL harvey
   KERNEL mboot.c32
   APPEND http://192.168.0.19/harvey.32bit service=cpu nobootprompt=tcp maxcores=1024 fs=192.168.0.19 auth=192.168.0.19 nvram=/boot/nvram nvrlen=512 nvroff=0 acpiirq=1
 ```
-3. Edit your `/etc/hosts` file to add the following file, taking care to replace the IP and MAC addresses with those from your host machine running `centre`:
+3. Edit your `/etc/hosts` file to add the following lines.  The first should point to your host machine, that running `centre`.  The second should point to the machine you want to boot harvey on.  Change the IP and MAC addresses as appropriate.
 ```
 192.168.0.100	centre		u9c:b6:d0:88:80:cf
+192.168.0.99	apu2		u00:0d:b9:57:cf:30
 ```
 4. Run `centre`, taking care to change the interface to that of the machine running centre:
 ```
