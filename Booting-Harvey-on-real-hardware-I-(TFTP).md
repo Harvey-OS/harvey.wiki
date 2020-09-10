@@ -2,26 +2,29 @@ One of the goals of every operating system has is to run in a real machine. This
 
 - A working computer of x86_64 (amd64) architecture PXE booting capable (check your BIOS or UEFI settings).
 - A Local Area Network (LAN) ready.
-- Another computer which will be the host, running the tftp and http server for the kernel (pxeserver) and the 9p file server (ufs)
+- Another computer which will be the host, running the tftp and http server for loading the kernel and the 9p file server. We now use a single tool called `centre` to provide all these services; centre is built automatically when you run the bootstrap script.
 
 We'll cover for this case a host with Linux and an empty "dumb" machine for booting Harvey. So if you're using one of the other platforms covered in [Getting Started](https://github.com/Harvey-OS/harvey/wiki/Getting-Started), just follow the proper instructions for your platform there. 
 You won't need any disk support for this since the main file server will be served by the Linux host machine.
 
 #### Preparing the host
 1. [Build harvey](https://github.com/Harvey-OS/harvey/wiki/Building-Harvey)
-2. Create the file `$HARVEY/cfg/pxe/tftpboot/pxelinux.cfg/default`, and paste the following into it, taking care to change the references to `192.168.0.19` with the IP address of the machine that will run pxeserver and ufs:
+2. Create the file `$HARVEY/cfg/pxe/tftpboot/pxelinux.cfg/default`, and paste the following into it, taking care to change the references to `192.168.0.19` with the IP address of the machine that will run centre:
 ```
 DEFAULT harvey
 LABEL harvey
   KERNEL mboot.c32
   APPEND http://192.168.0.19/harvey.32bit service=cpu nobootprompt=tcp maxcores=1024 fs=192.168.0.19 auth=192.168.0.19 nvram=/boot/nvram nvrlen=512 nvroff=0 acpiirq=1
 ```
-3. Edit your `/etc/hosts` file to add the following lines.  The first should point to your host machine, that running `centre`.  The second should point to the machine you want to boot harvey on.  Change the IP and MAC addresses as appropriate.
+3. Edit your `/etc/hosts` file to add the following lines.  The first should point to your host machine which will run `centre`.  The second should point to the machine you want to boot harvey on.  Change the IP and MAC addresses as appropriate.
+
 ```
 192.168.0.100	centre		u9c:b6:d0:88:80:cf
 192.168.0.99	apu2		u00:0d:b9:57:cf:30
 ```
-4. Run `centre`, taking care to change the interface to that of the machine running centre:
+
+4. Run `centre` on your Linux machine, taking care to change the interface to match your actual LAN interface name:
+
 ```
 sudo $HARVEY/linux_amd64/bin/centre \
   -i wlp2s0 \
