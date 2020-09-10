@@ -9,27 +9,26 @@ You won't need any disk support for this since the main file server will be serv
 
 #### Preparing the host
 1. [Build harvey](https://github.com/Harvey-OS/harvey/wiki/Building-Harvey)
-2. Build pxeserver from u-root.  We will assume pxeserver will be built in `$HOME/go/bin`:
-```
-go get github.com/u-root/u-root
-go install github.com/u-root/u-root/cmds/exp/pxeserver
-```
-3. Create the file `$HARVEY/cfg/pxe/tftpboot/pxelinux.cfg/default`, and paste the following into it, taking care to change the references to `192.168.0.19` with the IP address of the machine that will run pxeserver and ufs:
+2. Create the file `$HARVEY/cfg/pxe/tftpboot/pxelinux.cfg/default`, and paste the following into it, taking care to change the references to `192.168.0.19` with the IP address of the machine that will run pxeserver and ufs:
 ```
 DEFAULT harvey
 LABEL harvey
   KERNEL mboot.c32
   APPEND http://192.168.0.19/harvey.32bit service=cpu nobootprompt=tcp maxcores=1024 fs=192.168.0.19 auth=192.168.0.19 nvram=/boot/nvram nvrlen=512 nvroff=0 acpiirq=1
 ```
-5. Run ufs: `$HARVEY/util/ufs -root=$HARVEY -debug=3`
-6. Run pxeserver, taking care to change the IP address and interface to that of the machine running pxeserver:
+3. Edit your `/etc/hosts` file to add the following file, taking care to replace the IP and MAC addresses with those from your host machine running `centre`:
 ```
-sudo $HOME/go/bin/pxeserver \
-  -tftp-dir $HARVEY/cfg/pxe/tftpboot/ \
-  -http-dir $HARVEY/cfg/pxe/tftpboot/ \
+192.168.0.100	centre		u9c:b6:d0:88:80:cf
+```
+4. Run `centre`, taking care to change the interface to that of the machine running centre:
+```
+sudo $HARVEY/linux_amd64/bin/centre \
+  -i wlp2s0 \
   -bootfilename lpxelinux.0 \
-  -interface enp0s31f6 \
-  -ip 192.168.0.19
+  -tftp-dir $HARVEY/cfg/pxe/tftpboot \
+  -http-dir $HARVEY/cfg/pxe/tftpboot \
+  -rootpath $HARVEY/cfg/pxe/tftpboot \
+  -ninep-dir $HARVEY
 ```
 
 #### Preparing the target
@@ -41,7 +40,7 @@ Once done, just reboot the machine and wait for loading Harvey kernel and see ho
 
 If your Harvey host runs iPXE, we can skip the use of PXELINUX and do everything we need from iPXE instead.
 
-1. Download/install pxeserver as above.
+1. Set up `centre` as above.
 2. Create `$HARVEY/cfg/pxe/tftpboot/ipxe` and put the following in it, replacing the IP address with the IP of the machine which runs the dhcp/tftp/http servers:
 
 ```
@@ -51,16 +50,15 @@ kernel http://192.168.0.254/harvey.32bit service=cpu nobootprompt=tcp maxcores=1
 boot
 ```
 
-3. Run ufs: `$HARVEY/util/ufs -root=$HARVEY -debug=3`
-4. Run pxeserver, taking care to change the IP address and interface to that of the machine running pxeserver:
-
+3. Run `centre` as above, but with a different bootfilename (remember to change the interface!):
 ```
-sudo $HOME/go/bin/pxeserver \
-  -tftp-dir $HARVEY/cfg/pxe/tftpboot/ \
-  -http-dir $HARVEY/cfg/pxe/tftpboot/ \
-  -bootfilename ipxe \
-  -interface enp0s7f0 \
-  -ip 192.168.0.254
+sudo $HARVEY/linux_amd64/bin/centre \
+  -i wlp2s0 \
+  -bootfilename lpxelinux.0 \
+  -tftp-dir $HARVEY/cfg/pxe/tftpboot \
+  -http-dir $HARVEY/cfg/pxe/tftpboot \
+  -rootpath $HARVEY/cfg/pxe/tftpboot \
+  -ninep-dir $HARVEY
 ```
 
 5. Boot your Harvey box. iPXE should fetch the "ipxe" file via TFTP, which then instructs it to grab the kernel over HTTP and boot it.
