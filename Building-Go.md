@@ -13,11 +13,17 @@ You now have a folder named `../../go-plan9-amd64-bootstrap` and the bzip tar fi
 1. `mv ../../go-plan9-amd64-bootstrap $HARVEY/plan9_amd64/bin/go`
 
 **Building with Go in Harvey**
-Now we're ready to build some go in Harvey.  So bring up Harvey and enter the following commands:
+Now we're ready to build some go in Harvey.  So bring up Harvey and run the commands below.
 
-1. `bind -a /plan9_amd64/bin/go/bin /bin`  (You could put this in your `profile`)
-2. Copy the hello world program [here](https://gobyexample.com/hello-world) into `hello.go`
-3. Build: `go build hello.go`
+To set up go (you may want to add this to your `profile`).
+
+1. `bind -a /plan9_amd64/bin/go/bin /bin`
+2. `GOROOT=/plan9_amd64/bin/go`
+
+Now to build a simple go program:
+
+1. Copy the hello world program [here](https://gobyexample.com/hello-world) into `hello.go`
+3. Build: `GO111MODULE=off go build hello.go`
 4. Run: `./hello.go`
 
 Congratulations - you've built and run your first go program in Harvey.
