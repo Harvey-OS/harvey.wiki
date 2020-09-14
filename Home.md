@@ -22,6 +22,7 @@ If you find something wrong, outdated or any instruction that couldn't work in t
    - [ANSI/POSIX Subsystem](https://github.com/Harvey-OS/harvey/wiki/ANSI-POSIX-Subsystem)
    - [Environment Variables](https://github.com/Harvey-OS/harvey/wiki/Harvey-Environment-Variables)
    - [Alternative external auth server](https://github.com/Harvey-OS/harvey/wiki/Auth-How-to)
+   - [Building go for Harvey](https://github.com/Harvey-OS/harvey/wiki/building-go)
 - **Kernel Hacking**
    - [Kernel Debugging](https://github.com/Harvey-OS/harvey/wiki/Kernel-Debugging)
    - [Using GDB](https://github.com/Harvey-OS/harvey/wiki/Debugging-the-Harvey-kernel-using-gdb)
