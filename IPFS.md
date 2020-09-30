@@ -4,7 +4,7 @@ This issue is tracking Plan 9 support in IPFS: https://github.com/ipfs/go-ipfs/i
 
 ## Build
 
-To build IPFS, you need Go version 1.15 (it comes with some fixes for Plan 9's net package) or newer. IPFS supports plan9 since commit [8e6358a](https://github.com/ipfs/go-ipfs/commit/8e6358a4fac40577950260d0c7a7a5d57f4e90a9) but it's not part a release yet. Build it with:
+To build IPFS, you need Go version 1.15 (it comes with some fixes for Plan 9's net package) or newer. IPFS supports plan9 since commit [8e6358a](https://github.com/ipfs/go-ipfs/commit/8e6358a4fac40577950260d0c7a7a5d57f4e90a9) but it's not part of a release yet. Build it with:
 
 ```
 GOOS=plan9 go get github.com/ipfs/go-ipfs/cmd/ipfs@master
