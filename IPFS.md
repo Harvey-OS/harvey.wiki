@@ -4,14 +4,12 @@ This issue is tracking Plan 9 support in IPFS: https://github.com/ipfs/go-ipfs/i
 
 ## Build
 
-To build IPFS, you need Go 1.15 (it comes with some fixes for Plan 9's net package). Eventually, you'll be able `go get github.com/ipfs/go-ipfs/cmd/ipfs` once the Plan 9 changes are merged upstream, but for now you can use the following private branch:
+To build IPFS, you need Go version 1.15 (it comes with some fixes for Plan 9's net package) or newer. IPFS supports plan9 since commit [8e6358a](https://github.com/ipfs/go-ipfs/commit/8e6358a4fac40577950260d0c7a7a5d57f4e90a9) but it's not part a release yet. Build it with:
 
 ```
-git clone -b plan9-nobadger https://github.com/fhs/go-ipfs.git
-cd go-ipfs/cmd/ipfs
-GOOS=plan9 go build
+GOOS=plan9 go get github.com/ipfs/go-ipfs/cmd/ipfs@master
 ```
-copy `ipfs` binary into harvey so you can run it.
+Then, copy `$(go env GOPATH)/bin/plan9_amd64/ipfs` binary into harvey so you can run it.
 
 ## Example Usage
 
