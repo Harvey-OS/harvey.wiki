@@ -44,7 +44,7 @@ If you find something wrong, outdated or any instruction that couldn't work in t
 
 ## Links
 
-- *[Web Page](http://harvey-os.org/)*  
+- *[Web site](http://harvey-os.org/)*  
 Check here for for more information and news about the project.
 - *[Mailing List](http://groups.google.com/forum/#!forum/harvey)*  
 Here you can share your doubts, ideas and progress.
