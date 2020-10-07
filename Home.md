@@ -48,8 +48,6 @@ If you find something wrong, outdated or any instruction that couldn't work in t
 Check here for for more information and news about the project.
 - *[Mailing List](http://groups.google.com/forum/#!forum/harvey)*  
 Here you can share your doubts, ideas and progress.
-- *[Blog](http://blog.harvey-os.org/)*  
-Adventures, experiments, news, and articles.
 - *[Harvey Slack](https://harvey-slack.herokuapp.com/)*  
 Live chat with Harvey community members.
 - *[Harvey OS supplies](https://www.zazzle.es/harvey_os_supplies)*  
