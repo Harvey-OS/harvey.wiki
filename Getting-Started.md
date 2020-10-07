@@ -7,9 +7,9 @@ To build Harvey and play with it, you need to have `git`, `golang`, `qemu`, a wo
 
 This programs could have different versions across the platforms in what Harvey can be built. As a reference, we're now working with this toolchain versions:
 
-**GCC**: gcc 6.x, 7.x and 8.x for cross compiling. gcc 4.7 as first attempt of native toolchain.
+**GCC**: gcc 6 or higher.
 
-**Clang**: 3.9, 4.0 and 6.0
+**Clang**: Any.
 
 **Binutils**: 2.29 and higher. Lower versions won't be compatible with some ld flags.
 
@@ -48,8 +48,7 @@ and run it
 docker run -v `pwd`:/harvey harveyos/harvey
 ```
 
-#### OSX 
-##### (tested on OS X "El Capitan" and macOS "Sierra", see [homebrew-gcc_cross_compilers](https://github.com/sevki/homebrew-gcc_cross_compilers))
+#### macOS
 
 If you try to clone the git repo on Mac, you'll have problems due to files in some folders having names that differ only in case (e.g. HB and Hb).  This is due to the Mac filesystem ([HFS+](https://en.wikipedia.org/wiki/HFS_Plus)) being case-insensitive by default.
 
