@@ -4,8 +4,8 @@
 
 - AMD 64 bit
 - Modern, simplified syscall system
-- GCC suite means you can use gdb(!)
-- [Clang](http://clang.llvm.org/) compatible (highly recommended!)
+- GCC suite means you can use GDB
+- [Clang](http://clang.llvm.org/) compatible
 - Compile in Linux using Harvey's headers and libs, no need to change anything else
 - Fast compilation of the whole system
 - A large set of userland apps available
