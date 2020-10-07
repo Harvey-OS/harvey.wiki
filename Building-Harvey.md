@@ -11,8 +11,8 @@ In case you want to build it with clang:
 
 	CC=clang ARCH=amd64 util/build
 
-For FreeBSD users who want to use gcc7:
+For FreeBSD users who want to use gcc9:
 
-	CC=gcc-7 ARCH=amd64 util/build
+	CC=gcc-9 ARCH=amd64 util/build
 
 That's all what you need for [running Harvey on Qemu](https://github.com/Harvey-OS/harvey/wiki/Running-Harvey-on-Qemu)
