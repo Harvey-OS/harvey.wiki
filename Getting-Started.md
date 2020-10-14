@@ -2,7 +2,7 @@ There isn't any ready install media for now that you could use for running Harve
 
 ### How to get Prerequisites
 
-To build Harvey and play with it, you need to have `git`, `golang`, `qemu`, a working compiler `gcc`, `clang` or `icc` ([Intel Compiler](https://software.intel.com/en-us/node/522349)),
+To build Harvey and play with it, you need to have `git`, `golang`, `qemu`, a working compiler `gcc` or `clang`,
 `binutils` and `bison` installed.
 
 This programs could have different versions across the platforms in what Harvey can be built. As a reference, we're now working with this toolchain versions:
