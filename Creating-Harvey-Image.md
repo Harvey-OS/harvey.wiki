@@ -18,7 +18,7 @@ sudo apt-get install extlinux
 
 ### 2. Build Harvey
 ```
-./util/build
+HARVEY=$(pwd) PATH=$HARVEY/linux_amd64/bin:$PATH CC=gcc ARCH=amd64 build
 ```
 
 
