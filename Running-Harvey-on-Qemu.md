@@ -2,14 +2,15 @@
 
 You can run ninep manually in another shell session just executing this:
 
-	util/ufs -root=/$HARVEY-REPO_PATH -debug=3
+	export HARVEY=$(pwd)
+	export PATH=$HARVEY/linux_amd64/bin:$PATH
+	ufs -root=/$HARVEY -debug=3
 
 ### Running Harvey
 
 Once ninep is running, move to Harvey's repo directory and just boot Harvey as cpu server with this:
 
-	export HARVEY=$(pwd)
-        util/GO9PCPU
+	util/GO9PCPU
 
 This will start harvey and it will use DHCP to get an IP. On some systems (VMWare Fusion on OSX) the DHCP may not work well. You can extend the arguments in the scripts, with, e.g.:
 
