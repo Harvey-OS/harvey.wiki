@@ -10,7 +10,7 @@ Once you've built minimega, assuming you're at the top level of the minimega rep
 
 # Prepare Harvey
 
-You'll need to have the Harvey source built. You'll also want to start `ufs` to serve files, so run `./util/ufs -root $HARVEY &`
+You'll need to have the Harvey source built. You'll also want to start `ufs` to serve files, assuming you followed build instructions and have properly set environment variables, run `ufs -root $HARVEY &`
 
 # Run the script
 
