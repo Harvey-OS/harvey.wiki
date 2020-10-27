@@ -16,10 +16,7 @@ In addition to the prerequisites of Harvey to compile, you need to install extli
 sudo apt-get install extlinux
 ```
 
-### 2. Build Harvey
-```
-HARVEY=$(pwd) PATH=$HARVEY/linux_amd64/bin:$PATH CC=gcc ARCH=amd64 build
-```
+### 2. [Build harvey](https://github.com/Harvey-OS/harvey/wiki/Building-Harvey)
 
 
 ## Standalone Harvey qcow2 image
