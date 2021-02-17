@@ -18,9 +18,10 @@ if (X)
 	y(z);
 ```
 This makes sure that:
-    - y will always compile (it's awful to enable debugging and have things stop compiling; it's also common in much code)
-    - the call to y is easy to turn on
-    - when you look at the call to y, it really is C code it's referencing, not some cpp macro
+
+- y will always compile (it's awful to enable debugging and have things stop compiling; it's also common in much code)
+- the call to y is easy to turn on
+- when you look at the call to y, it really is C code it's referencing, not some cpp macro
 
 A few more notes: 
 Ken C removed uncalled code at link time. There is no cost in Ken c to
