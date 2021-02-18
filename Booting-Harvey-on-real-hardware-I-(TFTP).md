@@ -64,6 +64,16 @@ kernel http://192.168.0.254/harvey.32bit service=cpu nobootprompt=tcp maxcores=1
 boot
 ```
 
+If you want to use uroot, (assuming you've built sys/src/u-root.json) you need to specify service=uroot and pass an initrd file:
+
+```
+#!ipxe
+dhcp
+kernel http://192.168.0.254/harvey.32bit service=uroot nobootprompt=tcp maxcores=1024 fs=192.168.0.254 auth=192.168.0.254 nvram=/boot/nvram nvrlen=512 nvroff=0 acpiirq=1
+initrd http://192.168.0.254/uroot.cpio.lzma
+boot
+```
+
 3. Run `centre` as above, but with a different bootfilename (remember to change the interface!):
 ```
 sudo $HARVEY/linux_amd64/bin/centre \
