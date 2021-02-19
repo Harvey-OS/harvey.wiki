@@ -1,6 +1,15 @@
 # Go programming language in Harvey
 
-## Bootstrapping Go
+The Go wiki has some documentation on Plan 9 support: https://github.com/golang/go/wiki/Plan9
+
+## Pre-build binaries
+
+Binaries can be downloaded from http://9legacy.org/download.html and https://github.com/fhs/go-plan9-binaries/releases
+
+
+## Building from source
+
+### Bootstrapping Go
 
 For now, we must use another operating system to have Go working on Harvey, as we do with normal C programs compiling in Linux and running in Harvey. So let's go to install Go first in Linux, if you use any other OS supported by Go, pay attention to instructions for your platform.
 
@@ -13,7 +22,7 @@ For Go 1.5 and later you need a go install to bootstrap the go compiler written 
     git checkout release-branch.go1.4
     bash make.bash
 
-## Building Go for Harvey
+### Building Go for Harvey
 
 Now make a dir for Go 1.5 for Harvey:
 
