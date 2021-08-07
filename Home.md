@@ -3,7 +3,7 @@
 For the latest news, as well as general information about our project, please visit our website at [www.harvey-os.org](https://www.harvey-os.org).
 
 - **Installation**
-   - [Standalone](installation/standalone)
+   - [Standalone](installation-standalone)
 - **About Harvey Organization**
    - [About system and team](https://github.com/Harvey-OS/harvey/wiki/About)
    - [Code of Conduct](https://github.com/Harvey-OS/harvey/wiki/Code-of-Conduct)
