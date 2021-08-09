@@ -53,7 +53,7 @@ Now we have harvey running rio (an actual GUI!).  As before, enter the following
 
 Now quit qemu.  Time to boot into your fresh installation of Harvey.
 
-- `qemu-system-x86_64 --enable-kvm -serial stdio -net user -net nic,model=virtio -m 1024 -drive id=disk,file=harvey.qcow2 -boot d`
+- `qemu-system-x86_64 --enable-kvm -serial stdio -net user,id=user.0,hostfwd=tcp::5555-:1522,hostfwd=tcp::9999-:9,hostfwd=tcp::17010-:17010,hostfwd=tcp::1666-:1666,hostfwd=tcp::5356-:5356,hostfwd=tcp::17013-:17013 -net nic,model=virtio -m 1024 -drive id=disk,file=harvey.qcow2 -boot d`
 
 Boot the 9pcf kernel.  At the prompt, enter:
 - `2`
