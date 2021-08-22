@@ -1,5 +1,10 @@
 # Build harvey installation image
 
+Dependencies:
+- expect
+- go
+
+Build steps:
 - `export TARGETDIR=/tmp`
 - `go get harvey-os.org/cmd/centre`
 - `centre -i "" -ninep-dir=$TARGETDIR`
@@ -8,7 +13,7 @@
 - `cd $TARGETDIR`
 - `bunzip2 plan9-new.iso.bz2`
 
-At this point we have `plan9-new.iso` in the $TARGETDIR specified to ufs; you might want to use some other location than /tmp.  Do not use a location in the harvey tree as most of it is copied in subsequent builds.  Now we want to create an empty disk image, and install harvey on it.
+At this point we have `plan9-new.iso` in the $TARGETDIR specified to centre; you might want to use some other location than /tmp.  Do not use a location in the harvey tree as most of it is copied in subsequent builds.  Now we want to create an empty disk image, and install harvey on it.
 
 # Install harvey on qemu image
 
