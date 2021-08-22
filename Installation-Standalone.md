@@ -13,7 +13,11 @@ Build steps:
 - `cd $TARGETDIR`
 - `bunzip2 plan9-new.iso.bz2`
 
-At this point we have `plan9-new.iso` in the $TARGETDIR specified to centre; you might want to use some other location than /tmp.  Do not use a location in the harvey tree as most of it is copied in subsequent builds.  Now we want to create an empty disk image, and install harvey on it.
+At this point we have 2 images in $TARGETDIR:
+- `plan9-new.iso` - the plan 9 iso9660 cdrom image
+- `image` - the plan 9 USB image
+
+(You might want to use some other location than /tmp.  Do not use a location in the harvey tree as most of it is copied in subsequent builds)
 
 # Install harvey on qemu image
 
