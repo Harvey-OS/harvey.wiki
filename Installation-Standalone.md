@@ -6,7 +6,8 @@ Dependencies:
 
 Build steps:
 - `export TARGETDIR=/tmp`
-- `go get harvey-os.org/cmd/centre`
+- If running go >= 1.17 install centre with `go install harvey-os.org/cmd/centre@latest`
+- If running go < 1.17 install centre with `go get harvey-os.org/cmd/centre`
 - `centre -i "" -ninep-dir=$TARGETDIR`
 - `cd build`
 - `bash build.bash`
