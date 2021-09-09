@@ -1,5 +1,7 @@
 # Welcome to the Harvey's wiki!
 
+Please note that some pages on this wiki are out-of-date; we are working to update them. For now, check out the [build instructions](installation-standalone) to get started.
+
 For the latest news, as well as general information about our project, please visit our website at [www.harvey-os.org](https://www.harvey-os.org).
 
 - **Installation**
