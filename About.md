@@ -1,16 +1,13 @@
 # About 
 
-### Features 
+Harvey is a distribution of Plan 9, based on the MIT-licensed release of the source code arranged by the [Plan 9 Foundation](https://p9f.org), with patches applied from [9legacy](https://9legacy.org). We're working toward a few primary goals:
 
-- AMD 64 bit
-- Modern, simplified syscall system
-- GCC suite means you can use GDB
-- [Clang](http://clang.llvm.org/) compatible
-- Compile in Linux using Harvey's headers and libs, no need to change anything else
-- Fast compilation of the whole system
-- A large set of userland apps available
-- Plans to add a new GUI, a new fileserver, native toolchains and more
-- Go programming language port [available](https://github.com/Harvey-OS/harvey/wiki/Go-on-Harvey).
+* Ease of development and deployment, including continuous integration and tools to help bootstrap you into Harvey from a Linux system. 
+* Go-first development, because we like Go.
+  * Go toolchain shipped in the distribution
+  * Go applications included to replace and/or augment existing tools (e.g. edwood as an acme replacement).
+* Experiment with other integrations, such as linking Rust code into the kernel.
+* Eventually, bringing C code into ISO C compliance.
 
 ### About the Name
 
