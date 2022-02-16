@@ -17,11 +17,14 @@ If running go >= 1.17 install centre with `go install harvey-os.org/cmd/centre@l
 
 This is what we recommend. This gets you a live image of Harvey which you can either boot in QEMU or write to a USB stick for booting.
 
-First, we need to grab Go. You can get a pre-built Plan 9 distribution of Go from http://9legacy.org/download/go/go1.16.3-plan9-386-bootstrap.tbz; just unpack that into /tmp.
+First, we need to grab Go. Harvey provides a script to fetch and build Go from Linux:
+
+- `cd build`
+- `bash build-go.sh`
 
 Build steps:
 - `cd build`
-- `HARVEY_GOLANG=/tmp/go-plan9-386-bootstrap bash build-usb.bash`
+- `bash build-usb.bash`
 
 Now you should have a file named plan9-usb.img in $TARGETDIR (/tmp). You can either dd that to a USB stick, or boot it in QEMU:
 
@@ -31,6 +34,8 @@ qemu-system-i386 -accel kvm  -net user -net nic,model=virtio -m 1024  \
 ```
 
 # Build Harvey ISO and Install on QEMU
+
+The Go tree doesn't play nicely with `mk9660`, so if you ran `build-go.sh` previously, remove the `sys/go` directory before running the steps below.
 
 Build steps:
 - `cd build`
