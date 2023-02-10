@@ -18,7 +18,7 @@ For the latest news, as well as general information about our project, please vi
 
 - *[Web site](http://harvey-os.org/)*  
 Check here for for more information and news about the project.
-- *[Harvey Slack](https://harvey-slack.herokuapp.com/)*  
+- *[Harvey Matrix Space](https://matrix.to/#/#harvey-os:matrix.org)*  
 Live chat with Harvey community members.
 - *[Harvey OS supplies](https://www.zazzle.es/harvey_os_supplies)*  
 Some funny things with Harvey's logo.
